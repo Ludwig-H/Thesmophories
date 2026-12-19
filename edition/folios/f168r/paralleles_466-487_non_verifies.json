@@ -75,5 +75,68 @@
   "ref": "[Arist.] Rh. Al. 1439a5",
   "signale_par": "Austin–Olson 2004",
   "raison": "Rhetorica ad Alexandrum absente du corpus local"
+ },
+ {
+  "v": "480",
+  "lemme": "οὖσαν ἑπτέτιν",
+  "ref": "Tzetz. ad Lyc. 103 (Hélène enlevée à sept ans par Thésée, d'après Douris de Samos)",
+  "signale_par": "Fritzsche 1838, p. 174 ; Blaydes 1880 ; van Leeuwen 1904 ; Sommerstein 1994 ; Austin–Olson 2004",
+  "raison": "texte des scholies de Tzetzès absent du corpus local ; seulement cité par Fritzsche"
+ },
+ {
+  "v": "480",
+  "lemme": "διεκόρησεν",
+  "ref": "Ephor. FGrHist 70 F 1 ; Artem. 2.65 ; Sor. 1.7.2 ; Anacr. PMG 366 (κεκορημένε)",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "non retrouvés dans le corpus local"
+ },
+ {
+  "v": "480",
+  "lemme": "διεπαρθένευσα",
+  "ref": "Antiph. fr. 76.2 K.-A. (= Poll. 3.43, attribué par Pollux à Aristophane, Glaukos)",
+  "signale_par": "Austin–Olson 2004 ; Poll. 3.43 (Bethe I, p. 168)",
+  "raison": "attribution et numérotation K.-A. non contrôlées (PCG II absent) ; texte lu chez Pollux seulement"
+ },
+ {
+  "v": "484",
+  "lemme": "στρόφος … τὴν γαστέρα",
+  "ref": "Sen. Thy. 999 (quis hic tumultus viscera exagitat mea?)",
+  "signale_par": "Kassel–Austin ad Ar. fr. 477",
+  "raison": "Thyestes de Sénèque absent des textes latins locaux"
+ },
+ {
+  "v": "484",
+  "lemme": "ὦνερ",
+  "ref": "Men. Sik. 306 ; Phasm. 203",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Ménandre (papyrus) absent du corpus local"
+ },
+ {
+  "v": "484",
+  "lemme": "στρόφος μ᾽ ἔχει … (double accusatif)",
+  "ref": "« Ba. 88 » (μὴ φόβος σε νικάτω φρένας)",
+  "signale_par": "Blaydes 1880, p. 181",
+  "raison": "référence illisible dans l'OCR de Blaydes ; non identifiée"
+ },
+ {
+  "v": "487",
+  "lemme": "τοῦ στροφέως (porte silencieuse)",
+  "ref": "Men. fr. 883 K.-A. ; com. adesp. fr. 1071.4 K.-A.",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "PCG VI.2 (Ménandre) et VIII (adespota) : fragments non retrouvés ici"
+ },
+ {
+  "v": "486",
+  "lemme": "σφάκον ; ἔτριβεν",
+  "ref": "Men. Dysk. 605 ; Antiph. fr. 47.2 K.-A. ; Eub. fr. 125.2 K.-A.",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "non contrôlés (Ménandre absent ; PCG II absent ; Eubulus fr. 125 non relu)"
+ },
+ {
+  "v": "486",
+  "lemme": "ἄννηθον",
+  "ref": "Bekker, Anecd. 403.3 (ἄννητον ἐν τοῖς δύο νν καὶ δύο ττ)",
+  "signale_par": "Fritzsche 1838, p. 175 ; Enger 1844, p. 90",
+  "raison": "Anecdota de Bekker non retrouvés dans le corpus local"
  }
 ]

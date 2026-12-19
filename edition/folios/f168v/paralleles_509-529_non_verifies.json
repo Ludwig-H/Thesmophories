@@ -1,1 +1,100 @@
-[]
+[
+ {
+  "v": "514",
+  "lemme": "αὐτέκμαγμα σόν",
+  "ref": "Aristaenet. 1.19.35",
+  "signale_par": "Austin–Olson 2004 (n. 514)",
+  "raison": "Aristénète absent du corpus local ; texte (παιδίον … τῷ φύσαντι γνησίως ἐξεικονισμένον τῇ φύσει) non contrôlé"
+ },
+ {
+  "v": "514",
+  "lemme": "ἔκμαγμα",
+  "ref": "Eust. 462.40 (in Il.)",
+  "signale_par": "testimonia de l'auteur ; Fritzsche 1838 (Eust. p. 462 infra)",
+  "raison": "passage non retrouvé dans l'OCR de Stallbaum pendant cette collecte (recherche/testimonia.md le donne pour lu sur l'image) : à recontrôler"
+ },
+ {
+  "v": "514",
+  "lemme": "ἔκμαγμα",
+  "ref": "Ael. Dion. ε 26 Erbse",
+  "signale_par": "Austin–Olson 2004 (testimonia : cf. Ael. Dion. *ε 26)",
+  "raison": "édition d'Erbse non consultée"
+ },
+ {
+  "v": "509",
+  "lemme": "ἦτρον",
+  "ref": "Tim. Lex. 135",
+  "signale_par": "Austin–Olson 2004 (n. 508-509) ; apparat de Hansen à Moer. η 14",
+  "raison": "lexique de Timée absent du corpus local"
+ },
+ {
+  "v": "527",
+  "lemme": "ἀλλὰ πᾶν γένοιτ᾽ ἂν ἤδη",
+  "ref": "Philem. fr. 173 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 527)",
+  "raison": "PCG VII non consulté ; peut-être Stob. 1.8.29 (Φιλήμονος· Χρόνῳ τὰ πάντα γίγνεται καὶ κρίνεται), non identifié"
+ },
+ {
+  "v": "527",
+  "lemme": "ἀλλὰ πᾶν γένοιτ᾽ ἂν ἤδη",
+  "ref": "Ov. Tr. 1.8.7",
+  "signale_par": "Blaydes 1880 et Fritzsche 1838 (n. 527 : omnia iam fient, fieri quae posse negabam)",
+  "raison": "Tristes absents des textes latins locaux"
+ },
+ {
+  "v": "528-530",
+  "lemme": "τὴν παροιμίαν … τὴν παλαιάν",
+  "ref": "Pl. Com. fr. 188.3-4 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 528-530)",
+  "raison": "PCG VII non consulté"
+ },
+ {
+  "v": "528-530",
+  "lemme": "τὴν παροιμίαν … τὴν παλαιάν",
+  "ref": "Alex. fr. 88.3-5 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 528-530)",
+  "raison": "PCG II non consulté"
+ },
+ {
+  "v": "528-530",
+  "lemme": "τὴν παροιμίαν … τὴν παλαιάν",
+  "ref": "S. fr. 282 Radt",
+  "signale_par": "Austin–Olson 2004 (n. 528-530)",
+  "raison": "TrGF 4 non disponible localement"
+ },
+ {
+  "v": "526",
+  "lemme": "οὐκ ἂν ᾠόμην",
+  "ref": "com. adesp. fr. 1017.18 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 524-526)",
+  "raison": "PCG VIII non consulté"
+ },
+ {
+  "v": "526",
+  "lemme": "οὐκ ἂν ᾠόμην",
+  "ref": "Men. Epitr. 369",
+  "signale_par": "Austin–Olson 2004 (n. 524-526 : Gomme–Sandbach ad loc.)",
+  "raison": "texte des Epitrepontes non contrôlé"
+ },
+ {
+  "v": "516",
+  "lemme": "στρεβλὸν ὥσπερ κύτταρον",
+  "ref": "R. Tosi, Eikasmos 9 (1998) 341-342",
+  "signale_par": "Mastromarco–Totaro 2006 (n. 84)",
+  "raison": "article non consulté (littérature secondaire : sens de στρεβλός « courbe »)"
+ },
+ {
+  "v": "514",
+  "lemme": "λέων",
+  "ref": "Ésope, fab. 167 Hausrath",
+  "signale_par": "Tosi n° 848",
+  "raison": "texte de la fable non contrôlé (seule la formule ἕνα… ἀλλὰ λέοντα est lue chez Tosi)"
+ },
+ {
+  "v": "514",
+  "lemme": "λέων",
+  "ref": "Dyson, CQ 23 (1929) 186-195",
+  "signale_par": "Austin–Olson 2004 (n. 514)",
+  "raison": "littérature secondaire non consultée"
+ }
+]

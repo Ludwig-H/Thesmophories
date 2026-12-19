@@ -1,1 +1,114 @@
-[]
+[
+ {
+  "v": "456",
+  "lemme": "ἀγρίοισι τοῖς λαχάνοις",
+  "ref": "Hor. Carm. 1.31.16",
+  "signale_par": "Fritzsche 1838, p. 167 ; Blaydes 1880, p. 179 (« me cichorea levesque malvae »)",
+  "raison": "les Odes d’Horace ne sont pas dans le corpus latin local (seul l’Art poétique s’y trouve)"
+ },
+ {
+  "v": "456",
+  "lemme": "ἀγρίοισι τοῖς λαχάνοις",
+  "ref": "Antiatt. p. 105,21 Bekker (Κιχόρεια· τὸ ἄγριον λάχανον. Ἀριστοφάνης …)",
+  "signale_par": "Fritzsche 1838, p. 167 ; Blaydes 1880, p. 179",
+  "raison": "glose non retrouvée dans l’OCR des Anecdota de Bekker ; page non lue sur l’image"
+ },
+ {
+  "v": "456",
+  "lemme": "λαχανοπωλήτρια (mère d’Euripide)",
+  "ref": "Val. Max. 3.4 ext. 2",
+  "signale_par": "Schott ap. Gaisford 1836, p. 103 ; apparat de Pline (Perseus) ad NH 22.80",
+  "raison": "Valère Maxime absent du corpus local"
+ },
+ {
+  "v": "456",
+  "lemme": "λαχανοπωλήτρια (mère d’Euripide)",
+  "ref": "Theopomp. FGrHist 115 F 397",
+  "signale_par": "numérotation usuelle (Aulu-Gelle 15.20.1, vérifié, cite Théopompe)",
+  "raison": "numéro FGrHist non contrôlé ; seul le témoignage d’Aulu-Gelle est vérifié"
+ },
+ {
+  "v": "456",
+  "lemme": "σκάνδιξ (dossier de l’auteur)",
+  "ref": "EGen. s.v. σκάνδαλον (σκάνδαλον· τὸ σκάζειν περὶ τὴν ἀλήθειαν)",
+  "signale_par": "commentaire de l’auteur (455-6)",
+  "raison": "Etymologicum Genuinum non accessible localement"
+ },
+ {
+  "v": "456",
+  "lemme": "αὐτὸς τραφείς",
+  "ref": "Dicaeog. TrGF 52 F 4",
+  "signale_par": "commentaire de l’auteur (TrGF I, poète n° 52)",
+  "raison": "numéro de Snell non contrôlé (TrGF I sans couche texte) ; le fragment est cité d’après Nauck (fr. 4 N², vérifié)"
+ },
+ {
+  "v": "448",
+  "lemme": "στεφανηπλοκοῦσ᾽",
+  "ref": "Arist. fr. 228 (métier de tresseur de couronnes)",
+  "signale_par": "Austin–Olson 2004, p. 192",
+  "raison": "édition des fragments d’Aristote non disponible"
+ },
+ {
+  "v": "448",
+  "lemme": "ἔβοσκον",
+  "ref": "Herod. 7.44 (βόσκειν, avec Headlam)",
+  "signale_par": "Austin–Olson 2004, p. 192",
+  "raison": "Hérondas absent du corpus local"
+ },
+ {
+  "v": "448",
+  "lemme": "ἐν ταῖς μυρρίναις (sens obscène)",
+  "ref": "Pl. Com. fr. 188.14 K.-A.",
+  "signale_par": "Austin–Olson 2004, p. 192 (Henderson, Maculate Muse § 125)",
+  "raison": "fragment non lu dans PCG VII"
+ },
+ {
+  "v": "448",
+  "lemme": "στεφανοπώλιδες",
+  "ref": "Eub. Στεφανοπώλιδες (frr. K.-A.)",
+  "signale_par": "recherche dans le corpus (Ath. 13.557f, 15.679b ; Kock II p. 197-199)",
+  "raison": "numéros K.-A. non retrouvés dans PCG V (OCR inexploitable)"
+ },
+ {
+  "v": "461",
+  "lemme": "κατεστωμύλατο",
+  "ref": "adesp. com. fr. 115 K.-A. ; [Pl.] Eryx. 397d",
+  "signale_par": "Austin–Olson 2004, p. 195",
+  "raison": "fragment adespote non lu ; l’Éryxias n’offre pas στωμυλ- dans le texte Perseus (recherche négative)"
+ },
+ {
+  "v": "464",
+  "lemme": "ἀσύνετ᾽",
+  "ref": "Alc. fr. 67.2",
+  "signale_par": "Austin–Olson 2004, p. 195",
+  "raison": "Alcée (Voigt) non disponible localement"
+ },
+ {
+  "v": "459",
+  "lemme": "ἕτερον αὖ",
+  "ref": "Eur. Or. 1537 ; Pl. Phd. 104b",
+  "signale_par": "Austin–Olson 2004, p. 195",
+  "raison": "vers et section contrôlés dans Perseus sans y trouver ἕτερον αὖ (numérotation différente ?) ; à revoir"
+ },
+ {
+  "v": "459",
+  "lemme": "λῆμα",
+  "ref": "Aesch. Supp. 364 ; Epich. fr. 178 K.-A. ; ‘Simon.’ FGE 737",
+  "signale_par": "Austin–Olson 2004, p. 195",
+  "raison": "non contrôlés (Soph. El. 1427-1428, aussi signalé par Austin–Olson, est vérifié et retenu)"
+ },
+ {
+  "v": "447",
+  "lemme": "μόλις",
+  "ref": "Cratin. fr. 255 K.-A. ; Thesm. 1024 ; Ach. 890",
+  "signale_par": "Austin–Olson 2004, p. 192",
+  "raison": "exemples courants du mot, non contrôlés"
+ },
+ {
+  "v": "465",
+  "lemme": "δοῦναι δίκην",
+  "ref": "IG I³ 125.9 ; Aesch. Supp. 733 ; Hdt. 3.69.2",
+  "signale_par": "Austin–Olson 2004, p. 195",
+  "raison": "non contrôlés (formule courante) ; l’inscription n’est pas dans le corpus"
+ }
+]

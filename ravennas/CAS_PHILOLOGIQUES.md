@@ -43,8 +43,57 @@ Les notices sont rangées par page, dans `ravennas/cas/fXXX.md` ; la première, 
 <!-- index : début -->
 | Vers | Page | Cas | Notice |
 |---|---|---|---|
+| v. 1 | f162v | f. 162v, l. 2 : ἄρ από τε (ἄρα πότε) R ; ἆρά ποτε edd. | [`cas/f162v.md`](cas/f162v.md) |
+| v. 2 | f162v | f. 162v, l. 3 et marge gauche (scholie au v. 1) : ἀλοῶν R ; ἀλλύοντος dans la scholie | [`cas/f162v.md`](cas/f162v.md) |
+| v. 3 | f162v | f. 162v, l. 4 et marge gauche (sch. 6) : οἷόν τι R ; οἷόν τε lemme et glose de la scholie | [`cas/f162v.md`](cas/f162v.md) |
+| v. 5 | f162v | f. 162v, l. 6 : πάνθ᾽ ὅσ (aigu) R ; ὃς Juntine, Prato et Wilson « R » | [`cas/f162v.md`](cas/f162v.md) |
+| v. 8 | f162v | f. 162v, l. 9 : οὐδἄρ᾽ … δεῖ μ᾽ εὐ (1516) ; « με R » de Prato | [`cas/f162v.md`](cas/f162v.md) |
+| v. 18 | f162v | f. 162v, l. 19 : ἀκοὴν δεχοάνης R ; λείπει ὡς Σ^R | [`cas/f162v.md`](cas/f162v.md) |
+| v. 21 | f162v | f. 162v, l. 22 et marge inférieure (sch. 28) : οἷόν τε R ; οἷόν γε lemme de la scholie | [`cas/f162v.md`](cas/f162v.md) |
+| v. 22 | f162v | f. 162v, l. 23 : ἐμοί R^a.c. → ἐμοὺ R^p.c. | [`cas/f162v.md`](cas/f162v.md) |
+| vv. 23–25 | f162v | f. 162v, l. 24–26 : προσμάθοι· μὴ R ; εὐ de 1516 en tête du v. 23 et grattage en tête du v. 25 (répartition de la Juntine) | [`cas/f162v.md`](cas/f162v.md) |
+| vv. 27–30 | f162v | f. 162v, l. 28–31 : ordre 27, 29, 30, 28 dans R ; lettres α γ δ β ; M dans l'ordre | [`cas/f162v.md`](cas/f162v.md) |
+| v. 29 | f162v | f. 162v, l. 29 : ἐνταῦθ᾽ R ; ἐνθάδε δ᾽ Invernizi, ἐνθάδ᾽ Wellauer et Enger | [`cas/f162v.md`](cas/f162v.md) |
+| v. 31 | f162v | f. 162v, l. 32 : ἔστιν τίς ἀγαθων : μῶν … R (sans marque en tête, dicolon intérieur ; ἀγαθων sans accent) | [`cas/f162v.md`](cas/f162v.md) |
+| vv. 32–33 | f162v | f. 162v, l. 33 et marge droite : ἑόρακα R (ς de 1516) ; dicolon gratté ; v. 33 omis par T, suppléé par S2, omis par M | [`cas/f162v.md`](cas/f162v.md) |
+| v. 34 | f162v | f. 162v, l. 34 : καὶ μέγ᾽ R^a.c. → κα⟦ὶ⟧ μέγ᾽ (κἀμέ γ᾽) R^p.c. ; καὶ μέγ᾽ M ; κἀμέγ᾽ Juntine | [`cas/f162v.md`](cas/f162v.md) |
+| v. 35 | f162v | f. 162v, l. 35 : βεαίνηκας R^a.c. → βεβίνηκας R^p.c. (β fait sur un α) | [`cas/f162v.md`](cas/f162v.md) |
+| v. 36 | f162v | f. 162v, l. 36 : πτήξωμαι corrigé en πτήξωμεν par T ; signe ‹ au-dessus du π ; παραπτήξωμεν M | [`cas/f162v.md`](cas/f162v.md) |
+| vv. 39–42 | f162v | f. 162v, l. 39–42 : λεὼς R ~ λαός Σ^R et Souda ; συγκλεῖσας R^a.c. → συγκλείσας ; ἐπιδημεῖ R ~ ἐνδημεῖ Souda ε 3792 ; μελωποιῶν R ~ μελοποιῶν Souda θ 378 | [`cas/f162v.md`](cas/f162v.md) |
 | v. 45 | f163r | f. 163r, l. 5 : λέγεισ R^a.c. → λέγει (σ gratté) ; λέγεις Juntine | [`cas/f163r.md`](cas/f163r.md) |
 | vv. 48–52 | f163r | f. 163r, l. 9–15 : sigles de S2 lus par M (vers 1505), imprimés par la Juntine, effacés depuis | [`cas/f163r.md`](cas/f163r.md) |
+| v. 50 | f163r | f. 163r, l. 11 : πράμοσ R (aigu), non πρᾶμος (Prato 2001) ; mot isolé | [`cas/f163r.md`](cas/f163r.md) |
+| v. 53 | f163r | f. 163r, l. 16 : ἀσπίδας R M Iunt. ~ ἁψῖδας Su. et Σ Ach. ; la scholie de R suppose ἁψῖδας | [`cas/f163r.md`](cas/f163r.md) |
+| v. 54 | f163r | f. 163r, l. 17 : τάδὲ … τάδε R^a.c. (M) → τάδὲ … ταδὲ R^p.c. (grave brun-noir) ; τὰ δὲ … τὰ δὲ Iunt. ; τορεύει Su. | [`cas/f163r.md`](cas/f163r.md) |
+| vv. 56 et 61 | f163r | f. 163r, l. 19 et 25 : γογγυλίζει, γογγυλίσας R (et Souda) ; gloses μεταστρέφει et συγκάψας de S2 | [`cas/f163r.md`](cas/f163r.md) |
+| v. 57 | f163r | f. 163r, l. 20–21 : χοανεύει R (glose χ^ωνεύει de S2) ~ χιανεύει Su. ; λαικάζει, αι sur grattage, avant M | [`cas/f163r.md`](cas/f163r.md) |
+| v. 60 | f163r | f. 163r, l. 24 : κατα suscrit, absent de M et de la Juntine ; la glose ἀντὶ τοῦ ἐπὶ τοῦ θριγκοῦ | [`cas/f163r.md`](cas/f163r.md) |
+| v. 62 | f163r | f. 163r, l. 26 et sch. 15 : χοανεῦσαι R ; la scholie ὡς εἰς χόανον τὸν πρωκτὸν ἐμβαλεῖν et le χοδανεῦσαι de M. Schmidt | [`cas/f163r.md`](cas/f163r.md) |
+| v. 63 | f163r | f. 163r, l. 27 : νέοσγ᾽ὧν R (ὢν corr. ex ὧν, Velsen) ; νέο ἀγὼν Iunt., née de l'écriture de R | [`cas/f163r.md`](cas/f163r.md) |
+| vv. 64–78 | f163r | f. 163r, l. 28–42 : sigles de 1516, source de la répartition de la Juntine (Euripide et le Parent intervertis) ; le « μ » du v. 75 ; les scholies des vv. 71 et 74 | [`cas/f163r.md`](cas/f163r.md) |
+| v. 80 | f163v | f. 163v, l. 1 : τρίτη στί R (une seule marque) ; lemme de la scholie ; ἐπείπερ ἐστί Nauck (Wilson) | [`cas/f163v.md`](cas/f163v.md) |
+| v. 86 | f163v | f. 163v, l. 7 : δί᾽ και᾽ ἂν R ; καὶ Δία δίκαι᾽ ἂν M ; καὶ δίκαι᾽ ἂν Juntine | [`cas/f163v.md`](cas/f163v.md) |
+| v. 88 | f163v | f. 163v, l. 9 : τραγωδω‿διδάσκαλον R^a.c. → τραγωδο- R^p.c. ; τραγωδωδιδάσκαλον Juntine | [`cas/f163v.md`](cas/f163v.md) |
+| v. 96 | f163v | f. 163v, l. 17 : ποῖο εστὶν οὗτοσ : οὐκκϋ κλούμενοσ R ; οὐκ κυκλούμενος Juntine ; l'esprit de οὑκ- | [`cas/f163v.md`](cas/f163v.md) |
+| v. 97 | f163v | f. 163v, l. 18 : ὴ (sans esprit) R ; τυφλός → τυφλὸς et μὲν → μέν (accents corrigés) | [`cas/f163v.md`](cas/f163v.md) |
+| v. 100 | f163v | f. 163v, l. 21 : μύρμηκος ἀτραπούς R ; μυρμήκων Souda ; la parépigraphe μινυρισμός (sch. 8) | [`cas/f163v.md`](cas/f163v.md) |
+| vv. 105–106 | f163v | f. 163v, l. 26–27 : εὐπίστωσ δὲτοὐμὸν | δαίμονασ ἔχεισ σεβίσαι R ~ ἔχει Souda (σ 178, 183) ; la scholie εὐπίστως ἔχω | [`cas/f163v.md`](cas/f163v.md) |
+| v. 107 | f163v | f. 163v, l. 28 : άγε R (sans esprit), précédé d'un blanc ; « ἀλλ᾽ gratté » (Velsen 1883), invisible | [`cas/f163v.md`](cas/f163v.md) |
+| v. 117 | f163v | f. 163v, l. 38 : le sigle χρ, de 1516 (absent de M) ; κλήιζουσα R, l'aigu sur l'ι : κληΐζουσα Juntine | [`cas/f163v.md`](cas/f163v.md) |
+| vv. 121–122 | f163v | f. 163v, l. 42–43 : παράρυθμεὔρυθμαφρυγίων | δι ανεύματα R ; φρυγίω (sch. 14) et la glose ὀρχήματα (sch. 17) | [`cas/f163v.md`](cas/f163v.md) |
+| v. 166 | f164v | f. 164v, l. 2 : sigle gratté devant le vers ; changement de locuteur marqué dans M | [`cas/f164v.md`](cas/f164v.md) |
+| v. 169 | f164v | f. 164v, l. 4 et marge extérieure : vers omis par T, suppléé par S2 (ὁ δαὖ ξενοκλ(ῆς)) ; ζενοκλῆς Juntine | [`cas/f164v.md`](cas/f164v.md) |
+| v. 171 | f164v | f. 164v, l. 6 : ἅπασ· R (point, sans apostrophe) ; ἀγ de 1516 après ἅπασ ; Ἅπας. Αγ. ἀνάγκη Juntine | [`cas/f164v.md`](cas/f164v.md) |
+| v. 172 | f164v | f. 164v, l. 7 : θῶν R (sans ε, trait sur l'ω) ; θ̄ῶν M ; θεῶν Juntine | [`cas/f164v.md`](cas/f164v.md) |
+| v. 173 | f164v | f. 164v, l. 8 : sigle gratté ; ἀγ· de 1516 sur le grattage ; vers donné à Agathon dans la Juntine | [`cas/f164v.md`](cas/f164v.md) |
+| v. 174 | f164v | f. 164v, l. 9 : ὢν R (grave) ; « ὦν I m., ὢν 2 m. » selon Velsen 1871 ; ὦν R selon Velsen 1883 et Prato | [`cas/f164v.md`](cas/f164v.md) |
+| v. 176 | f164v | f. 164v, l. 11 : ἔα μ᾽ εἰπεῖν R ~ ἀλλ᾽ εἰπεῖν βούλομαι, citation du vers dans la scholie de R au v. 500 | [`cas/f164v.md`](cas/f164v.md) |
+| v. 178 | f164v | f. 164v, l. 13 : οἷόν τε· R ~ οἷός τε Souda (οι 154, σ 792) ; συντεμεῖν Souda σ 792 | [`cas/f164v.md`](cas/f164v.md) |
+| v. 179 | f164v | f. 164v, l. 14 et marge (sch. 6) : κοινὴ R ; κοινῇ Souda ; καινῇ Biset, d'après la glose μεγάλη καὶ θαυμαστῆ | [`cas/f164v.md`](cas/f164v.md) |
+| v. 196 | f164v | f. 164v, l. 31 : καὶ γὰρ μαινοίμεθ᾽ ἄν R (premier ἄν omis) ~ καὶ γὰρ ἂν μαινοίμεθ᾽ ἄν Souda υ 709 ; blanc marqué de deux points dans M | [`cas/f164v.md`](cas/f164v.md) |
+| v. 198 | f164v | f. 164v, l. 33 : τοῖστεχνάσμασιν R (ligature στ) ~ στενάσμασιν Juntine ~ τεχνάμασιν M | [`cas/f164v.md`](cas/f164v.md) |
+| v. 204 | f164v | f. 164v, l. 39 : νυκτερείσια R (forme isolée) ; νυκτερήσια Bothe, Dobree | [`cas/f164v.md`](cas/f164v.md) |
+| v. 206 | f164v | f. 164v, l. 41 : βινεῖσθαι R M ~ κινεῖσθαι Juntine ; sigle εὐ de 1516 (Euripide pour le Parent) | [`cas/f164v.md`](cas/f164v.md) |
 | v. 426 | f167v | f. 167v, l. 4 : ὦ κότριψ᾽ R (crase de ὁ οἰκότριψ) | [`cas/f167v.md`](cas/f167v.md) |
 | v. 427 | f167v | f. 167v, l. 5 : θριπήδεστα R ~ θριπηδέστατ(α) Su. | [`cas/f167v.md`](cas/f167v.md) |
 | v. 428 | f167v | f. 167v, l. 6 : τοῦτο R^a.c. → τούτω R^p.c. | [`cas/f167v.md`](cas/f167v.md) |
@@ -55,4 +104,12 @@ Les notices sont rangées par page, dans `ravennas/cas/fXXX.md` ; la première, 
 | v. 456 | f167v | f. 167v, l. 34 : ἀγρίοισι λαχάνοις (τοῖς om. R) ; αὐτοστραφεὶς R | [`cas/f167v.md`](cas/f167v.md) |
 | v. 458 | f167v | f. 167v, l. 36 : σὐνθηματιαίους (σ de R³ sur un οὐν- de T) | [`cas/f167v.md`](cas/f167v.md) |
 | v. 489 | f168r | f. 168r, l. 24 : κυνδ᾽ R^a.c. → κύβδ᾽ R^p.c. | [`cas/f168r.md`](cas/f168r.md) |
+| vv. 836 et 842 | f172v | f. 172v, l. 2 et 8 : ἦν R (deux fois), non ἢν ; la « correction » du v. 836 | [`cas/f172v.md`](cas/f172v.md) |
+| v. 838 | f172v | f. 172v, l. 4 : ὕστερον R^a.c. (accent gratté) → ὑστέραν R^p.c. ; ὑστάτην, variante de la scholie | [`cas/f172v.md`](cas/f172v.md) |
+| v. 844 | f172v | f. 172v, l. 10 : τὰδὶ (ταδί) R^a.c. → τοδὶ R^p.c. | [`cas/f172v.md`](cas/f172v.md) |
+| v. 846 | f172v | f. 172v, l. 12 : ὁ δ᾽ R, non ὅδ᾽ (Velsen, Prato, Austin–Olson) ; ἰλλὸς R ~ ἴλλος Su. | [`cas/f172v.md`](cas/f172v.md) |
+| v. 857 | f172v | f. 172v, l. 23 : μέλανο‿ συρμαῖ ον λεῶν R (deux accents, trait de liaison) ; « mut. in μέλανο συρμαῖον R² » (Velsen) | [`cas/f172v.md`](cas/f172v.md) |
+| v. 860 | f172v | f. 172v, l. 26 : σί τ᾽ R^a.c. → σύ τ᾽ R^p.c. ; σοί γ᾽ Zanetti, Gelenius | [`cas/f172v.md`](cas/f172v.md) |
+| v. 870 | f172v | f. 172v, l. 36 : ἐλπίδος R Su. ~ ἡμέρας chez les grammairiens ; la scholie et le *Pélée* de Sophocle | [`cas/f172v.md`](cas/f172v.md) |
+| v. 871 | f172v | f. 172v, l. 37–39 : εὐρι^π (S2) et ὡς περσεύς (main de 1516) ; Εὐρ· ὡς περσεύς Juntine | [`cas/f172v.md`](cas/f172v.md) |
 <!-- index : fin -->

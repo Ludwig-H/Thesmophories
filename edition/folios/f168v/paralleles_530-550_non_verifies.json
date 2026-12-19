@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "v": "531–532",
+  "lemme": "οὐδὲν κάκιον … πλὴν ἄρ᾽ εἰ γυναῖκες",
+  "ref": "Men. Mon. 109 (Γυνὴ γυναικὸς πώποτ᾽ οὐδὲν διαφέρει)",
+  "raison": "monostiche cité par Willems (commentaire de l'auteur) ; introuvable dans le corpus local (ni Jäkel ni Meineke indexés pour ce vers) ; numéro et texte à contrôler sur l'édition de Jäkel",
+  "signale_par": "commentaire de l'auteur (note de Willems)"
+ },
+ {
+  "v": "533",
+  "lemme": "Ἄγλαυρον",
+  "ref": "Philoch. FGrHist 328 F 105–106 ; Androt. FGrHist 324 F 1",
+  "raison": "FGrHist absent du corpus local ; renvois non contrôlés",
+  "signale_par": "Austin–Olson 2004 ad 533 ; Sommerstein 1994 ad 533"
+ }
+]

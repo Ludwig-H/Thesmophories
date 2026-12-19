@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "v": "554",
+  "lemme": "ᾔδησθ᾽",
+  "categorie": "testimonium",
+  "ref": "Et. Gen. (A) s.v. ᾔδεισθα (= Orus fr. B 77 Alpers)",
+  "signale_par": "testimonia de l'auteur (554) ; Austin–Olson 2004 (testimonia)",
+  "raison": "Etymologicum Genuinum et édition d'Orus (Alpers) absents du corpus local ; seul l'abrégé de l'EM (420.9) a été contrôlé sur l'image"
+ },
+ {
+  "v": "554",
+  "lemme": "ᾔδησθ᾽",
+  "categorie": "comiques",
+  "ref": "Eup. fr. 454 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 554) ; Hansen, Moeris (testimonia de η 1)",
+  "raison": "fragment sans texte propre (simple attestation de la forme ᾔδησθα chez Eupolis, d'après EM 420.9 et Hdn.) ; PCG V non contrôlé"
+ },
+ {
+  "v": "554",
+  "lemme": "ἐξέχεας",
+  "categorie": "aristophane",
+  "ref": "Ar. Thesm. 1041 (« with n. » chez Austin–Olson)",
+  "signale_par": "Austin–Olson 2004 (n. 554)",
+  "raison": "le v. 1041 du texte local (γόον †φεύγουσαν†) ne contient pas l'image ; renvoi à une leçon ou conjecture non identifiée"
+ },
+ {
+  "v": "558",
+  "lemme": "ταῖς μαστροποῖς",
+  "categorie": "poetes",
+  "ref": "Herod. 1 (titre : Προκυκλὶς ἢ μαστροπός)",
+  "signale_par": "Austin–Olson 2004 (n. 558) ; van Leeuwen 1904, p. 73 n. 4 (Herod. Mimiamb. I tit.)",
+  "raison": "texte d'Hérondas non disponible dans le corpus local sous une forme fiable (titre non contrôlé)"
+ },
+ {
+  "v": "558",
+  "lemme": "ταῖς μαστροποῖς",
+  "categorie": "comiques",
+  "ref": "Theophil. fr. 11.4 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 558) ; van Leeuwen 1904, p. 73 n. 4 (Theophil. 11,4)",
+  "raison": "fragment non retrouvé dans le corpus local (PCG VII non contrôlé)"
+ },
+ {
+  "v": "560",
+  "lemme": "κατεσπόδησεν",
+  "categorie": "poetes",
+  "ref": "[Archil.] fr. 328.6 W.",
+  "signale_par": "Austin–Olson 2004 (n. 560)",
+  "raison": "fragment non retrouvé dans le corpus local (IEG non disponible)"
+ }
+]

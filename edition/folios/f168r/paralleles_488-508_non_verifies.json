@@ -1,1 +1,177 @@
-[]
+[
+ {
+  "v": 489,
+  "lemme": "τὸν Ἀγυιᾶ",
+  "ref": "Men. Dysk. 659",
+  "signale_par": "Austin–Olson 2004 (Sandbach et Handley ad loc.)",
+  "raison": "Le Dyscolos n'est pas dans le corpus local (seules les Sentences et les fragments de PCG VI.2)."
+ },
+ {
+  "v": 489,
+  "lemme": "τὸν Ἀγυιᾶ",
+  "ref": "Men. Sam. 474 ; Men. fr. 44.1 et 884 K.-A.",
+  "signale_par": "Kassel–Austin ad Men. fr. 893 (PCG VI.2 p. 421)",
+  "raison": "La Samienne n'est pas dans le corpus ; fragments 44 et 884 non contrôlés."
+ },
+ {
+  "v": 489,
+  "lemme": "τὸν Ἀγυιᾶ",
+  "ref": "Cratin. fr. 403 K.-A. ; Men. fr. 481 K.-A.",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Ne sont connus que par la mention d'Harpocration (s.v. Ἀγυιᾶς : « ὥς φασι Κρατῖνος καὶ Μένανδρος »), citée dans la remarque de l'entrée d'Harpocration ; numéros de Kassel–Austin non contrôlés sur PCG IV et VI.2."
+ },
+ {
+  "v": 489,
+  "lemme": "κύβδ᾽",
+  "ref": "Macho 308 Gow",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Numéro de Gow non contrôlé (édition absente) ; le texte est cité d'après Athénée 13.580d (entrée « Macho ap. Athen. 13.580d »)."
+ },
+ {
+  "v": 489,
+  "lemme": "ἐχομένη τῆς δάφνης",
+  "ref": "Antike Denkmäler II (1908), pl. 41, fig. 3",
+  "signale_par": "auteur (commentaire, n.)",
+  "raison": "Document iconographique, non textuel ; non consulté."
+ },
+ {
+  "v": 491,
+  "lemme": "ὑπὸ τῶν δούλων",
+  "ref": "Vita Aesopi 32 (G) ; mime de la Moicheutria (P.Oxy. III 413 verso)",
+  "signale_par": "Mastromarco–Totaro 2006 (n. 79)",
+  "raison": "Textes absents du corpus local (DCLP ne donne pas le mime)."
+ },
+ {
+  "v": 491,
+  "lemme": "κὠρεωκόμων",
+  "ref": "IG II² 10, B 4 ; IG II² 1673, 18",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Inscriptions non consultées."
+ },
+ {
+  "v": 491,
+  "lemme": "κὠρεωκόμων",
+  "ref": "Hyp. Lyc. 5 (ὀρεωκόμον καὶ προηγητὴν ἀκολουθεῖν τῷ ζεύγει)",
+  "signale_par": "Blaydes 1880 ; LSJ s.v. προηγητής",
+  "raison": "Lu dans le corpus (Hyp. 1.5, Perseus) mais sans rapport avec le sens obscène ; non retenu (simple attestation du mot)."
+ },
+ {
+  "v": 492,
+  "lemme": "σποδούμεθ᾽",
+  "ref": "Apollod. Car. fr. 5.13 Kock ; Luc. Catapl. 12",
+  "signale_par": "Taillardat § 193",
+  "raison": "Apollodore de Carystos non contrôlé ; le Cataplous de Lucien (Perseus) ne contient aucune forme de σποδεῖν : renvoi probablement inexact."
+ },
+ {
+  "v": 493,
+  "lemme": "ληκώμεθα",
+  "ref": "Eust. in Il. p. 1208, 42 (διαληκᾶσθαι chez Aelius Dionysius, δ 18)",
+  "signale_par": "Theodoridis, apparat de Phot. λ 254",
+  "raison": "Passage d'Eustathe non relu ; le verbe y a le sens de « railler » (διαμωκᾶσθαι), sans rapport direct."
+ },
+ {
+  "v": 494,
+  "lemme": "σκόροδα",
+  "ref": "Lys. 692 ; Ra. 555 ; Lync. fr. 1.7 K.-A.",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Ail comme amuse-bouche : non vérifié faute de temps (pertinence faible)."
+ },
+ {
+  "v": 494,
+  "lemme": "σκόροδα",
+  "ref": "Plaut. Most. 39-48 ; Cic. ad Att. 2.1 (?)",
+  "signale_par": "Blaydes 1880 (citation latine mal océrisée)",
+  "raison": "Renvois illisibles dans l'OCR de Blaydes ; non identifiés avec certitude."
+ },
+ {
+  "v": 495,
+  "lemme": "ὀσφρόμενος",
+  "ref": "Philonid. fr. 2.2 K.-A. (= fr. 3 Kock) ὀσφρομένην",
+  "signale_par": "Austin–Olson 2004 ; Kassel–Austin ad Eup. fr. 7",
+  "raison": "Fragment non retrouvé dans PCG VII (OCR) faute de temps."
+ },
+ {
+  "v": 496,
+  "lemme": "ὑποτοπῆται",
+  "ref": "Th. 1.20.2 ; Lys. 9.4 ; Hp. Art. 33",
+  "signale_par": "Austin–Olson 2004 ; Blaydes 1880",
+  "raison": "Non contrôlés (attestations prosaïques du verbe, pertinence faible)."
+ },
+ {
+  "v": 497,
+  "lemme": "λοιδορεῖ",
+  "ref": "Pi. O. 9.37 ; A. Eu. 206 ; E. Hec. 1237 ; Th. 2.62.1 ; Is. 6.59 ; Pherecr. fr. 152.9",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Simples attestations du verbe (vocabulaire du Ve s.), non retenues."
+ },
+ {
+  "v": 498,
+  "lemme": "ἡμῖν τί τοῦτ᾽ ἔστ᾽;",
+  "ref": "Men. Epitr. 133 ; Sam. 362 ; Diph. fr. 31.18 K.-A. ; Herod. 2.18-19",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Ménandre absent du corpus ; Diphile et Hérondas 2 non contrôlés faute de temps."
+ },
+ {
+  "v": 499,
+  "lemme": "ὡς ἡ γυνὴ δεικνῦσα τἀνδρὶ τοὔγκυκλον",
+  "ref": "Petrus Alfonsi, Disciplina clericalis (exemplum « De lintheo ») et autres contes médiévaux",
+  "signale_par": "auteur (commentaire, d'après V. Coulon, Mélanges Bidez, 1934) ; Sommerstein 1994 (Trenkner)",
+  "raison": "Textes médiévaux non disponibles localement ; à contrôler (le motif : un drap ou un manteau déployé devant le mari pour laisser fuir l'amant)."
+ },
+ {
+  "v": 500,
+  "lemme": "ὑπ᾽ αὐγάς",
+  "ref": "Timaeus Lex. s.v. ὑπ᾽ αὐγάς ; Plb. 5.35.10 ; 10.3.1",
+  "signale_par": "Ruhnken (ap. Fritzsche 1838) ; Blaydes 1880",
+  "raison": "Polybe lu dans le corpus (attestations de la locution, sans rapport avec l'étoffe) ; Timée non contrôlé."
+ },
+ {
+  "v": 504,
+  "lemme": "ὠκυτόκι᾽",
+  "ref": "Ar. fr. 902 K.-A. (τικτικά) ; Phot. s.v. τικτικόν",
+  "signale_par": "Austin–Olson 2004 ; Fritzsche 1838 (Phot. p. 589, 1 : τικτικόν· τὸ ταῖς τικτούσαις διδόμενον φάρμακον. Ἀριστοφάνης)",
+  "raison": "Numéro de Kassel–Austin et glose de Photius non contrôlés."
+ },
+ {
+  "v": 504,
+  "lemme": "ὠκυτόκι᾽",
+  "ref": "Dsc. 5.154 ; Gal. XIV 478 K.",
+  "signale_par": "Sommerstein 1994",
+  "raison": "Non contrôlés (Dioscoride 2.105 et 4.14 attestent l'ὠκυτόκιον, mais pas le passage cité)."
+ },
+ {
+  "v": 504,
+  "lemme": "περιήρχετ᾽",
+  "ref": "Men. Dysk. 534 (οὐδεὶς ἤρχετο)",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Ménandre absent du corpus."
+ },
+ {
+  "v": 505,
+  "lemme": "ἐν χύτρᾳ",
+  "ref": "Aesch. fr. 122 R. (Laïos) ; Soph. fr. 541 R. (Priam)",
+  "signale_par": "Taillardat ; Σ Ar. Vesp. 289",
+  "raison": "Numéros de Radt non contrôlés (Nauck : Aesch. fr. 122, Soph. fr. 489) ; mention reprise dans l'entrée de la scholie aux Guêpes."
+ },
+ {
+  "v": 505,
+  "lemme": "γραῦς",
+  "ref": "Hyp. fr. 205",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Non contrôlé."
+ },
+ {
+  "v": 508,
+  "lemme": "ἄπελθ᾽ ἄπελθ᾽",
+  "ref": "Ter. Ad. 486-487 (Iuno Lucina, fer opem)",
+  "signale_par": "Fritzsche 1838",
+  "raison": "Les Adelphes ne sont pas dans les textes latins locaux."
+ },
+ {
+  "v": 508,
+  "lemme": "μοι δοκῶ",
+  "ref": "Chion. fr. 2.1 ; Men. Dysk. 445 ; Hdt. 2.63.4 ; Lys. 8.1 ; Pl. Phd. 91a",
+  "signale_par": "Austin–Olson 2004",
+  "raison": "Non contrôlés (tour familier ; un seul exemple retenu, Ran. 1421)."
+ }
+]

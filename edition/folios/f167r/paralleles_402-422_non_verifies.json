@@ -68,5 +68,47 @@
   "ref": "IG I³ 52 A 17–18 (συγκλειόντον τὰς θύρας … καὶ συσσεμαινόσθον)",
   "signale_par": "Austin–Olson 2004, p. 184",
   "raison": "inscription : pas de corpus épigraphique local"
+ },
+ {
+  "v": "417",
+  "lemme": "τρέφουσι … κύνας",
+  "ref": "Men. Sam. 14",
+  "signale_par": "Austin–Olson 2004, p. 185 (τρέφω « garder (des chiens) »)",
+  "raison": "Samienne non disponible localement"
+ },
+ {
+  "v": "416",
+  "lemme": "Μολοττικοὺς",
+  "ref": "Cratin. fr. 5 K.-A.",
+  "signale_par": "Austin–Olson 2004, p. 185",
+  "raison": "PCG IV (OCR à 21 %) : fragment non retrouvé ; à contrôler sur l'image"
+ },
+ {
+  "v": "416",
+  "lemme": "Μολοττικοὺς",
+  "ref": "Apollod. 2.7.3 (selon Austin–Olson)",
+  "signale_par": "Austin–Olson 2004, p. 185",
+  "raison": "aucun chien molosse trouvé dans Apollodore (Bibliothèque) par recherche plein texte ; référence à identifier"
+ },
+ {
+  "v": "421",
+  "lemme": "κλῄδια",
+  "ref": "Aristopho fr. 7 K.-A. (clé laconienne)",
+  "signale_par": "van Leeuwen 1904 ; Mastromarco–Totaro 2006, n. 69 ; Austin–Olson 2004, p. 186",
+  "raison": "PCG IV (OCR à 21 %) : page non retrouvée ; concerne surtout le v. 423"
+ },
+ {
+  "v": "422",
+  "lemme": "κακοηθέστατα",
+  "ref": "Men. Asp. 357–358 (κλειδία)",
+  "signale_par": "Austin–Olson 2004, p. 186",
+  "raison": "voir v. 415 : Aspis non disponible localement"
+ },
+ {
+  "v": "419-420",
+  "lemme": "προαιρούσαις λαβεῖν … ἔλαιον",
+  "ref": "Men. Sam. 227 ; 229–230",
+  "signale_par": "Austin–Olson 2004, p. 185–186",
+  "raison": "Samienne non disponible localement"
  }
 ]
