@@ -112,4 +112,54 @@ Les notices sont rangées par page, dans `ravennas/cas/fXXX.md` ; la première, 
 | v. 860 | f172v | f. 172v, l. 26 : σί τ᾽ R^a.c. → σύ τ᾽ R^p.c. ; σοί γ᾽ Zanetti, Gelenius | [`cas/f172v.md`](cas/f172v.md) |
 | v. 870 | f172v | f. 172v, l. 36 : ἐλπίδος R Su. ~ ἡμέρας chez les grammairiens ; la scholie et le *Pélée* de Sophocle | [`cas/f172v.md`](cas/f172v.md) |
 | v. 871 | f172v | f. 172v, l. 37–39 : εὐρι^π (S2) et ὡς περσεύς (main de 1516) ; Εὐρ· ὡς περσεύς Juntine | [`cas/f172v.md`](cas/f172v.md) |
+| vv. 1047–1048 | f175r | f. 175r, l. 3 : ἰ ώ μοι μοί ρασ αν ἔτι κτεδαίμων R ; [ι]ω̣ μοιρ̣[ας P.Oxy. 4935 ; ἀνέτικτε / ἄτεγκτε / ἃν ἔτικτε | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1049 | f175r | f. 175r, l. 4–5 : οὐκεπόψεται (couche R3 confirmée sur επόψετ, ΔB/R −0,42) ; τίσἐμὸν R → τὶ σεμνὸν M ; παρουσι R (sans α) | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1051 | f175r | f. 175r, l. 7 et marge gauche (sch. 2) : τὸν βάρ βαρον R et P.Oxy. 4935 ; la variante διχῶς τ(ὴν) ἄθλιαν (mal lue τὸν ἄθλιον) | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1054 | f175r | f. 175r, l. 10 : λαι μότ(᾽)μήτἀχη δαιμόνων αἰολαν R ; ἀχηδαιμόνων Juntine ; les scholies (σκοτεινήν et λ̸ ἔσχον) | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1056 | f175r | f. 175r, l. 12 : sigle ευρι^π ηχω (S2), trait prolongeant ω et trait sous κηφέα ; Εὐ. Juntine | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1057 | f175r | f. 175r, l. 13 : οἱ θοι· inédit dans R (au lieu de θεοί) et le trait supérieur (x 856–888) : faute d'omission ou contraction θ̄οι ? | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1059 | f175r | f. 175r, l. 15 : ἐπικοκκάστρ⟦ε⟧ϊα· (R^a.c. = M → R^p.c. = Junt.) ; le point dans ἀντω· δὸσ et la Souda (αὐτῷ δὸς) ; lexiques | [`cas/f175r.md`](cas/f175r.md) |
+| vv. 1062–1063 | f175r | f. 175r, l. 18–19 : το σαύτησ R M (τοσαῦτα Junt.) ; ἐλει νῶ σ R (contre Enger) ; dicolon de T, μνη(οσ) orangé de 1516 et [ὑ→ὕ]στερον | [`cas/f175r.md`](cas/f175r.md) |
+| vv. 1065–1069 | f175r | f. 175r, l. 21–26 : le prologue d'Andromède (Eur. fr. 114) ; ἀστερ[ό→ο]… διφρε<ύ>ου (l. 23) ; ἱερᾶς ; sigle ηχω (l. 26) | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1071 | f175r | f. 175r, l. 28–29 : μέροσ ἐξ⟦ελέγχων⟧έλαχον· (autocorrection R1c) ; réfutation d'un fantôme d'OCR de Velsen 1883 | [`cas/f175r.md`](cas/f175r.md) |
+| vv. 1073–1074 | f175r | f. 175r, l. 32–33 : γρ αῦ<σ> (R1c) et στωμυ⟦λ⟧λωμένη· (l. 32) / στωμυλωμένη· (l. 33) ; Brubachiana 1544 contre Grynaeus 1532 | [`cas/f175r.md`](cas/f175r.md) |
+| vv. 1076–1081 | f175r | f. 175r, l. 35–43 : paragraphoi barrées (l. 35 et 39), πα[υ→ῦ]σαι (l. 39), βάλλἐσκόρακασ· (l. 40), τί τὸ κακόν· (l. 41) et la mise en pages de la scène d'Écho | [`cas/f175r.md`](cas/f175r.md) |
+| vv. 1083 et 1087 | f175v | f. 175v, l. 2 et 6 : λαλεῖσ R^a.c. → λαλ[ε]ίσ R^p.c. (sch. 1) ; « ex λαλῖς R² » de Prato au v. 1087 | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1086 | f175v | f. 175v, l. 5 : π⟦ρ⟧ωτετο πωνη· R (ρ gratté, bis) ; πωτε M, Πωτετοπωνή Juntine | [`cas/f175v.md`](cas/f175v.md) |
+| vv. 1088–1089 | f175v | f. 175v, l. 7–8 : κλαύσαιμι (bis) R M Iunt. ; κακ^κ^ασκι / κακκάσκι R (contre Velsen) et sch. 4 | [`cas/f175v.md`](cas/f175v.md) |
+| vv. 1090–1095 | f175v | f. 175v, l. 9–14 : paragraphoi biffées par la main de 1516 (« + »), attribution du v. 1090 (sch. 5) et οὐ κ᾽αἰρήσεισ· (v. 1094, sch. 6) | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1097 | f175v | f. 175v, l. 16 : λαλο κα[ί→ὶ] καταρατο γύναικο· (grave orangé de 1516 sur καὶ ; « sine accentibus » de Velsen 1883 ; Juntine en un mot) | [`cas/f175v.md`](cas/f175v.md) |
+| vv. 1098, 1107 et 1108 | f175v | f. 175v, l. 17, 24 et 25 : notes de personnage de S2 à l'encre orangée (εὐρι^π ὡς περσεύς, κη^δ ὡς ανδρομε^δ, σκυ^θ), repassage de 1516 et mélectures de la Juntine | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1099 | f175v | f. 175v, l. 18 : δι αμεσο (sans υ), faute inédite de R (normalisée par M et la Juntine) | [`cas/f175v.md`](cas/f175v.md) |
+| vv. 1101–1103 | f175v | f. 175v, l. 20 et marge inférieure : supplément marginal de S2, signe gratté sous —+:— (Allen 1896), omission dans M et texte de la Juntine | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1114 | f175v | f. 175v, l. 31 et sch. 15 : τὸ σκυτο μῆ τι· μι κτὸν παίνεται· R (σηντο μήτϊ M) ; κύστο Scaliger / σῦκο Sommerstein ; μικκὸν Bentley / μικρὸ edd. | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1115 | f175v | f. 175v, l. 32 : δεῦρο· δεῦρό R M Iunt. et la suspension κόρ(ησ) (ςς), source de κόρεις dans la Juntine | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1116 | f175v | f. 175v, l. 33 : ἄνθρωποι R^a.c. (accent biffé en ×) → ἀνθρώποι^σι R^p.c. (déjà dans M) ; sigle εὐ gratté en tête | [`cas/f175v.md`](cas/f175v.md) |
+| vv. 1118–1120 | f175v | f. 175v, l. 35–37 et sch. 16–17 : οὐζηλῶσί σε· (ζηλῶ τί σε Juntine), τῶ πρωκτω· (sans second circonflexe), ἐπτόνησασ (ἐπόνησας M) et περανεῖν (sch. 17) | [`cas/f175v.md`](cas/f175v.md) |
+| vv. 1122–1124 | f175v | f. 175v, l. 39–41 : ἔστευνὴν R (ἐς τ᾽ εὐνὴν M), alertes non vérifiées de Velsen 1883 (θ → τ, πρώκτισον) et l'hapax πρώκτισον | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1125 | f175v | f. 175v, l. 42 : δέμασ R M Iunt. (~ δεσμά Grynaeus, Moeris δ 28) ; repentir ^ εὐρ / ʌ de 1516 sur σκ fautif | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1126 | f175v | f. 175v, l. 43 : : καὶ παλῆς ἄρα R^a.c. → τὸ κε⟦ι⟧παλῆσ ἄρα R^p.c. ; perte du changement de locuteur dans M et la Juntine | [`cas/f175v.md`](cas/f175v.md) |
+| vv. 1172–1173 | f176v | f. 176v, l. 4–5 : ἐμὸν⟦γ⟧, εστ[ὶ→ι]ν, ἔφρ[¯(α)ζ]ον et ποεῖν | [`cas/f176v.md`](cas/f176v.md) |
+| vv. 1174–1176 | f176v | f. 176v, l. 6–8 : κ᾽ἀνὰκόλπασον (~ κἀνακάλπασον), Τερηδών / Περσικόν et κωμο τισ (sch. διχ(ῶς) κωμοδρίαν) | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1179 | f176v | f. 176v, l. 11 : ὀρ[χ→κ]ῆσι, fausse coupe de 1516 (σκ· / /) et κωλύσἐγώ | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1180 | f176v | f. 176v, l. 12 : ἐλα⟦μ⟧πρὸσ et ψυλλο κατ[α→ὰ]τ[ο→ὸ] κώδιο | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1185 | f176v | f. 176v, l. 17 : σ[π→τ]εριπὸ, τιτ᾽τὶ᾽ (sch. τὰ τιθθία) et γογγύληι ~ γογγυλί (P.Oxy. 3840) | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1187 et l. 20 | f176v | f. 176v, l. 19–20 : κλαυσ[ε]ῖ, faux sigle γϋ de 1516 et parépigraphe (P.Oxy. 3840) | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1188 | f176v | f. 176v, l. 21 : τὸ ⟦σ⟧ποστίον (rasure antérieure à M) et décalage de la l. 21 | [`cas/f176v.md`](cas/f176v.md) |
+| vv. 1190–1192 | f176v | f. 176v, l. 23–25 : τί οὐκ ἐπιλήσει, surcharge ⟦ο ο⟧ σκ ὂ·, repère « — 4 » et μέλις R M ~ μέλι P.Oxy. 3840 | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1197 | f176v | f. 176v, l. 30 : κέκ᾽ὠδὲν et συμβήνην R M ~ συβήνην Σ Su. Phot. Hsch. | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1198 | f176v | f. 176v, l. 31 : ἔπειτα κ[ω→ο]μίζεισ αυτοῖσ, partage des répliques et ἀκουλούτι R M Iunt. | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1202 | f176v | f. 176v, l. 35 : δ[…→ό]λιε (ο orangé de 1516 en surcharge, ΔB/R +0,84) et καλωσποεῖσ | [`cas/f176v.md`](cas/f176v.md) |
+| vv. 1206–1209 | f176v | f. 176v, l. 39–42 : sigles et repassages de 1516 (κη^δ, :), λέλυσο⟦ν⟧ et confrontation avec P.Oxy. 4935 + 5132 | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1210 | f176v | f. 176v, l. 43 : τυγά[θ→τ]ριον (grattage du θ) et finale -τριον ~ -τριο | [`cas/f176v.md`](cas/f176v.md) |
+| v. 1212 | f177r | f. 177r, l. 2 : ἀπόλωλο᾽; (ἀπόλωλον Junt.) et ἐντευ[θ→τ]ενί· (grattage θ → τ antérieur à M) | [`cas/f177r.md`](cas/f177r.md) |
+| v. 1213 | f177r | f. 177r, l. 3–4 : γρᾶι δι᾽, γρᾶιο·, γρᾶ́ιδιο· (doubles accents des l. 1, 3, 7), οὐκἐπᾶι νῶ (alerte de Velsen) et ἀρ ταμουξία | [`cas/f177r.md`](cas/f177r.md) |
+| v. 1214 | f177r | f. 177r, l. 5 : διέβαλλεμ᾽ὁ γραῦσ· R M Iunt. ~ διέβαλέ μ᾽ ἡ γραῦς Su. δ 892, Eust. ; scholies de S2 | [`cas/f177r.md`](cas/f177r.md) |
+| v. 1215 | f177r | f. 177r, l. 6 : ὀρ τῶ σδὲ σὺβή νη᾽στι· καταβηνη᾽σι γ[ὰ→ά]ρ· (συβήνη / συμβήνη / σιβύνη ; surcharge d'accent) | [`cas/f177r.md`](cas/f177r.md) |
+| v. 1217 | f177r | f. 177r, l. 9 : τὴνγραῦ ἐρωτᾶσ· ή φερεν R ~ γραῦν … ἣ ᾽φέρεν Su. π 1502 ; monogramme χρ de S2 | [`cas/f177r.md`](cas/f177r.md) |
+| vv. 1218–1222 | f177r | f. 177r, l. 8 et 10–15 : stratigraphie des sigles (1516 vs T/M), γέρον → γέρων (v. 1219), repère d 5 et τρέξι de la Juntine (v. 1222) | [`cas/f177r.md`](cas/f177r.md) |
+| v. 1224 | f177r | f. 177r, l. 17 : τῆδἴδὤξ εισ· R M Iunt. (erreur commune A = B corrigée sur l'image ; διώξεις Zanetti, διώξει Elmsley, ᾽ς Cobet) | [`cas/f177r.md`](cas/f177r.md) |
+| v. 1226 | f177r | f. 177r, l. 19 : τρέχενῦν κατὰτοὺσκόρακασ ἐπουρίσασ (alerte sur τρέχε, coupe τοῦ σκόρακας, lacune métrique) | [`cas/f177r.md`](cas/f177r.md) |
+| vv. 1227–1228 | f177r | f. 177r, l. 20 : ἀλλὰπέπυσται· (erreur commune A = B ; πέπαικτ(αι) Σ^R ; πέπαισται déjà Brubachiana 1544), δἤ στι et βαδίζ(ειν) | [`cas/f177r.md`](cas/f177r.md) |
+| v. 1231 | f177r | f. 177r, l. 23–37 : ἀνταδοῖτον· (ἀντιδοῖτον Zanetti 1538, ἀνταποδοῖτον Brubachiana 1544), fin sans souscription et passage direct à l'hypothèse de l'*Assemblée des femmes* | [`cas/f177r.md`](cas/f177r.md) |
 <!-- index : fin -->
