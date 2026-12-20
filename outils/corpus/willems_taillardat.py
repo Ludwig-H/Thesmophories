@@ -53,8 +53,8 @@ def decouper_pages(chemin: Path, statut: str):
     """Découpe un .txt (séparateur \\f) ou un .md vérifié (repères ### [p. ...]) en pages indexables."""
     brut = unicodedata.normalize("NFC", chemin.read_text(encoding="utf-8", errors="replace"))
     if statut == "verifie":
-        # Découpage par repères ### [p. ...]
-        morceaux = re.split(r"(?=^###\s*\[p\.)", brut, flags=re.M)
+        # Découpage par repères ### [...] (ex. ### [p. ...], ### [Tome I, p. ...], etc.)
+        morceaux = re.split(r"(?=^###\s*\[)", brut, flags=re.M)
         pages = []
         for idx, m in enumerate(morceaux, 1):
             m = m.strip()

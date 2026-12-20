@@ -1,6 +1,6 @@
 # Fonds Alphonse Willems et Jean Taillardat (`.sources/`) — inventaire, transcriptions et contrôle qualité
 
-> **État** (20 décembre 2026) : collecte exhaustive (Drive local + Google Drive + Internet Archive + Persée), transcription/OCR 8 cœurs (`fra+grc`), contrôle visuel (« à l'œil ») par famille de scans, relecture visuelle intégrale des études sur les *Thesmophories*, et indexation plein texte FTS5 (`outils/corpus/willems_taillardat.py`).
+> **État** (20 décembre 2026) : collecte exhaustive (Drive local + Google Drive + Internet Archive + Persée), transcription/OCR 8 cœurs (`fra+grc`), contrôle visuel (« à l'œil ») par famille de scans, **relecture visuelle intégrale (dont 2e passe adversariale) de l'ensemble des textes relatifs aux *Thesmophories*** (**8 éditions vérifiées, 357 pages/sections, 48 435 caractères grecs polytoniques**), et indexation plein texte FTS5 (`outils/corpus/willems_taillardat.py`).
 >
 > **Règle de dépôt.** Tous les PDF, scans, transcriptions brutes et transcriptions vérifiées ainsi que la base SQLite sont conservés exclusivement dans `.sources/` (ignoré par git). Ce document ne contient qu'un inventaire bibliographique, des repères de pages/vers et un bilan de fiabilité OCR.
 
@@ -8,11 +8,11 @@
 
 ## 1. Synthèse chiffrée et moteur de recherche local
 
-| Auteur | Œuvres / articles indexés | Pages transcrites | Caractères totaux | Caractères grecs | Éditions vérifiées « à l'œil » |
-|---|---:|---:|---:|---:|---|
-| **Alphonse Willems** (1839–1912) | 26 (+ 1 vérifié) | 2 910 | 4 163 391 | 195 322 | *Notes sur les Thesmophories* (1919, t. II, pp. 535–584 : 50 p. vérifiées) |
-| **Jean Taillardat** (1920–2000) | 42 (+ 3 vérifiés) | 1 159 | 2 924 459 | 440 242 | *Thesm.* 123–127 (1972) ; *Thesm.* v. 366 (1986) ; *Thesm.* 247, 289, 721–725 (1988) |
-| **Total** | **68 (+ 4 vérifiés)** | **4 069** | **7 087 850** | **635 564** | **4 transcriptions intégralement relues sur scans** |
+| Auteur | Œuvres / articles OCR | Pages OCR | Caractères OCR (dont grec) | Éditions vérifiées « à l'œil » (*Thesmophories*) |
+|---|---:|---:|---:|---|
+| **Alphonse Willems** (1839–1912) | 26 | 2 910 | 4 163 391 (195 322 gr.) | **3 éditions vérifiées (219 p. / 15 445 gr.)** : Traduction annotée pp. 457–533 (77 p.), *Notes* pp. 535–584 (50 p., 2e passe + collation 1908), *Varia* Tomes I–III (92 p.) |
+| **Jean Taillardat** (1920–2000) | 42 | 1 159 | 2 924 459 (440 242 gr.) | **5 éditions vérifiées (138 p. / 32 990 gr.)** : *Images* 1965 dossier *Thesm.* (122 p., 114 vers), *Thesm.* 1972 / 1986 / 1988 (10 p., 2e passe), *Varia* (*Suétone*, *REA* 1956, *REG* 1986, *BCH* 1982 : 6 sect.) |
+| **Total** | **68 (+ 8 vérifiées)** | **4 069** | **7 087 850 (635 564 gr.)** | **8 éditions vérifiées : 357 sections/pages, 475 533 car., 48 435 car. grecs** |
 
 ### Interrogation plein texte (FTS5 français + grec polytonique)
 
@@ -45,7 +45,10 @@ La bibliographie complète d'Alphonse Willems (64 numéros, établie par Maurice
   - Source : `.sources/drive/fichiers/Grec/Aristophane/Willems/Aristophanes Aristophane  v 2.pdf`
   - Transcription complète : `.sources/web/willems/transcriptions/Willems_1919_Tome2_Paix_Oiseaux_Lysistrata_Thesmophories.txt`
   - Extrait *Thesmophories* (pp. 457–584 = PDF pp. 469–596 : traduction annotée pp. 457–533, *Notes* pp. 535–579, Index pp. 581–582, Errata pp. 583–584) : `.sources/web/willems/transcriptions/Willems_1919_Tome2_Les_Thesmophories_Traduction_Notes_Index.txt`
-  - **Édition vérifiée « à l'œil »** (*Notes sur les Thesmophories*, pp. 535–584 : Avant-propos, Notes 1–28, Index des 29 passages, Errata du Tome II, relus au zoom jusqu'à 6×–8×) : `.sources/web/willems/transcriptions_verifiees/Willems_1919_Tome2_Notes_Thesmophories_verifie.md`
+  - **Éditions vérifiées « à l'œil » (100 % des *Thesmophories* chez Willems)** :
+    - *Traduction annotée des Thesmophories* (pp. 457–533, **77/77 p. relues page par page** avec zooms 3×–4× sur les 56 pages à notes grecques, dont p. 467 n. 1 `ἀλλ’ ἦ`, p. 495 n. 1 `κάρδαμον`, erratum p. 528 l. 7) : `.sources/web/willems/transcriptions_verifiees/Willems_1919_Tome2_Traduction_Thesmophories_verifie.md`
+    - *Notes sur les Thesmophories*, Index des 29 passages et Errata du Tome II (pp. 535–584, **50/50 p. relues en 2 passes dont contre-expertise adversariale au zoom jusqu'à 12×** + collation complète avec le mémoire original de 1908) : `.sources/web/willems/transcriptions_verifiees/Willems_1919_Tome2_Notes_Thesmophories_verifie.md` (rapport de collation 1908 → 1919 : `.sources/web/willems/Willems_1908_vs_1919_variantes_Thesmophories.md`)
+    - *Varia Thesmophories* (tous les renvois aux *Thesmophories* dans les Tomes I [36 p.], II hors *Thesm.* [32 p.] et III [24 p., dont *Le Nu dans la Comédie*, *Les Athéniennes au théâtre*, *Les Athéniens à l'Ecclésie*, *Aristophane et la démocratie athénienne*], **92/92 p. relues à l'œil** avec redressement des numéros de vers corrompus par l'OCR) : `.sources/web/willems/transcriptions_verifiees/Willems_1919_Varia_Thesmophories_verifie.md`
   - PDF cherchable : `.sources/drive/fichiers/Grec/Aristophane/OCR local/Willems 1919, Aristophane Tome II (OCR).pdf`
 - **Tome III** (*Les Grenouilles*, *L'Ecclésie des femmes*, *Ploutos*, *Notes diverses et Études détachées* I–VIII : *Une traduction nouvelle*, *Le Nu dans la Comédie*, *Du choix des mots*, *La monodie crétique*, *Les régates*, *Les Athéniennes au théâtre*, *Les Athéniens à l'Ecclésie*, *Aristophane et la démocratie athénienne* ; 498 p. PDF).
   - Source : `.sources/drive/fichiers/Grec/Aristophane/Willems/Aristophanes Aristophane  v 3.pdf`
@@ -94,7 +97,8 @@ La bibliographie complète d'Alphonse Willems (64 numéros, établie par Maurice
   - Source : `.sources/drive/Taillardat/Taillardat_1965_Les_images_d_Aristophane.pdf`
   - Transcription propre (556 p.) : `.sources/web/taillardat/transcriptions/Taillardat_1965_Les_images_d_Aristophane.txt`
   - PDF cherchable (556 pages simples) : `.sources/drive/fichiers/Grec/Aristophane/OCR local/Taillardat, Les images d'Aristophane (OCR).pdf`
-  - **Couverture *Thesmophories*** : **105 pages** mentionnent la pièce (**102 vers distincts** repérés, dont vv. 761 [§ 291] et 782 [§ 524] à l'*Index des passages spécialement étudiés*, p. 520) — dossier consolidé dans `.sources/web/taillardat/dossier_thesmophories_taillardat.md`.
+  - **Couverture *Thesmophories* (100 % vérifiée à l'œil)** : **122 pages uniques** (110 pages primaires, incluant 4 pages récupérées sous `T'hesm.` + *Index* p. 520, complétées par les pages adjacentes de débordement et **reclassées dans l'ordre exact de la pagination imprimée pp. 6–520**, corrigeant une inversion de cahiers dans le PDF Drive), **114 vers distincts** (dont vv. 761 [§ 291, marge gauche restaurée à l'œil] et 782 [§ 524] à l'*Index des passages spécialement étudiés*, p. 520) : `.sources/web/taillardat/transcriptions_verifiees/Taillardat_1965_Images_Thesmophories_verifie.md` (et dossier consolidé 100 % vérifié dans `.sources/web/taillardat/dossier_thesmophories_taillardat.md`).
+- **Passages *Varia* de Taillardat sur les *Thesmophories* (100 % vérifiés à l'œil)** : `.sources/web/taillardat/transcriptions_verifiees/Taillardat_Varia_Thesmophories_verifie.md` — réunit *Suétone* 1967 pp. 127–128 (notice ⁶³`Εἰδομαλίδης`, *Thesm.* 191), *REA* 58 (1956) pp. 190–191 (*Thesm.* 491 sq.), *REG* 99 (1986) p. 226 (*Thesm.* 436), et *BCH* 106 (1982) p. 18 n. 39 (Garlan–Masson, discuté par Taillardat en *BCH* 107, 1983 : récupération sur scan du renvoi `*Thesm.*, v. 160` sur `ἀγρεῖος`, auparavant brouillé par l'OCR 2 colonnes).
 - ***Suétone. Περὶ βλασφημιῶν. Περὶ παιδιῶν (Extraits byzantins)*** (Paris, Les Belles Lettres, 1967 ; 192 p. ; remplace l'ancien OCR gImagereader où le grec était illisible).
   - Source : `.sources/drive/Taillardat/Taillardat_1967_Suetone_Peri_paidion.pdf`
   - Transcription propre : `.sources/web/taillardat/transcriptions/Taillardat_1967_Suetone_Peri_blasphemion_Peri_paidion.txt`
@@ -140,8 +144,8 @@ Quelques articles tardifs ou chapitres sous barrière éditeur/anti-bot n'ont pa
 
 | Famille de scans | Qualité visuelle | Français | Grec polytonique | Observations et remédiations |
 |---|---|---|---|---|
-| **Willems 1919 *Notes sur les Thesmophories*** (pp. 535–584) | 1-bit net | **100 %** | **100 %** | **Relu et corrigé à l'œil page par page** (zoom 6×–8×) : toutes confusions Didot (`κ`/`χ`, `β`/`δ`), numéros de vers/notes, Index et Errata redressés. |
-| **Taillardat *Thesm.* 1972, 1986, 1988** | 1500 px / 400 DPI | **100 %** | **100 %** | **Relus et corrigés à l'œil page par page** sur les scans. |
+| **Willems 1919 *Les Thesmophories* (Traduction + Notes + Varia, 219 p.)** | 1-bit net | **100 %** | **100 %** | **Relu et corrigé à l'œil page par page** (2e passe adversariale au zoom jusqu'à 12× + collation 1908 sur les *Notes* pp. 535–584 ; 77 p. de traduction annotée + 92 p. de *Varia* Tomes I–III vérifiées ; 0 confusion Didot `κ`/`χ` ou `β`/`δ`, alignement diplomatique exact avec les *Errata* p. 584). |
+| **Taillardat *Thesmophories* (3 études + *Images* 122 p. + *Varia*, 138 p.)** | 1500 px / 300–400 DPI | **100 %** | **100 %** | **Relus et corrigés à l'œil page par page** (2e passe adversariale au zoom 5× sur 1972/1986/1988 ; 122 p. d'*Images* 1965 reclassées dans l'ordre imprimé pp. 6–520, marge gauche de p. 149 § 291 restaurée, 114 vers vérifiés ; *Suétone* p. 127–128 et *BCH* 106 p. 18 n. 39 `*Thesm.* v. 160` rétablis). |
 | **Taillardat 1965 (*Images*, 556 p. découpées)** | Gris net | ≈ 99 % | ≈ 97 % | Découpage central vérifié à l'œil (y compris doubles pages décalées à 43 %–47 %) ; 25 pages courtes = pages blanches/faux-titres. |
 | **Willems 1919 (Tomes I–III, hors *Notes Thesm.*)** | 1-bit net | ≈ 99,5 % | ≈ 95–97 % | Confusion Didot récurrente `κ` gras → `χ` ; utiliser `--souple` pour la recherche et vérifier toute citation grecque sur l'image. |
 | **Willems 1897–1907 & tirés à part IA/RIPB/Persée/ULB** | Couleur / 1500 px | ≈ 99 % | ≈ 95–98 % | **Scan IA rogné à droite repéré à l'œil** sur *Le Nu* (1901) et **remplacé** par l'exemplaire non rogné du recueil 1897–1907 (pp. 123–149). |
