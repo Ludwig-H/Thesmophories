@@ -25,7 +25,7 @@
 
 ### 1.1 Tableau définitif
 
-Étiquettes du chapitre 1, § 9. Le chapitre 1, § 9.4 fixe les couleurs d'impression (elles sont encore à reporter dans `edition/thesmo.cls`).
+Étiquettes du chapitre 1, § 9. La palette d'impression du chapitre 1, § 9.4 (`mainR1`–`mainR?`, `\Drepasse`, `\Dmine`) est implémentée dans `edition/thesmo.cls`. Voir aussi `ravennas/STRATIGRAPHIE_COUCHES.md` (recensement intégral sur les 30 folios vérifiés, dont les deux lieux `R3` supplémentaires : f. 167v v. 458 et f. 175r v. 1049).
 
 | `main` | Imprimé | Couleur | Qui | Ce qui en relève |
 |---|---|---|---|---|

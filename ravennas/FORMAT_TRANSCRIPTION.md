@@ -109,6 +109,5 @@ Couleur de la main pour tout ce qui n'est pas de `R1` ; ajouts au-dessus en peti
 `⟦ ⟧` pour le gratté ; texte barré pour la biffure ; point souscrit pour le douteux ;
 parenthèses pour les abréviations ; sigles et paragraphoi dans la colonne de gauche ;
 scholies dans la colonne des scholies, à la hauteur de leur ligne d'ancrage. Les attributs
-`repasse` et `instrument` sont conservés dans les données ; leur rendu (pointillé orange
-brûlé, chap. 1, § 9.4) reste à ajouter à `edition/thesmo.cls`, comme la palette du même
-paragraphe.
+`repasse` et `instrument` sont conservés dans les données et rendus dans `edition/thesmo.cls`
+(`\Drepasse`, `\Dmine`, pointillé orange brûlé) avec la palette complète des mains (`mainR1`–`mainR?`).

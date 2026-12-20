@@ -5,10 +5,17 @@ seul témoin médiéval de la pièce, le *Ravennas* (Ravenne, Biblioteca Classen
 ms. 429, milieu du Xᵉ siècle, ff. 162v–177r) : transcription diplomatique, apparat,
 *loci paralleli*, commentaire critique, texte établi, traduction et commentaire.
 
-> **Chantier en cours** (novembre 2026). Le livre se compile déjà en entier (texte, traduction,
-> commentaire). L'[étude graphologique](ravennas/ETUDE_GRAPHOLOGIQUE.md) et la recension sont
-> terminées ; la transcription diplomatique des 30 pages, la scansion, l'apparat et les
-> *loci paralleli* sont en cours. Le PDF de l'édition sera déposé ici dès la première version.
+> **État du chantier** (20 décembre 2026). La **transcription diplomatique intégrale des 30 folios**
+> (ff. 162v–177r : **1 283 lignes matérielles** et **466 scholies** fusionnées, double lecture aveugle,
+> arbitrage, vérification adversariale sur Classense HD + fac-similé de 1904 + cartes d'absorbance B/R,
+> 0 erreur DiploXML) et les 30 `diplo.tex` sont **achevés**. L'[étude stratigraphique des 7 couches de
+> rédaction](ravennas/STRATIGRAPHIE_COUCHES.md) (878 interventions recensées, 4 planches comparatives)
+> complète l'[étude graphologique](ravennas/ETUDE_GRAPHOLOGIQUE.md). Les **30 dossiers critiques**
+> (`edition/donnees/dossiers/`) sont générés, **119 cas philologiques** sont instruits et indexés dans
+> [`CAS_PHILOLOGIQUES.md`](ravennas/CAS_PHILOLOGIQUES.md), et l'apparat critique positif est établi
+> pour 4 folios (`f162v`, `f163r`, `f163v`, `f164v`) ; les *loci paralleli* sont rédigés pour 9 folios
+> (`f162v`–`f166v`) et collectés en JSON pour 12 autres. Le volume complet se compile sans erreur
+> ([`edition/thesmophories.pdf`](edition/thesmophories.pdf)).
 
 ## Conception : une unité de quatre pages (et plus) par folio du manuscrit
 
@@ -29,7 +36,7 @@ GFS Porson (grec établi), Cardo (transcription du manuscrit).
 | Dossier | Contenu |
 |---|---|
 | [`edition/`](edition/) | l'édition : classe LuaLaTeX `thesmo.cls`, document maître `thesmophories.tex`, un dossier par folio (`folios/fXXX/` : `diplo.tex`, `apparat.tex`, `paralleles.tex`, `critique.tex`, `texte.tex`, `commentaire.tex`), données (`donnees/`), [conventions](edition/CONVENTIONS.md) |
-| [`ravennas/`](ravennas/) | le manuscrit : [étude graphologique](ravennas/ETUDE_GRAPHOLOGIQUE.md), [guide de transcription](ravennas/GUIDE_TRANSCRIPTION.md), segmentation des pages, transcription diplomatique (format XML : [spécification](ravennas/FORMAT_TRANSCRIPTION.md)) |
+| [`ravennas/`](ravennas/) | le manuscrit : [étude graphologique](ravennas/ETUDE_GRAPHOLOGIQUE.md), [stratigraphie des couches](ravennas/STRATIGRAPHIE_COUCHES.md), [cas philologiques](ravennas/CAS_PHILOLOGIQUES.md) (119 notices), [guide de transcription](ravennas/GUIDE_TRANSCRIPTION.md), segmentation des pages, transcription diplomatique vérifiée 30/30 (format XML : [spécification](ravennas/FORMAT_TRANSCRIPTION.md)) |
 | [`recherche/`](recherche/) | recension : éditions et sources des conjectures, numérotation des vers, dossier sur le manuscrit, *Monacensis* gr. 492, scholies, papyri, testimonia, métrique, études, corpus numériques |
 | [`outils/`](outils/) | scripts : images (recadrage, segmentation, versions améliorées), corpus grec local et moteur de recherche, extraction des travaux antérieurs, transcription |
 | [`latex/`](latex/) | travaux de l'auteur, version de 2023 (texte, apparat, traduction, commentaire, introduction, annexes, index, figures), source de la présente édition |
