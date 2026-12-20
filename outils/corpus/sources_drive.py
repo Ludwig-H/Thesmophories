@@ -34,8 +34,8 @@ RACINE = ICI.parent.parent
 DRIVE = RACINE / ".sources" / "drive"
 SORTIE = RACINE / ".sources" / "corpus" / "sources_drive.tsv"
 
-# Dossiers de travail de l'auteur (brouillons, articles) : jamais indexés
-EXCLUS = re.compile(r"/Articles/|Grec - commentaire - traduction - apparat/")
+# Dossiers de travail de l'auteur (brouillons, articles) et pages unitaires HathiTrust dupliquées : jamais indexés
+EXCLUS = re.compile(r"/Articles/|Grec - commentaire - traduction - apparat/|Willems/(?:uc1\.b4517639|mdp\.39015051095480|pdfs)/")
 
 # (motif sur le chemin, catégorie, sigle — {1}, {2} = groupes du motif — et traitement éventuel)
 # Catégorie None : fichier à ne jamais lire par sa couche texte.
@@ -50,6 +50,15 @@ REGLES = [
     (r"OCR local/P\.Oxy\. LXXVIII,", "papyrus", "P.Oxy. LXXVIII 5132 (OCR)"),
     (r"OCR local/Schorn 2004, Satyros", "fragments", "Schorn, Satyros (OCR)"),
     (r"OCR local/Taillardat, Les images", "etudes", "Taillardat, Images (OCR)"),
+    (r"OCR local/Taillardat 1967, Suetone", "lexiques", "Taillardat, Suétone Περὶ βλασφημιῶν/παιδιῶν (OCR)"),
+    (r"OCR local/Blanc-Taillardat 1986, Thesmophories", "etudes", "Blanc–Taillardat 1986, Thesm. 366 (OCR)"),
+    (r"OCR local/Taillardat 1995, Ranae 249", "etudes", "Taillardat 1995, Ran. 249 (OCR)"),
+    (r"OCR local/Willems 1919, Aristophane Tome I\b", "editions", "Willems 1919, Aristophane I (OCR)"),
+    (r"OCR local/Willems 1919, Aristophane Tome II\b", "editions", "Willems 1919, Aristophane II (OCR)"),
+    (r"OCR local/Willems 1919, Aristophane Tome III\b", "editions", "Willems 1919, Aristophane III (OCR)"),
+    (r"OCR local/Willems 1908, Notes Thesmophories", "etudes", "Willems 1908, Notes Thesm. & Ploutos (OCR)"),
+    (r"OCR local/Willems 1897-1907, Notes sur Aristophane", "etudes", "Willems 1897–1907, Notes sur Aristophane (OCR)"),
+    (r"OCR local/Aristophane_Thesmophories_v\.366", None, ""),  # doublon de Blanc-Taillardat 1986
     (r"OCR local/Boissonade 1826", "editions", "Boissonade 1826 (OCR)"),
     (r"OCR local/Tragicorum Graecorum Fragmenta, Volume 5", "fragments", "TrGF 5 (Kannicht, OCR)"),
     (r"Lexiques/Hesychius/Hesychius Latte-Cuningham complet", None, ""),  # couche texte brouillée
@@ -105,9 +114,17 @@ REGLES = [
     (r"Eustathe de Thessalonique/.*Odysseam, vol\. 2", "auteurs", "Eust. Od. (Stallbaum) II"),
     (r"Eustathe de Thessalonique/Iliade (\d+ ?- ?\d+) ?Eustathii archiepiscopi", "auteurs", "Eust. Il. (van der Valk) {1}"),
     (r"Eustathe de Thessalonique/Iliade 5-9Commentarii", "auteurs", "Eust. Il. (van der Valk) 5-9"),
-    # PDF image sans couche texte, remplacés par leur version océrisée (outils/corpus/ocr_pdf.py),
-    # rangée dans « Aristophane/OCR local/ »
+    # PDF image sans couche texte ou OCR brouillé, remplacés par leur version océrisée (OCR local/)
     (r"Aristophane/Commedie by Aristofane, Giuseppe Mastromarco", None, ""),
+    (r"Aristophane/Aristophane_Thesmophories_v\.366\.pdf$", None, ""),
+    (r"Aristophane/Les images dAristophane  études de langue et de style", None, ""),
+    (r"Aristophane/v 249 Taillardat Collectanea_Philologica", None, ""),
+    (r"Aristophane/Thesmophories/notessuraristoph00 Willems\.pdf$", None, ""),
+    (r"Aristophane/Willems/Aristophanes Aristophane  v [123]", None, ""),
+    (r"Aristophane/Willems/.*ROC hellenike", None, ""),
+    (r"Aristophane/Willems/Note vers 1341 Guêpes\.pdf$", None, ""),
+    (r"Grec/Taillardat/Les images dAristophane  ROC\.pdf$", None, ""),
+    (r"Grec/Taillardat/Suétone.*ROC gImagereader\.pdf$", None, ""),
 ]
 
 

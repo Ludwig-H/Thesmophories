@@ -554,3 +554,7 @@ Gros ensembles désormais locaux, par volume :
 
 Leur indexation plein texte (`outils/corpus/sources_drive.py` puis `indexer.py`) rend les PDF à couche texte interrogeables par `chercher.py` et par `lexiques_proverbes.py`. Les numérisations sans couche texte restent à océriser au besoin.
 
+## 13. Fonds Alphonse Willems et Jean Taillardat (20 décembre 2026)
+
+Collecte complémentaire sur le web (Internet Archive, Persée : 38 documents Taillardat dont 12 communications dans les *Actes* de la *REG*, 9 tirés à part et 2 articles Persée de Willems), ré-OCR intégral 8 cœurs (`fra+grc`) des ouvrages du Drive (dont *Aristophane* 1919 t. I–III, *Les images d'Aristophane* 1965 découpé en 556 pages simples, *Suétone* 1967, Blanc–Taillardat 1986), contrôle visuel à l'œil, éditions vérifiées sur scans pour les *Thesmophories*, et index FTS5 dédié (`outils/corpus/willems_taillardat.py`) : voir la synthèse dédiée [`recherche/sources_willems_taillardat.md`](sources_willems_taillardat.md).
+

@@ -24,6 +24,7 @@ les scripts et cette notice sont versionnés. Bilan de la couverture et de la fi
 | `ocr_hesychius.py` | Hésychius de Latte–Hansen–Cunningham : OCR reprenable, décodage des polices, découpage en gloses, qualité, tests, contrôle sur l'image |
 | `ocr_pdf.py` | OCR local (Tesseract) d'un PDF image du Drive, ou d'une partie de ses pages : PDF cherchable (image d'origine + couche texte invisible) et texte brut, rangés dans `.sources/drive/fichiers/…/OCR local/` pour que `sources_drive.py` les reprenne (ex. Mastromarco–Totaro 2006) |
 | `sources_drive.py` | dresse la liste locale (non versionnée) des fichiers du Drive de l'auteur à indexer |
+| `willems_taillardat.py` | indexation et recherche FTS5 dédiées (français + grec polytonique + pliage Didot `--souple`) sur les corpus Alphonse Willems et Jean Taillardat dans `.sources/web/` (`recherche/sources_willems_taillardat.md`) |
 | `indexer.py` | construit `.sources/corpus/index.sqlite` (SQLite FTS5), sur 8 processus |
 | `chercher.py` | recherche (mots, expressions, préfixes, NEAR, filtres, contexte, JSON) |
 | `tester.py` | tests de l'index et du moteur de recherche, à relancer après chaque reconstruction |
