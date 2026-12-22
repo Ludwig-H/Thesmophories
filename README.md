@@ -5,16 +5,18 @@ seul témoin médiéval de la pièce, le *Ravennas* (Ravenne, Biblioteca Classen
 ms. 429, milieu du Xᵉ siècle, ff. 162v–177r) : transcription diplomatique, apparat,
 *loci paralleli*, commentaire critique, texte établi, traduction et commentaire.
 
-> **État du chantier** (20 décembre 2026). La **transcription diplomatique intégrale des 30 folios**
+> **État du chantier** (22 décembre 2026). La **transcription diplomatique intégrale des 30 folios**
 > (ff. 162v–177r : **1 283 lignes matérielles** et **466 scholies** fusionnées, double lecture aveugle,
-> arbitrage, vérification adversariale sur Classense HD + fac-similé de 1904 + cartes d'absorbance B/R,
-> 0 erreur DiploXML) et les 30 `diplo.tex` sont **achevés**. L'[étude stratigraphique des 7 couches de
-> rédaction](ravennas/STRATIGRAPHIE_COUCHES.md) (878 interventions recensées, 4 planches comparatives)
-> complète l'[étude graphologique](ravennas/ETUDE_GRAPHOLOGIQUE.md). Les **30 dossiers critiques**
+> arbitrage, vérification adversariale et relecture visuelle intégrale sur Classense HD + fac-similé de 1904
+> + cartes d'absorbance B/R, 0 erreur DiploXML) et les 30 `diplo.tex` sont **achevés**. L'[étude stratigraphique
+> des 7 couches de rédaction](ravennas/STRATIGRAPHIE_COUCHES.md) (879 interventions recensées, 4 planches
+> comparatives) complète l'[étude graphologique](ravennas/ETUDE_GRAPHOLOGIQUE.md). Les **30 dossiers critiques**
 > (`edition/donnees/dossiers/`) sont générés, **119 cas philologiques** sont instruits et indexés dans
 > [`CAS_PHILOLOGIQUES.md`](ravennas/CAS_PHILOLOGIQUES.md), et l'apparat critique positif est établi
 > pour 4 folios (`f162v`, `f163r`, `f163v`, `f164v`) ; les *loci paralleli* sont rédigés pour 9 folios
-> (`f162v`–`f166v`) et collectés en JSON pour 12 autres. Le volume complet se compile sans erreur
+> (`f162v`–`f166v`) et collectés en JSON pour 12 autres ; l'ensemble du manuscrit (`texte.tex`, `apparat.tex`,
+> `critique.tex`, `paralleles.tex`, `commentaire.tex`, `liminaires.tex`, `thesmo.cls`) a été intégralement relu
+> et corrigé. Le volume complet se compile sans erreur ni débordement
 > ([`edition/thesmophories.pdf`](edition/thesmophories.pdf)).
 
 ## Conception : une unité de quatre pages (et plus) par folio du manuscrit

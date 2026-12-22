@@ -36,9 +36,12 @@
   BoldFont=Cardo-Bold, RawFeature={fallback=thesmofb}]{Cardo}
 \newfontfamily\thesmo@metfont{Cardo}[Extension=.ttf, UprightFont=Cardo-Regular, LetterSpace=7]
 \newfontfamily\thesmo@grcaps{GFS Porson}[Scale=0.93, LetterSpace=12, RawFeature={fallback=thesmofb}]
+\newfontfamily\thesmo@scfont{EB Garamond}[Extension=.otf, UprightFont=EBGaramond-Regular,
+  ItalicFont=EBGaramond-Italic, BoldFont=EBGaramond-SemiBold,
+  Numbers=OldStyle, Letters=SmallCaps, LetterSpace=6, RawFeature={fallback=thesmofb}]
 \newcommand\diplofont{\sffamily}
 \newcommand\metfont{\thesmo@metfont}
-\newcommand\petcap[1]{{\addfontfeature{Letters=SmallCaps, LetterSpace=6}#1}}
+\newcommand\petcap[1]{{\thesmo@scfont #1}}
 \newcommand\capsgr[1]{{\thesmo@grcaps #1}}
 \frenchsetup{AutoSpacePunctuation=true}
 
@@ -597,8 +600,9 @@
               {
                 \hfill
                 { \metfont \fontsize{8}{10}\selectfont \color{gris} \l_thesmo_met_tl }
-                \hbox_to_wd:nn { \l_thesmo_colw_dim }
-                  { \skip_horizontal:n { 1.6mm } { \fontsize{7.5}{10}\selectfont \color{gris} \l_thesmo_colon_tl } \hfil }
+                \hbox_set:Nn \l_thesmo_meas_box { \fontsize{7.5}{10}\selectfont \color{gris} \l_thesmo_colon_tl }
+                \hbox_to_wd:nn { \dim_max:nn { \l_thesmo_colw_dim } { \box_wd:N \l_thesmo_meas_box + 1.6mm } }
+                  { \skip_horizontal:n { 1.6mm } \box_use:N \l_thesmo_meas_box \hfil }
               }
             \strut
           }
@@ -609,7 +613,27 @@
         \l_thesmo_frsize_tl
         \noindent
         \hbox_to_wd:nn { \l_thesmo_num_dim } { { \footnotesize \color{gris} \l_thesmo_numshow_tl } \hfil }
-        \hbox_to_wd:nn { \l_thesmo_spkF_dim } { \hfil \petcap { \small #3 } \hspace{4mm} }
+        \tl_if_blank:nTF {#3}
+          { \hbox_to_wd:nn { \l_thesmo_spkF_dim } { \hfil } }
+          {
+            \hbox_set:Nn \l_thesmo_meas_box { \petcap { \small #3 } }
+            \dim_compare:nNnTF { \box_wd:N \l_thesmo_meas_box } > { \l_thesmo_spkF_dim - 4mm }
+              {
+                \hbox_to_wd:nn { \l_thesmo_spkF_dim }
+                  {
+                    \vtop
+                      {
+                        \hsize = \dim_eval:n { \l_thesmo_spkF_dim - 4mm }
+                        \leftskip = 0pt plus 1fil \rightskip = 0pt \parfillskip = 0pt
+                        \hyphenpenalty = 10000
+                        \fontsize{8.5}{10}\selectfont
+                        \noindent \strut \petcap{#3}
+                      }
+                    \hspace{4mm}
+                  }
+              }
+              { \hbox_to_wd:nn { \l_thesmo_spkF_dim } { \hfil \box_use:N \l_thesmo_meas_box \hspace{4mm} } }
+          }
         \vtop
           {
             \hsize = \dim_eval:n { \textwidth - \l_thesmo_spkF_dim - \l_thesmo_num_dim }
@@ -804,6 +828,7 @@
     \tl_gset:Nn \g_thesmo_fvv_tl {#2}
     \tl_gset:Nn \g_thesmo_fimage_tl {#3}
     \box_gclear:N \g_thesmo_cont_box
+    \bool_gset_false:N \g_thesmo_cont_full_bool
   }
   { }
 
@@ -893,14 +918,29 @@
             \hbox_to_wd:nn { \l_thesmo_dtxt_dim }
               {
                 \dim_compare:nNnTF { \box_wd:N \l_thesmo_meas_box } > { \l_thesmo_dtxt_dim }
-                  { %% ligne trop longue : resserrement horizontal, au plus de 28 %
+                  { %% ligne trop longue : ajustement dans la colonne (réduction verticale modérée si < 72 %)
+                    \fp_set:Nn \l_thesmo_scale_fp
+                      { \dim_to_fp:n { \l_thesmo_dtxt_dim } / \dim_to_fp:n { \box_wd:N \l_thesmo_meas_box } }
                     \box_scale:Nnn \l_thesmo_meas_box
-                      { \fp_max:nn { 0.72 } { \dim_to_fp:n { \l_thesmo_dtxt_dim } / \dim_to_fp:n { \box_wd:N \l_thesmo_meas_box } } }
-                      { 1 }
+                      { \fp_use:N \l_thesmo_scale_fp }
+                      { \fp_min:nn { 1 } { \fp_max:nn { 0.78 } { \l_thesmo_scale_fp / 0.72 } } }
                     \box_use:N \l_thesmo_meas_box \hss }
                   { \box_use:N \l_thesmo_meas_box \hfil }
               }
-            \hbox_to_wd:nn { \l_thesmo_dvnum_dim } { \hfil { \scriptsize \color{gris} #4 } }
+            \seq_set_split:Nnn \l_tmpa_seq {,} {#4}
+            \int_compare:nNnTF { \seq_count:N \l_tmpa_seq } > {2}
+              { \tl_set:Nx \l_tmpb_tl { \seq_item:Nn \l_tmpa_seq {1} – \seq_item:Nn \l_tmpa_seq {-1} } }
+              { \tl_set:Nn \l_tmpb_tl {#4} }
+            \hbox_set:Nn \l_thesmo_meas_box { \scriptsize \color{gris} \l_tmpb_tl }
+            \dim_compare:nNnT { \box_wd:N \l_thesmo_meas_box } > { \l_thesmo_dvnum_dim }
+              {
+                \fp_set:Nn \l_thesmo_scale_fp
+                  { \dim_to_fp:n { \l_thesmo_dvnum_dim } / \dim_to_fp:n { \box_wd:N \l_thesmo_meas_box } }
+                \box_scale:Nnn \l_thesmo_meas_box
+                  { \fp_use:N \l_thesmo_scale_fp }
+                  { \fp_min:nn { 1 } { \fp_max:nn { 0.80 } { \l_thesmo_scale_fp / 0.85 } } }
+              }
+            \hbox_to_wd:nn { \l_thesmo_dvnum_dim } { \hfil \box_use:N \l_thesmo_meas_box }
             \vrule width 0pt depth 0.28\l_thesmo_dbs_dim
           }
       }
@@ -912,13 +952,18 @@
   { \seq_gput_right:Nn \g_thesmo_sch_seq { {#2} {#1} {#3} } }
 \seq_new:N \l_thesmo_appplace_seq
 \seq_new:N \l_thesmo_schplace_seq
+\box_new:N \g_thesmo_appsuite_box
 \box_new:N \g_thesmo_schsuite_box
+\fp_new:N \l_thesmo_scale_fp
 \dim_new:N \l_thesmo_dsch_base_dim \dim_set:Nn \l_thesmo_dsch_base_dim {33mm}
 \dim_new:N \l_thesmo_dapp_min_dim  \dim_set:Nn \l_thesmo_dapp_min_dim {38mm}
-\dim_new:N \l_thesmo_dcol_lim_dim    % bas autorisé des colonnes (bas du bloc de texte + 2 lignes)
+\dim_new:N \l_thesmo_dcol_lim_dim    % bas autorisé des scholies (bas du bloc de texte + 2 lignes)
+\dim_new:N \l_thesmo_dapp_lim_dim    % bas autorisé de l'apparat (hauteur utile de page − 6 pt)
 \dim_new:N \l_thesmo_essai_dim       % bas d'une colonne, composée à vide
 \bool_new:N \l_thesmo_continuer_bool
 \bool_new:N \l_thesmo_debord_bool
+\bool_new:N \g_thesmo_cont_full_bool
+\tl_new:N \l_thesmo_appsuite_tl
 \tl_new:N \l_thesmo_schsuite_tl
 %% corps d'une entrée : {ligne}{place}{texte} pour une scholie, {ligne}{texte} pour l'apparat
 \cs_new_protected:Npn \thesmo_sch_corps:nnn #1#2#3
@@ -1018,9 +1063,36 @@
           { \sort_return_swapped: } { \sort_return_same: }
       }
     \thesmo_largeur_scholies:
-    %% placement
+    %% placement de l'apparat (avec trop-plein vers « apparat critique (suite) » si > hauteur utile)
+    \dim_set:Nn \l_thesmo_dapp_lim_dim { \l_thesmo_H_dim - 6pt }
+    \bool_set_false:N \l_thesmo_debord_bool
+    \tl_clear:N \l_thesmo_appsuite_tl
     \seq_map_inline:Nn \l_thesmo_appplace_seq
-      { \thesmo_anchor_at:nnn {app} { \use_i:nn ##1 } { \thesmo_app_corps:nn ##1 } }
+      {
+        \bool_if:NF \l_thesmo_debord_bool
+          {
+            \vbox_set_top:Nn \l_thesmo_entry_box { \thesmo_app_corps:nn ##1 }
+            \thesmo_pos_entree:nn { \use_i:nn ##1 } { \g_thesmo_dapp_cur_dim }
+            \dim_compare:nNnT
+              { \l_tmpa_dim + \box_ht:N \l_thesmo_entry_box + \box_dp:N \l_thesmo_entry_box } > { \l_thesmo_dapp_lim_dim }
+              { \bool_set_true:N \l_thesmo_debord_bool }
+          }
+        \bool_if:NTF \l_thesmo_debord_bool
+          { \tl_put_right:Nn \l_thesmo_appsuite_tl { \thesmo_app_suite:nn ##1 } }
+          { \thesmo_anchor_at:nnn {app} { \use_i:nn ##1 } { \thesmo_app_corps:nn ##1 } }
+      }
+    \box_gclear:N \g_thesmo_appsuite_box
+    \tl_if_empty:NF \l_thesmo_appsuite_tl
+      {
+        \vbox_gset:Nn \g_thesmo_appsuite_box
+          {
+            \hsize = \l_thesmo_commcol_dim \l_thesmo_bottomsize_tl
+            \noindent \petcap{apparat~critique~(suite)} \par \vspace{1pt}
+            \l_thesmo_appsize_tl \raggedright \parindent=0pt
+            \l_thesmo_appsuite_tl \par
+          }
+      }
+    %% placement des scholies (avec trop-plein vers « scholies (suite) »)
     \bool_set_false:N \l_thesmo_debord_bool
     \tl_clear:N \l_thesmo_schsuite_tl
     \seq_map_inline:Nn \l_thesmo_schplace_seq
@@ -1051,6 +1123,10 @@
       }
     \seq_gclear:N \g_thesmo_app_seq
     \seq_gclear:N \g_thesmo_sch_seq
+  }
+\cs_new_protected:Npn \thesmo_app_suite:nn #1#2
+  {
+    \noindent \hangindent=1em \hangafter=1 \strut #2 \strut \par \vspace{1.2pt}
   }
 \cs_new_protected:Npn \thesmo_sch_suite:nnn #1#2#3
   {
@@ -1101,31 +1177,46 @@
         \vbox_top:n { \hsize=\l_thesmo_dapp_dim \offinterlineskip \tex_hrule:D height 0pt \scan_stop: \vbox_unpack_drop:N \g_thesmo_dapp_box }
       }
     \dim_set:Nn \l_thesmo_dtop_dim { \box_ht:N \l_thesmo_left_box + \box_dp:N \l_thesmo_left_box }
-    %% registres du bas : loci paralleli puis commentaire critique, en flux sur deux colonnes
+    %% registres du bas : apparat/scholies (suite), loci paralleli puis commentaire critique, en flux sur deux colonnes
     \vbox_set:Nn \l_thesmo_tmp_box
       {
+        \box_if_empty:NF \g_thesmo_appsuite_box { \vbox_unpack_drop:N \g_thesmo_appsuite_box \vspace{4pt} }
         \box_if_empty:NF \g_thesmo_schsuite_box { \vbox_unpack_drop:N \g_thesmo_schsuite_box \vspace{4pt} }
         \box_if_empty:NF \g_thesmo_par_box { \vbox_unpack_drop:N \g_thesmo_par_box \vspace{4pt} }
         \box_if_empty:NF \g_thesmo_crit_box { \vbox_unpack_drop:N \g_thesmo_crit_box }
       }
     \dim_set:Nn \l_thesmo_h_dim { \l_thesmo_H_dim - \l_thesmo_dtop_dim - \l_thesmo_commsep_dim }
-    %% registres très longs : la hauteur totale n'est évaluée par TeX que si elle reste en deçà de deux colonnes
-    \thesmo_box_total_lt:NnTF \l_thesmo_tmp_box { 2\l_thesmo_h_dim }
-      { \dim_set:Nn \l_tmpa_dim { \box_ht:N \l_thesmo_tmp_box + \box_dp:N \l_thesmo_tmp_box } }
-      { \dim_set_eq:NN \l_tmpa_dim \c_max_dim }
-    \dim_compare:nNnTF { \l_tmpa_dim } < { 2\l_thesmo_h_dim }
+    \bool_gset_false:N \g_thesmo_cont_full_bool
+    \dim_compare:nNnTF { \l_thesmo_h_dim } < { 30pt }
       {
-        %% équilibrage des deux colonnes
-        \dim_set:Nn \l_thesmo_mid_dim { \l_tmpa_dim / 2 + 6pt }
-        \vbox_set:Nn \l_thesmo_part_box { \vbox_unpack:N \l_thesmo_tmp_box }
-        \vbox_set_split_to_ht:NNn \l_thesmo_c_box \l_thesmo_part_box { \l_thesmo_mid_dim }
-        \vbox_set_split_to_ht:NNn \l_thesmo_cc_box \l_thesmo_part_box { \l_thesmo_mid_dim }
-        \box_gclear:N \g_thesmo_cont_box
+        \box_clear:N \l_thesmo_c_box
+        \box_clear:N \l_thesmo_cc_box
+        \thesmo_box_total_lt:NnTF \l_thesmo_tmp_box { 1pt }
+          { \box_gclear:N \g_thesmo_cont_box }
+          {
+            \vbox_gset:Nn \g_thesmo_cont_box { \vbox_unpack_drop:N \l_thesmo_tmp_box }
+            \bool_gset_true:N \g_thesmo_cont_full_bool
+          }
       }
       {
-        \vbox_set_split_to_ht:NNn \l_thesmo_c_box \l_thesmo_tmp_box { \l_thesmo_h_dim }
-        \vbox_set_split_to_ht:NNn \l_thesmo_cc_box \l_thesmo_tmp_box { \l_thesmo_h_dim }
-        \vbox_gset:Nn \g_thesmo_cont_box { \vbox_unpack_drop:N \l_thesmo_tmp_box }
+        %% registres très longs : la hauteur totale n'est évaluée par TeX que si elle reste en deçà de deux colonnes
+        \thesmo_box_total_lt:NnTF \l_thesmo_tmp_box { 2\l_thesmo_h_dim }
+          { \dim_set:Nn \l_tmpa_dim { \box_ht:N \l_thesmo_tmp_box + \box_dp:N \l_thesmo_tmp_box } }
+          { \dim_set_eq:NN \l_tmpa_dim \c_max_dim }
+        \dim_compare:nNnTF { \l_tmpa_dim } < { 2\l_thesmo_h_dim }
+          {
+            %% équilibrage des deux colonnes
+            \dim_set:Nn \l_thesmo_mid_dim { \l_tmpa_dim / 2 + 6pt }
+            \vbox_set:Nn \l_thesmo_part_box { \vbox_unpack:N \l_thesmo_tmp_box }
+            \vbox_set_split_to_ht:NNn \l_thesmo_c_box \l_thesmo_part_box { \l_thesmo_mid_dim }
+            \vbox_set_split_to_ht:NNn \l_thesmo_cc_box \l_thesmo_part_box { \l_thesmo_mid_dim }
+            \box_gclear:N \g_thesmo_cont_box
+          }
+          {
+            \vbox_set_split_to_ht:NNn \l_thesmo_c_box \l_thesmo_tmp_box { \l_thesmo_h_dim }
+            \vbox_set_split_to_ht:NNn \l_thesmo_cc_box \l_thesmo_tmp_box { \l_thesmo_h_dim }
+            \vbox_gset:Nn \g_thesmo_cont_box { \vbox_unpack_drop:N \l_thesmo_tmp_box }
+          }
       }
     \cleardoublepage@even
     \entetes { \petcap{Codex~Ravennas~429}~·~f.~\g_thesmo_folio_tl } { \g_thesmo_fvv_tl }
@@ -1160,7 +1251,8 @@
       {
         \thesmo_add_item:n
           {
-            \noindent { \petcap{loci~paralleli~et~commentaire~critique}~(suite) } \par \vspace{1pt}
+            \bool_if:NF \g_thesmo_cont_full_bool
+              { \noindent { \petcap{loci~paralleli~et~commentaire~critique}~(suite) } \par \vspace{1pt} }
             \fontsize{8.2}{10.1}\selectfont \vbox_unpack_drop:N \g_thesmo_cont_box \par \vspace{4pt}
           }
       }
