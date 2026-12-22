@@ -1713,7 +1713,7 @@
   "categorie": "aristophane",
   "ref": "Ar. Th. 372–374",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:373-375",
-  "citation": "ἄκουε πᾶς. ἔδοξε τῇ βουλῇ τάδε / τῇ τῶν γυναικῶν· Τιμόκλει᾽ ἐπεστάτει, / Λύσιλλ᾽ ἐγραμμάτευεν, εἶπε Ζωστράτη·",
+  "citation": "ἄκουε πᾶς. ἔδοξε τῇ βουλῇ τάδε / τῇ τῶν γυναικῶν· Τιμόκλει᾽ ἐπεστάτει, / Λύσιλλ᾽ ἐγραμμάτευεν, εἶπε Σωστράτη·",
   "traduction": "Écoutez tous. Il a plu au conseil des femmes : Timocleia présidait, Lysilla était greffière, Zostrate a fait la proposition",
   "verifie": "corpus",
   "verification": "sqlite Ar. Thesm. 373–375 (Perseus ; = 372–374 de la numérotation usuelle)",

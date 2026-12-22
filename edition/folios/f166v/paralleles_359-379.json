@@ -2647,7 +2647,7 @@
  },
  {
   "v": "372-374",
-  "lemme": "τῇ τῶν γυναικῶν· Τιμόκλει᾽ ἐπεστάτει, Λύσιλλ᾽ ἐγραμμάτευεν, εἶπε Ζωστράτη",
+  "lemme": "τῇ τῶν γυναικῶν· Τιμόκλει᾽ ἐπεστάτει, Λύσιλλ᾽ ἐγραμμάτευεν, εἶπε Σωστράτη",
   "categorie": "testimonium",
   "ref": "Satyr. Vit. Eur. (P.Oxy. IX 1176) fr. 39 col. xii 1–7",
   "urn": "",
@@ -2657,7 +2657,7 @@
   "verification": "Hunt, P.Oxy. IX (1912), p. 155 (image lue : .sources/web/papyrus/POxy_IX, p. PDF 173) ; diplomatique : [. . .]κωναρ | [. . . . .]ειαεπε | [. .]ατειλυσιλ | [. . .]γραμμα|τευενειπε | σωστρατη·",
   "signale_par": "testimonia de l’auteur ; commentaire critique de l’auteur (v. 373) ; recherche/papyrus.md § 3.4",
   "pertinence": 3,
-  "remarque": "le papyrus avait un autre nom que Τιμόκλει᾽ (κων αρ[…]) : Ἀρ[χίκλ]ει᾽ Hunt, retenu par Austin–Olson 2004, p. 172 ; Σωστράτη comme R (la présente édition imprime Ζωστράτη, forme de la numérisation Perseus : voir recherche/papyrus.md) ; la citation des vv. 335–337 suit"
+  "remarque": "le papyrus avait un autre nom que Τιμόκλει᾽ (κων αρ[…]) : Ἀρ[χίκλ]ει᾽ Hunt, retenu par Austin–Olson 2004, p. 172 ; Σωστράτη comme R et la présente édition (Perseus numérisait fautivement Ζωστράτη : voir recherche/papyrus.md) ; la citation des vv. 335–337 suit"
  },
  {
   "v": "372",
@@ -2829,7 +2829,7 @@
  },
  {
   "v": "372-374",
-  "lemme": "εἶπε Ζωστράτη",
+  "lemme": "εἶπε Σωστράτη",
   "categorie": "prose",
   "ref": "Luc. Nec. 20",
   "urn": "urn:cts:greekLit:tlg0062.tlg035.perseus-grc2:20",
@@ -3011,7 +3011,7 @@
  },
  {
   "v": "374",
-  "lemme": "εἶπε Ζωστράτη",
+  "lemme": "εἶπε Σωστράτη",
   "categorie": "aristophane",
   "ref": "Ar. Nub. 678",
   "urn": "urn:cts:greekLit:tlg0019.tlg003.perseus-grc2:678",
@@ -3039,7 +3039,7 @@
  },
  {
   "v": "374",
-  "lemme": "εἶπε Ζωστράτη",
+  "lemme": "εἶπε Σωστράτη",
   "categorie": "aristophane",
   "ref": "Ar. Vesp. 1396–1397",
   "urn": "urn:cts:greekLit:tlg0019.tlg004.perseus-grc2:1396",
@@ -3053,7 +3053,7 @@
  },
  {
   "v": "374",
-  "lemme": "εἶπε Ζωστράτη",
+  "lemme": "εἶπε Σωστράτη",
   "categorie": "aristophane",
   "ref": "Ar. Eccl. 41",
   "urn": "urn:cts:greekLit:tlg0019.tlg010.perseus-grc2:41",
@@ -3067,7 +3067,7 @@
  },
  {
   "v": "374",
-  "lemme": "εἶπε Ζωστράτη",
+  "lemme": "εἶπε Σωστράτη",
   "categorie": "scholies",
   "ref": "Σ Nub. 678 (Dübner, p. 113, col. b, 5–7)",
   "urn": "ia:scholiagraecain00unkngoog#n167",
@@ -3109,7 +3109,7 @@
  },
  {
   "v": "374",
-  "lemme": "εἶπε Ζωστράτη",
+  "lemme": "εἶπε Σωστράτη",
   "categorie": "prose",
   "ref": "Lys. 1.22",
   "urn": "urn:cts:greekLit:tlg0540.tlg001.perseus-grc2:22",

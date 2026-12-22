@@ -830,7 +830,7 @@
     \box_gclear:N \g_thesmo_cont_box
     \bool_gset_false:N \g_thesmo_cont_full_bool
   }
-  { }
+  { \directlua{collectgarbage("collect")} }
 
 \NewDocumentEnvironment{diplomatique}{ O{} }
   {
