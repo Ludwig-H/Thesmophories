@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <page folio="166r" image="08_f166r_classense168r_vv0295-0336.jpg" vers="294-336">
   <lignes>
-    <l n="1" v="294" retrait="2">δούλοισ γὰρ οὐκἔξεστ᾽ἀκούειν τῶν λόγων</l>
+    <l n="1" v="294" retrait="2">δούλοισ γὰρ οὐκέξεστ᾽ἀκούειν τῶν λόγων</l>
     <l n="2" v="295" retrait="7"><del type="grattage" main="R?"><gap n="3" unite="lettres" raison="grattage"/></del><nota main="Rrec"><ras main="Rrec">κ<unclear cert="moyenne">ή</unclear>ρυξ</ras></nota>ε<subst main="Rrec"><del type="surcharge">υ</del><add place="ligne">ὐ</add></subst>φη μί ἐστω</l>
     <l n="3" v="296" retrait="7">ευφη μι ἔστω</l>
     <l n="4" retrait="7">εὔχεσθεταῖν θεσμοφόροιν·</l>
@@ -20,7 +20,7 @@
     <l n="17" v="310">τα<unclear cert="moyenne">ῦ</unclear>τ<unclear cert="moyenne">᾽</unclear>ε<unclear cert="moyenne">ὐ</unclear>χεσθε· καὶ ὑμῖν αὐταῖσ τἀγαθά·</l>
     <l n="18" v="311">ϊ ὴ παιών· ἰ ὴ παιών·<unclear cert="faible">·</unclear> ἰὴ παιών· χαίρωμεν·<signe type="repere" main="Rrec" instrument="mine">—</signe></l>
     <l n="19" v="312" retrait="6"><nota main="R2"><hi rend="monogramme">χρ</hi></nota>δεχό μεσθα καὶ θεῶν γένοσ</l>
-    <l n="20" v="313" retrait="6">λιτό μεσθαταῖ σδἐπευχαῖσ</l>
+    <l n="20" v="313" retrait="6">λιτό μεσθαταῖ σδ᾽επευχαῖσ</l>
     <l n="21" v="314" retrait="7">φαν έντασ ἐπιχαρῆναι·</l>
     <l n="22" v="315" retrait="6">ζεῦ μεγαλώνυμε· χρυσολύρατε·</l>
     <l n="23" v="316" retrait="7">δῆλον <subst main="Rrec"><del type="surcharge"><unclear cert="moyenne">ὣ</unclear></del><add place="ligne">ὃ</add></subst>σ ἔχεισ ἱ ερ<subst main="R?"><del type="surcharge">ὰ</del><add place="ligne">ά</add></subst>ν·</l>
@@ -33,10 +33,10 @@
     <l n="30" v="323,324" retrait="6">αλιμέδον· προλιπὼν·</l>
     <l n="31" retrait="6">μυχὸν ἰ χθυό εντ᾽οἰ στροδόνητον</l>
     <l n="32" v="325" retrait="7">νηρέοσ· ἐναλίουτεκόραι·</l>
-    <l n="33" v="326" retrait="7">ν <unclear cert="moyenne">ύ</unclear>μφαι τὀ ρείπλαγκτοι·</l>
+    <l n="33" v="326" retrait="7">ν <unclear cert="moyenne">ύ</unclear>μφαι τ᾽ο ρείπλαγκτοι·</l>
     <l n="34" v="327,328" retrait="5">χρυσ<subst main="R?"><del type="surcharge">ε<unclear cert="moyenne">ὰ</unclear></del><add place="ligne">έα</add></subst>τε φόρμιγξ· ἰαχήσειεν ἐπευχαῖσ</l>
     <l n="35" v="329" retrait="6">ἡ μετέραισ τελέωσ</l>
-    <l n="36" retrait="6">δἐκκλη σιάσαι μὲν ἀθηναίων</l>
+    <l n="36" retrait="6">δ᾽εκκλη σιάσαι μὲν ἀθηναίων</l>
     <l n="37" v="330" retrait="7">εὐγενεῖσ γυναῖκεσ·</l>
     <l n="38" v="331"><nota main="Rrec">κηρ<signe type="autre" main="Rrec">~</signe></nota>εὔχεσθετοῖσθεοῖσι τοῖσ ὀλυμπίοισ·</l>
     <l n="39" v="332">καὶ ταῖσ ὀλυμπίαισι· καὶ τοῖσπ<unclear cert="moyenne">υ</unclear>θίοισ</l>

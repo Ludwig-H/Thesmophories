@@ -52,7 +52,7 @@
 - *Sigles* en petites majuscules ou semi-onciale, à lettre suscrite, à gauche de la paragraphos sans la recouvrir, ou dans l'interligne au-dessus d'un dicolon.
 - *Minuscule* : série continue de scholies à lemmes semi-onciaux au f. 162v (marges supérieure et extérieure ; un peu inclinée, irrégulière, à capitales mêlées) ; lettres et mots ajoutés au texte ; grande minuscule penchée à capitales des vv. 1102–1103.
 
-Un changement d'écriture dans une note n'est pas un changement de main (f. 175r, l. 10 ; f. 162v). Marques communes : esprit en équerre « ⊢ », circonflexe en « ^ », θ suscrit en lentille barrée.
+Un changement d'écriture dans une note n'est pas un changement de main (f. 175r, l. 10 ; f. 162v). Marques communes : circonflexe en « ^ », θ suscrit en lentille barrée. L'esprit en équerre « ⊢ » ne lui est pas propre : T l'écrit aussi (ἃ, f. 171v l. 1 ; εὐκύκλου, f. 174r l. 10).
 
 **M (`Rsch`).** Minuscule **ronde et droite**, lettres espacées et régulières, plume assez épaisse, corps de 10–14 px, ν final plongeant, κ en « lc », ξ en « ʒ » à longue queue. Elle se distingue de la minuscule à lemmes de S2 par l'axe et l'espacement, non par le module. Elle n'existe qu'à la marge intérieure du f. 162v, aux l. 28–29 (λεί^π(ει) τὸ ἔνθα…) et 30–33 (ἐπειδὴ οὐ πάλαι…). L'encre n'y discrimine pas. Noter en `<note>` « T ? ».
 
@@ -84,7 +84,7 @@ Trois avertissements, tous vérifiés.
 1. Tracé orangé : `Rrec`. S'il a la forme de S2 et que M l'atteste : `R2` + `repasse="Rrec"`. S'il n'a pas la forme de S2 mais que M a un sigle au même lieu : `Rrec`, note « sigle attesté par M » (vv. 211, 295, 380, 443, 582, 584, 1002, 1084–1085, 1165, 1218). L'absence dans M ne donne jamais à elle seule un tracé brun à `Rrec`.
 2. Matière grise sans charge : `Rrec` + `instrument="mine"` si elle coïncide avec une coupure de la Juntine ; sinon `Rmod` + `instrument="crayon"`.
 3. Encre brun-noir sur lettres entières : `R3`.
-4. Sinon, la forme : semi-onciale, Ν oncial, esprit en équerre, minuscule penchée à capitales → `R2` ; même module et même ductus que le texte → `R1c` ; minuscule ronde détachée de la marge intérieure du f. 162v → `Rsch`. L'absence de ces traits n'exclut pas S2.
+4. Sinon, la forme : semi-onciale, Ν oncial, minuscule penchée à capitales → `R2` (un esprit en équerre ne suffit pas : T en a aussi) ; même module et même ductus que le texte → `R1c` ; minuscule ronde détachée de la marge intérieure du f. 162v → `Rsch`. L'absence de ces traits n'exclut pas S2.
 5. À défaut : `R?`, avec l'attribution de la littérature en note (« R² Velsen »). On n'adopte jamais une attribution de Velsen que l'image ne permet pas de contrôler.
 
 M se consulte dans `.sources/web/ravennas/apographes/Monacensis_gr_492/` ; un relevé (`.travail/mu2/lectures_G.tsv`) sert de guide, non d'autorité. Ses images sont en niveaux de gris, et ses sigles au minium sont pâles : la pâleur n'y dit rien de l'encre de R.
@@ -106,6 +106,7 @@ M se consulte dans `.sources/web/ravennas/apographes/Monacensis_gr_492/` ; un re
 | « +: » des vv. 1102–1103 | `R?`, note « orangé » | renvoi de S2 repassé, ou de 1516 |
 | ÷ ondulés et ·/· du v. 647 | `R?` | encre proche de T |
 | μέντοι (v. 630) | `R1c`, note « présumée » | petite minuscule rapide, μ à longue haste |
+| biffure de ποτε et τινα suscrit (v. 833) | `R1c`, note « probable » | ν « en x » et α rond à long paraphe, formes de T ; l'encre ne tranche pas |
 | βοώιη (v. 506) | `R2`, note « encre de T ; Velsen » | § 6, ex. 3 |
 | κύβδ᾽ (v. 489), Β de βάρβιτος (v. 137) | β fermé noté ; `R?` | déjà dans M ; encre de T : pas 1516 |
 | κατα (v. 60), καί (v. 306) | `R?` | absents de M et de la Juntine, sans trait de main |
@@ -171,7 +172,7 @@ Ces conventions tranchent les points laissés ouverts par les chapitres 2 et 5. 
 
 ### 2.4 Esprits
 
-- **Forme** : coins, triangles, points, virgules. Sur la plupart des pages, **rude et doux ne se distinguent pas**.
+- **Forme** : coins, triangles, points, virgules. Sur la plupart des pages, **rude et doux ne se distinguent pas**. Aux ff. 171v et 172r, ils se distinguent le plus souvent : le doux est un triangle ou un coin « > », à queue en bas à gauche, le rude un croissant ouvert vers le haut ou une queue à droite ; chez S2, rude en « L », doux en « L » retourné. À vérifier page par page.
 - **Règle** : si la forme est lisible, transcrire ce qui est écrit, même fautif. Si un esprit est présent mais d'espèce indiscernable, écrire l'esprit attendu et ajouter, une fois par page, la note « esprits d'espèce indistincte » : la valeur doux/rude de cette page n'est alors pas une donnée. Quand l'espèce change la lecture (ὁ/ὅ, ἡ/ἥ, οἱ/οἷ, ὧν/ὦν, et les crases ἀνήρ, ἀδελφός, ἄνδρες, f. 167r), `<unclear>` et note « esprit indistinct » : ne pas restituer la crase des éditions.
 - **Pas d'esprit visible** : pas d'esprit (`εμοῦ`, `εστιν`, `η`). C'est fréquent ; ne jamais en ajouter un.
 - **Esprit rejeté à gauche**, jusque dans la bande des sigles : il se transcrit sur sa voyelle ; note si la position peut tromper.
@@ -190,11 +191,11 @@ Un signe par signe vu, **collé au mot qui précède**, même s'il en est loin (
 | Sur le parchemin | Écrire | Remarque |
 |---|---|---|
 | point, quelle que soit sa hauteur | `·` | hauteur en note si elle importe |
-| point haut + virgule descendante | `;` | interrogation ou pause ; **à distinguer du dicolon** : un point et un seul trait (f. 166v l. 2 ; f. 169v l. 25, 27 ; f. 172r l. 3), contre deux points ([P_dic645], [P_pv646]) |
+| point haut + virgule descendante | `;` | interrogation ou pause ; **à distinguer du dicolon** : un point et un seul trait, qui ne soit pas l'accent d'une lettre de la ligne suivante (f. 169v l. 25, 27 ; f. 171v l. 43 ; f. 174v l. 43), contre deux points ([P_dic645], [P_pv646]) |
 | deux points égaux et superposés | `:` | dicolon, avec ou sans changement de personnage. Le caractère ⁚ proposé au chap. 5 n'est pas retenu : le « : » moderne n'existant pas dans la transcription, il n'y a pas d'ambiguïté |
 | virgule sous la ligne | `,` | pause ou hypodiastole, valeur non décidée |
-| tiret ou point allongé de fin de période | `—` | f. 173r l. 25 ; f. 174r l. 3, 39 ; παῖ —, f. 166r l. 27 |
-| dicolon + tiret | `:—` | f. 174r l. 29 ; fin de l'hypothesis |
+| tiret horizontal de fin de période, 14 px au moins | `—` | f. 162v l. 7 ; παῖ —, f. 166r l. 27 ; f. 173r l. 15. Un point un peu allongé (7 px : f. 174r l. 3, 39) s'écrit `·` |
+| dicolon + tiret | `:—` | fin de l'hypothesis |
 | trois points alignés | `···` | devant ταύτην, f. 166r l. 16 |
 | trait d'union de fin de ligne | `-` | un seul : μεταβαλοῦ-, f. 171r l. 3 |
 
@@ -215,7 +216,7 @@ Les chapitres 2 (« garder les blancs ») et 5 (« normalisée ») divergeaient.
 
 En cas d'hésitation, la coupe ordinaire. Les divergences d'espaces sont de dernière priorité à l'arbitrage et n'entrent pas dans le contrôle contre la référence (`comparer.py` les ignore). Une coupe qui touche une leçon se signale en `<note>`.
 
-Signes d'union sous une coupe (virgule sous καθῆ σθαι, f. 172v l. 6 ; deux virgules sous ἐν ἱ ερῶ, f. 174r l. 6) : `<signe type="autre">`, note.
+Signe d'union sous une coupe (virgule sous καθῆ σθαι, f. 172v l. 6) : `<signe type="autre">`, note.
 
 **Fin de ligne.** Le mot coupé reste coupé, une partie par `<l>`, sans trait d'union ajouté (`δρυογόνοι` / `σι`).
 
@@ -223,8 +224,13 @@ Signes d'union sous une coupe (virgule sous καθῆ σθαι, f. 172v l. 6 ; d
 
 - **Un seul caractère** : `᾽` (U+1FBD), jamais `'` ni `ʼ`.
 - **Telle qu'écrite** : présente, on l'écrit, y compris après consonne finale (`ῥήτωρ᾽`) ; absente, on ne la restitue pas (`λέξουσ`, `εὐφημί ἔστω`, `ἀνίστασ`).
-- **οὐκ᾽, οὐχ᾽** : apostrophe sûre seulement quand l'esprit du mot suivant se voit à part (κ᾽ οὐκ᾽ ἐκύησα, f. 170r l. 6). Une seule marque entre les deux mots : comparer sa forme aux apostrophes et aux esprits sûrs de la page. Crochet « ∩ », creux et ouvert en bas : apostrophe, et mot suivant sans esprit (`τ᾽εί`, f. 170r l. 29). Signe plein : esprit du mot suivant (`τοιάδ ἐσται`, f. 170r l. 43). Si la page ne distingue pas les deux formes, l'écrire comme esprit (`οὐκ οὖν`), note « apostrophe ou esprit ».
-- **Crase** : ce que montre R : `κ᾽ ἀλκαῖος` (élision graphique), `κᾆτ᾽` (crochet de crase, à ne pas lire comme une brève).
+- **Une seule marque à la jointure.** T n'en met le plus souvent qu'une, et sa forme dit laquelle. Crochet « ∩ », creux, ouvert en bas, chargé en haut et à droite : apostrophe, et la voyelle suivante reste sans esprit (`μ᾽αλοῶν`, f. 162v l. 3). Goutte, triangle ou équerre pleins, avec une queue en bas à gauche : esprit (`τρόπουσἔχειν`).
+  - **Élision** : apostrophe, presque toujours ; un signe indécis s'écrit aussi comme apostrophe, avec la note « apostrophe ou esprit ». L'esprit seul, à une élision soudée, n'est sûr qu'en quatre lieux : f. 162v l. 9 (οὐδἄρ᾽), f. 164r l. 6 (ἄνακτἄγαλλε), f. 172r l. 39 (μεμψαίμεθἂν), f. 173r l. 6 (ἔτὦ).
+  - **Soudure sans élision** (σ, ν + voyelle) : esprit ; aucune apostrophe relevée.
+  - **οὐκ, οὐχ** : selon la forme. Apostrophe parasite sûre : f. 162v l. 33, f. 167r l. 10, f. 168r l. 36, f. 169r l. 6 et 11, f. 169v l. 6, f. 175v l. 38, f. 176v l. 23, f. 177r l. 3 ; et là où l'esprit se voit à part (κ᾽ οὐκ᾽ ἐκύησα, f. 170r l. 6). Signe indécis : l'écrire comme esprit, avec une note.
+  - **Conséquence** : à δ᾽ανήρ, ἐσθ᾽ανήρ (vv. 479, 483, 504, 619), R n'atteste ni ἀνήρ ni ἁνήρ.
+  - *Fondement* : relevé des 315 jointures (23 déc. 2026), étalonné sur 345 apostrophes et 327 esprits des lieux à deux marques ; erreur de la mesure, 5 à 6 % ; deux lectures à l'aveugle. Sur 203 élisions : 134 apostrophes sûres, 8 esprits, 20 fois les deux marques, 40 signes indécis (dont 28 donnés pour apostrophes par la mesure, aucun pour esprit). Le fac-similé de 1904 trompe : il ouvre de faux creux dans les gouttes ; juger sur le cliché.
+- **Crase** : ce que montre R : `κ᾽ ἀλκαῖος` (élision graphique), `κᾆτ᾽` (crochet de crase, à ne pas lire comme une brève). Le crochet seul est la coronis : on l'écrit comme l'esprit doux (`κἀντονομάζει`).
 
 ### 2.9 Paragraphoi, dicola, blancs, sigles
 
@@ -305,9 +311,10 @@ T abrège très peu. Liste connue (chiffre minimal pour ϗ : deux pages seulemen
 | ϗ | f. 166r l. 15 ; f. 169v l. 7 ; f. 170r l. 21, 22 ; f. 171v l. 27 ; f. 172r l. 43 ; f. 174r l. 39 | `<abbr signe="ϗ" dev="καί"/>` ; accent du signe en note |
 | ἀθηναί(ων) | f. 166r l. 14 (sûre) | `<abbr signe="⌒" dev="ων">ἀθηναί</abbr>` |
 | διαλυμαίνετ(αι) ; διδοῦσ(αι) ; βαδίζ(ειν) | f. 166v l. 12 ; f. 169r l. 8 ; f. 177r l. 20 (probables) | `<abbr signe="~" dev="αι">διαλυμαίνετ</abbr>` |
-| εἶ(ναι) ou εἶν(αι) | f. 172r l. 17 (signe en X = ν en « x » ?) | `<abbr dev="ναι">εἶ</abbr>` ou `<unclear>` ; note |
+| τεθεᾶσθ(αι) | f. 171v l. 38 (sûre) : un seul trait part du bout de la barre du θ et descend en ondulant | `<abbr signe="~" dev="αι">τεθεᾶσθ</abbr>` |
+| εἶν(αι) | f. 172r l. 17 (sûre) : ν « en x », d'où descend le trait ondulé de -αι | `<abbr signe="~" dev="αι">εἶν</abbr>` |
 | ἀποδύσ(ας) | f. 170r l. 20 (sûre) | `<abbr signe="˘" dev="ας">ἀποδύσ</abbr>` : crochet au-dessus du σ, puis long trait courbe montant à droite |
-| ἔμην(εν) | f. 169r l. 11 (sûre) | signe « ∟ » détaché, au-dessus et à droite du ν : `<abbr signe="∟" dev="εν">ἔμην</abbr>` |
+| ἔμην(εν) ; ἐσμ(εν) | f. 169r l. 11 ; f. 171v l. 27 (sûres) | signe « ∟ » détaché, au-dessus et à droite du ν : `<abbr signe="∟" dev="εν">ἔμην</abbr>` |
 | θ̅ων, θ̅οι : θ(ε)ῶν, θ(ε)οί | f. 164v l. 7 ; f. 165r l. 20 ; f. 175r l. 13 | barre horizontale au-dessus du mot : contraction, non une faute par omission de l'ε |
 | ἀποκεκαρμέν(ην) | f. 172v l. 4 (possible) | note obligatoire |
 | π̅η̅ρ | f. 172v l. 27 | `<abbr signe="¯" dev="πατήρ"/>`, note « π, η, ρ écrits, trait sur η » |
@@ -382,7 +389,7 @@ Les tableaux vont de ce que l'on croit voir à ce qu'il faut lire. Les exemples 
 | un mot en moins | **στ** à cheval sur deux mots | le σ final du premier mot est lié au τ du second | αὐτός τε lu αὐτὸ πτε, f. 164v l. 1 ; [ex4a] τῆσ τε, f. 172r l. 5 ; διώκοισ ταυτηΐ, f. 177r l. 13 |
 | **ϛ**, **q**, **δα** | autres **στ** | | ἐστιν, f. 164v l. 18 ; ᾽στί, f. 177r l. 6 ; εστιν lu δαιμ, f. 173r l. 28 |
 | **τ** isolé (sans fût) | **στ**, τ réduit à sa barre | barre qui sort du σ | τρίτη στί, f. 163v l. 1 |
-| **ω**, tache + **π** | **σπ** | trois panses sous la barre, contre deux pour ϖ | [L_sp2] σπογγιεῖ, f. 165r l. 39 ; σπέος, f. 164r l. 21 : **R a σπέος**, M πέος |
+| **ω**, tache + **π** | **σπ** | trois panses sous la barre, contre deux pour ϖ | [L_sp2] σπογγιεῖ, f. 165r l. 39 ; σπέος, f. 164r l. 21 : **R a σπέος**, M πέος ; τίσ πείρα, f. 171v l. 3 (lu d'abord τί πείρα) |
 | lettre omise | **σχ** | σ final soudé au χ | [L_sch] τοῖσ χοροῖσιν, f. 174r l. 17 |
 | **τ** + lettre | **σ** final lié au mot suivant | | [P_ti_sem] τί σ ἐμὸν lu σεμὸν, f. 175r l. 4 (d'où τὶ σεμνὸν dans M, inv.) |
 | **θ** | **ετ** | boucle de l'ε au-dessus de la barre | [L_et2] ἔρχετ᾽, f. 176v l. 10 ; ἔτι, l. 35 |
@@ -411,9 +418,11 @@ Les tableaux vont de ce que l'on croit voir à ce qu'il faut lire. Les exemples 
 | **dicolon** | ι adscrit en deux touches | deux touches dans l'axe d'un ι, en fin de mot en -η, -ω, -α | [P_gai] γᾶι, f. 163v l. 31 ; [P_klop] κλοπῆι, f. 173r l. 18 ; τῆι, l. 41 ; τινι·, f. 172v l. 8 |
 | **dicolon** | point + esprit ou accent de la ligne suivante | vérifier que le point inférieur ne coiffe pas une lettre de la ligne inférieure | f. 164v l. 25 ; f. 169v l. 19 ; f. 171r l. 29 ; f. 172v l. 17 ; f. 177r l. 16 ; f. 170r l. 18 |
 | **point-virgule** | **dicolon** | le point bas touche un accent de la ligne suivante et paraît avoir une queue | [P_pv646] f. 170r l. 11, v. 646 : deux points à 12 px d'écart, comme au dicolon de la l. 10 ; le trait oblique est l'aigu de έλκεισ (l. 12) |
+| **point-virgule** | point simple + aigu de la ligne suivante | la ligne suivante a, sous le point, une syllabe qui paraît sans accent et en attend un | f. 171v l. 20 : aigu de ταχέωσ (l. 21) ; f. 172r l. 3 : aigu de ἕκαστο ν (l. 4) |
 | **dicolon** | **point-virgule** | virgule à queue sous le point : deux objets inégaux | f. 164r l. 15 |
 | **dicolon** | apostrophe + point | | θ᾽ :, f. 167r l. 31 |
 | **dicolon** | clôture ÷ ou :– d'une scholie tombée au bord de la colonne | petit module, encre des scholies | f. 172v l. 16 ; f. 167v l. 25, 36 |
+| **dicolon** | point + encre du verso vue par transparence | tache grise, posée sur un trait du verso retourné ; 1904 la rend aussi noire que l'encre et ne prouve donc rien | f. 174r l. 14, 29 |
 | un **point**, à tort | vrai dicolon, dont un point est faible | ne pas réduire | f. 172v l. 40 ; f. 175v l. 1 |
 | **biffure** | barre de τ, π, θ, langue de ε, tête de σ, prolongées | continuité avec la lettre ; une vraie biffure est posée par-dessus, épaisse, et n'a pas d'attache | [P_euch] εὔχεσθε, f. 166r l. 4, 17, 38 ; f. 176r passim ; f. 174v l. 14, 26, 28, 31, 36 ; f. 173v l. 34–36 ; vraies biffures : f. 173v l. 15, 17, 25, 33 ; f. 172r l. 42 ; f. 175r l. 28 |
 | **paragraphos** | barre de π ou de τ débordant à gauche ; tiret de S2 ; esprit | en massue, à mi-hauteur, entre le filet et le texte ; S2 ne met de tiret qu'en tête de note | f. 162v vv. 4, 22, 38 ; f. 163r l. 13, 37 ; f. 164v l. 8, 18, 37 ; f. 171r l. 13 ; f. 171v l. 6, 9 |
@@ -462,6 +471,8 @@ Les tableaux vont de ce que l'on croit voir à ce qu'il faut lire. Les exemples 
 |---|---|---|---|
 | **Μ** | **ΛΛ** lié ; inversement Μ lu ΛΛ | ἀπόλλων(ος) lu ἀπόμων, f. 166r l. 34 ; καλλιλεξία, f. 167r l. 4 ; διαβάλλεται, f. 172v, f. 177r l. 6 ; δημήτηρ, f. 177r l. 22 | comparer avec les Μ sûrs de la note |
 | **Η** | **Ν** à diagonale presque horizontale | ναῖκας, f. 171r l. 6 ; ν suscrit, f. 165v l. 12 ; ἀνδρομέδας, f. 175r l. 21 | l'Η de S2 a souvent la barre haute |
+| **Τ** | **Γ** | άγαρ et ρ᾽εγω, f. 172r sch. 5 | la barre du Γ ne déborde pas à gauche de la haste, celle du Τ si |
+| queue de lettre, point ou « marque isolée » dans la ligne supérieure | accent de S2 | τάλαντα, συμμάχων, ἁμάξαισ, f. 172r sch. 7 | S2 déporte ses accents de 10 à 15 px à droite et jusqu'à 25 px plus haut |
 | deux lettres | **Κ** en deux pièces | κίνησιν, f. 166r l. 31 ; σκυ^θ, f. 176v l. 43 | haste + C ouvert = κ |
 | **ζ** | **ξ** de S2 | ξιφομάχαιρα, f. 176r l. 1 ; ἐσπάραξαν, f. 172v | par le sens |
 | **ις**, **ἐξ**, **εἰς** | **ϗ** en « Ις » | ff. 171v, 176v, 167v, 164v, 165v | entre deux mots : καί |
@@ -477,7 +488,7 @@ Les tableaux vont de ce que l'on croit voir à ce qu'il faut lire. Les exemples 
 | lemme = texte de R | souvent non | δουροδόκης, f. 165r ; οἰνοπίπας, f. 167r ; ἰφύων, f. 173r ; πέπαικτ(αι), f. 177r | jamais d'alignement |
 | note d'une autre page | décalque | f. 173r, marge ext. ; f. 177r ; f. 169v, marge sup. | § 5.5 |
 
-**Renvois vrais** (chap. 3, § 3.6) : ∈ … ∈ (f. 164r, fin l. 5 / l. 7) ; ·϶· … ·϶· (f. 164r, fin l. 10 / marge dr. l. 19) ; ·×· … ·×· (f. 169r, interligne 15/16 / haut de la marge) ; ✕ (f. 164r, appariement probable) ; ·✓· (f. 166v) ; → (f. 171v, l. 18) ; croix du v. 168 (f. 164v) ; ÷ ondulés du v. 647 ; « —+:— » / « +: » (f. 175v, orangés). Incertains : trait sous κηφέα (f. 175r, l. 12) ; croix du f. 175r (l. 20/21) et du f. 173v (l. 7).
+**Renvois vrais** (chap. 3, § 3.6) : ∈ … ∈ (f. 164r, fin l. 5 / l. 7) ; ·϶· … ·϶· (f. 164r, fin l. 10 / marge dr. l. 19) ; ·×· … ·×· (f. 169r, interligne 15/16 / haut de la marge) ; ✕ (f. 164r, appariement probable) ; ·✓· (f. 166v) ; croix du v. 168 (f. 164v) ; ÷ ondulés du v. 647 ; « —+:— » / « +: » (f. 175v, orangés). Incertains : trait sous κηφέα (f. 175r, l. 12) ; croix du f. 175r (l. 20/21) et du f. 173v (l. 7).
 
 ### 3.7 Fiches de page
 
@@ -503,12 +514,12 @@ Les tableaux vont de ce que l'on croit voir à ce qu'il faut lire. Les exemples 
 | 170r (636–678) | v. 647 suppléé ; ἀθρῆσαι seul (l. 23) ; ekthesis (l. 19–22, 26, 31) ; lyrique non renfoncé | **l. 11, ex. 1** ; δη μήτηρ (l. 7) ; τὸ δὶ δὴ ἔκυψε (l. 9) ; dicolon au changement d'interlocuteur (l. 11) ; dicolon de pause (l. 22) ; point simple au changement (l. 16) ; ἅπασιν biffé (l. 34) |
 | 170v (679–720) | ἄ α· (l. 11), ἔα ἔα (l. 22) centrés ; gloses dans le blanc (l. 2, 7) | ὁσια (l. 1) ; φεύγεις (l. 12) ; ἀφεῖτ᾽ et Η suscrit (l. 16) ; ἔοιχ᾽, ι pincé (l. 9) ; esprits à gauche (l. 4, 5, 9, 23, 39) |
 | 171r (721–763) | fin de chant renfoncée | μεταβαλοῦ- (l. 3) ; Γϋ sur dicola (l. 22–28) ; τυνοῦτον (l. 25) ; ἴωμεν : ι long (l. 8) ; pas de dicolon au v. 741 ; τὸ biffé (v. 754) |
-| 171v (764–800) | monodie ; tétramètres en saillie, six débordements | **sigles : aucun de 1516**, sauf χ^ορ repassé ; ὑ en « ϒ » ; ἐπαυτὸν (l. 6) ; δ barré (l. 16) ; ἰδεῖν, ἰδέσθαι ; lettres finales surélevées (l. 23, 24, 39) ; εὐρι^π ÷ fin de scholie (l. 12) |
-| 172r (801–834) | neuf tétramètres sur deux lignes ; pnigos | **l. 5, ex. 4** ; signal devant le v. 807 (l. 12, [P_signal]) ; ποτε biffé, τινα (l. 42) ; εἶ(ναι) (l. 17) ; σαλλαβακχοῦσ, second λ exponctué (v. 805) |
+| 171v (764–800) | monodie ; tétramètres en saillie, six débordements | **sigles : aucun de 1516**, sauf χ^ορ repassé ; ὑ en « ϒ » ; τίσ πείρα (l. 3) ; πέμψαιμ᾽επαυτὸν (l. 6) ; repères « 3 — » (l. 11) et « 4 — » (l. 37) ; δ barré (l. 16) ; τ᾽ὁρῶ, probable (l. 18) ; ἰδεῖν, ἰδέσθαι ; lettres finales surélevées (l. 23, 24, 39) ; εὐρι^π ÷ fin de scholie (l. 12) |
+| 172r (801–834) | neuf tétramètres sur deux lignes ; pnigos | **l. 5, ex. 4** ; signal devant le v. 807 (l. 12, [P_signal]) ; chevron de 1516 sous ναυσϊμάχησ (l. 7) ; εἶν(αι) (l. 17) ; ποτε biffé, τινα suscrit, de T se corrigeant (l. 42) ; σαλλαβακχοῦσ, second λ exponctué (v. 805) |
 | 172v (835–876) | v. 874 sur deux lignes | π̅η̅ρ (l. 27) ; ποίου : σ gratté, ι de R3 (l. 41) ; ψακάδοσ (l. 22) ; σύ γε (l. 31) ; ὡς περσεύς de 1516 (l. 37–39) ; dicolon réel (l. 40) ; groupe orangé de S2 |
 | 173r (877–919) | côla renfoncés (l. 37–38) ; décalque marge ext. | ἠξώπιος (l. 5, 8) ; μν barrés par la paragraphos : non biffés (l. 34, 36) ; εστιν (l. 28) ; ε de ευ lu σ (l. 28) ; grattages d'accents |
 | 173v (920–958) | l. 15 biffée ; ἱστιορράφος seul (l. 18) | barres brunes (l. 7) ; σύντ(αξις) (l. 25) ; ·//· (l. 17) ; υ de R3 (l. 22) ; θ en « 4 » ; empreintes grises (l. 26–27, 38–39) |
-| 174r (959–1001) | presque tout lyrique | accents ✓ (l. 9, 13, 16 ; celui de ἁγνήν monte très haut) ; νηστεύωμεν (l. 26) ; τοῖσ χοροῖσιν (l. 17) ; ἐν ἱ ερῶ (l. 6) ; trémas ; τοξ orangé (l. 43) ; ἐνταῦτα νῦν |
+| 174r (959–1001) | presque tout lyrique | accents ✓ (l. 9, 13, 16 ; celui de ἁγνήν monte très haut) ; νηστεύωμεν (l. 26) ; τοῖσ χοροῖσιν (l. 17) ; ἐν ἱ ερῶ (l. 6) ; faux dicola par transparence du f. 174v (l. 14, 29) ; huit accents ajoutés, plus fins que ceux de T (l. 14, 25, 26, 27, 30, 31, 37, 39) ; trémas ; τοξ orangé (l. 43) ; ἐνταῦτα νῦν |
 | 174v (1002–1044) | monodie renfoncée (l. 14–43) | κακοδαίμω^ν (l. 5) ; σωσον/σῶσον (l. 13) ; ἐνπεπλεγμένη (l. 31) ; gloses dans la colonne (l. 17, 20, 33) ; l. 41–43 : relever chaque signe ; φ à boucle |
 | 175r (1045–1081) | scène d'Écho (l. 21–43) | ἀν ἔτι κτε (l. 3) ; τί σ ἐμὸν (l. 4) ; -στρεϊα, quatre points (l. 15) ; ι détachés (l. 16–17) ; λ(είπει) (l. 10, 30) ; ἐξ ⟦ἐλέγχων⟧ (l. 28) ; barres vv. 1076, 1078 |
 | 175v (1081–1126) | Écho sur deux colonnes (l. 1–16) ; vv. 1102–1103 en marge inf. | ὀτότυζε (l. 1) ; **l. 12, ex. 5** ; πα^θ^ρνον (l. 22) ; γοργόνοσ (l. 20) ; tache d'humidité : mesures trompeuses |
@@ -538,12 +549,12 @@ Source : chap. 3, § 4 ; † = vérifié sur l'image dans ce chapitre. Vignettes
 
 **Encodage.** Une **suspension** garde les lettres écrites dans l'élément et met les lettres suppléées dans `dev` ; la lettre suscrite est `<hi rend="sus">` ; le trait ou le signe de suspension, s'il a une forme propre, va dans `signe`. Un **compendium** (signe qui remplace toute la syllabe ou tout le mot) est un élément vide : `signe` + `dev`. L'accent porté par l'abréviation se garde. Quand un signe a deux valeurs, le développement est une décision : le dire en note s'il n'est pas assuré.
 
-Valeurs d'usage pour les signes difficiles à saisir : `ʒ` (δέ, -αι), `ϗ` (καί), `·/·` (ἐστί), `·//·` (εἰσί), `˘` (ου ; plus large : -ας, τ(ὰσ) f. 170r sch. 9, ἀποδύσ(ας) de T, f. 170r l. 20), `¯` (trait), `⌒` (arc), `°` (ο en point ou bouclé).
+Valeurs d'usage pour les signes difficiles à saisir : `ʒ` (δέ, -αι), `ϗ` (καί), `·/·` (ἐστί), `·//·` (εἰσί), `˘` (ου ; plus large : -ας, τ(ὰσ) f. 170r sch. 9, ἀποδύσ(ας) de T, f. 170r l. 20), `¯` (trait), `⌒` (arc), `°` (ο en point ou bouclé), `∟` (-εν : petit crochet puis longue barre ; ἕλκομ(εν), f. 171v sch. 7 ; ποιήσωμ(εν), f. 164v sch. 9 ; chez T, ἔμην(εν) et ἐσμ(εν)).
 
 | # | Signe | Forme dans R | Valeur | Encodage | Exemples | Piège |
 |---|---|---|---|---|---|---|
 | 1 † | ϗ | κ de S2 en deux pièces et queue : « Ις », « ιʒ » | καί | `<abbr signe="ϗ" dev="καί"/>` | f. 165v l. 27–29 ; f. 171v l. 5–12 ; f. 176v v. 1203 ; f. 177r l. 22 ; pl. 2, n° 1, 2, 16 | lu εἰς, ις, ἐξ. Une seule forme chez S2 |
-| 2 | κ̀, κ pointé | κ + grave ou point | καί | `<abbr dev="αί">κ̀</abbr>` | f. 174r l. 15–17, 28 ; f. 175v l. 17–18 | ne pas lire κ(ατά) |
+| 2 | κ̀, κ pointé | κ + grave ou point | καί | `<abbr dev="αί">κ̀</abbr>` | f. 175v l. 17–18 | ne pas lire κ(ατά) |
 | 3 † | ʒ isolé | trait de tête, longue queue oblique, blancs autour ; variantes « ʒ᾽ », « ϶ », δ à crochet | δέ | `<abbr signe="ʒ" dev="δέ"/>` | f. 165v l. 4–5, 7–12 ; f. 166r l. 31 ; f. 174v (« ϶ ») ; f. 176v v. 1197 ; pl. 2, n° 3, 6 | ne pas lire ζ, ξ, ἤ |
 | 4 † | ʒ attaché | même signe, lié à un τ ou θ **écrits** | -αι | `<abbr signe="ʒ" dev="αι">καλεῖτ</abbr>` | f. 165r l. 30–31, 37–38 ; f. 165v l. 26–29 ; f. 169v v. 600 ; f. 174v l. 31–32 ; pl. 2, n° 4–5 | **καλεῖτ(αι)**, non καλεῖ(ται) : dix cas contrôlés |
 | 5 † | ·/· | oblique entre deux points ; réduit « /· », « ʹ/ » | ἐστί(ν) | `<abbr signe="·/·" dev="ἐστί"/>` | f. 166v l. 37–41 ; f. 165r l. 24 ; f. 171v l. 18 ; pl. 2, n° 3, 6 | se confond avec ÷ et avec le renvoi ·/· du f. 170r |
@@ -559,7 +570,7 @@ Valeurs d'usage pour les signes difficiles à saisir : `ʒ` (δέ, -αι), `ϗ` 
 | 15 | -μεν, -μεθα | μ surligné ; θ suscrit | | `<abbr dev="εν">παίσωμ</abbr>` ; `<abbr dev="α">ἐδεξιούμε<hi rend="sus">θ</hi></abbr>` | f. 173v ; f. 174v ; f. 169v l. 39 | |
 | 16 | -αι, -ες suscrits | lettres en fin de mot | | | | pas d'abréviation : rien dans `dev` (f. 170r l. 21–22 n'en est pas un exemple : μόν(ων), arc « ⌒ ») |
 | 17 † | ἀν^τ, ἀν^τ τ̆ | α + ν, τ suscrit ou barre à petite haste | ἀντί ; ἀντὶ τοῦ | `<abbr dev="ὶ">ἀν<hi rend="sus">τ</hi></abbr>` | f. 162v l. 26 ; f. 170r l. 6, 13 ; f. 174v ; f. 175v l. 4, 12 ; pl. 2, n° 10 | ouvre beaucoup de gloses |
-| 18 | γ᾽, γ̄ | γ + apostrophe ou trait | γάρ | `<abbr dev="άρ">γ</abbr>` | f. 164r ; f. 169v v. 616 ; f. 174r l. 15–17 | à distinguer de δ(έ) : Σ 98, f. 163v, en note |
+| 18 | γ᾽, γ̄ | γ + apostrophe ou trait | γάρ | `<abbr dev="άρ">γ</abbr>` | f. 164r ; f. 169v v. 616 | à distinguer de δ(έ) : Σ 98, f. 163v, en note |
 | 19 | π^ε ; π(ερι)- | π + ε ; π suscrit | περί | `<abbr dev="ρί">π<hi rend="sus">ε</hi></abbr>` | f. 163v ; f. 164v l. 12 ; f. 177r l. 16–17 ; pl. 2, n° 16 | non ἐπ- |
 | 20 | πρ^ο | π + ρ, ο suscrit | πρός, πρό | `<abbr dev="ς">πρ<hi rend="sus">ο</hi></abbr>` | f. 164r, marge inf. ; f. 171r l. 6 | |
 | 21 † | φ^η | φ, parfois barré, η suscrit | φησί(ν) | `<abbr dev="σί">φ<hi rend="sus">η</hi></abbr>` | f. 169v ; f. 173v ; f. 177r l. 14 ; pl. 2, n° 11 | v. 852 : φη(σί) ou φασί |
@@ -581,7 +592,8 @@ Valeurs d'usage pour les signes difficiles à saisir : `ʒ` (δέ, -αι), `ϗ` 
 | 37 | surligné | lettres extrêmes sous un trait | ἄν(θρωπ)οι ; π(ατέ)ρα | `<abbr signe="¯" dev="ἄνθρωποι"/>`, note « αν, οι écrits » | f. 170v l. 4 ; f. 171v l. 9 ; f. 172v | type *nomen sacrum* |
 | 38 | chiffres, lettres nommées | lettre surlignée, apex | nombre ; nom de lettre | `θ̄`, tel quel | f. 163v, marge sup. ; f. 172r, marge inf. ; f. 171v ; f. 175v l. 1 ; f. 171r v. 728 : ᾱ = alpha long | pas d'`<abbr>` |
 | 39 | lettres au-dessus du mot | voyelle ou syllabe suscrite, faute de place | | `στρ<hi rend="sus">ῶ</hi>μα` ; oubli corrigé : `<add>` | f. 165v l. 10–11 ; f. 166r l. 2 ; f. 175r l. 10 ; f. 177r l. 9 | le « ∞ » n'est pas un renvoi |
-| 40 | ὅτι | ὅ + τ suscrit ; « ΟΠ » | ὅτι | `<abbr dev="ι">ὅ<hi rend="sus">τ</hi></abbr>` | f. 166v l. 27 ; f. 174r l. 10 | d'ordinaire en toutes lettres |
+| 40 | ὅτι | ὅ + τ suscrit ; « ΟΠ » | ὅτι | `<abbr dev="ι">ὅ<hi rend="sus">τ</hi></abbr>` | f. 166v l. 27 | d'ordinaire en toutes lettres |
+| 41 | abréviation redoublée | ο^ν ο^ν | ὀνόματα : le redoublement marque le pluriel | `<abbr dev="ὀνόματα">ο<hi rend="sus">ν</hi>ο<hi rend="sus">ν</hi></abbr>` | f. 172r sch. 1 | `dev` donne le mot entier |
 
 **Développements non résolus** : γ(άρ) ou δ(έ), Σ 98 (f. 163v) ; γρ(άφοντες), v. 126 (f. 164r) ; πλ^ι, v. 232 (f. 165r) ; petit signe final de πέπαικτ(αι) (f. 177r l. 20) ; φη(σί) ou φασί, v. 852 (f. 172v). Les laisser en `<note>`, avec le développement minimal dans `dev`.
 
@@ -714,8 +726,8 @@ Lacune de T comblée par un autre module, β fermé, tréma inattendu.
 Accent annulé par 1516, β lu ια, στ à cheval sur deux mots.
 
 ```xml
-<l n="5" v="803">παρ<subst main="Rrec"><del type="biffure">ὰ</del><add place="ligne">α</add></subst>βάλλουσαι τῆστεγυναικὸσ· καὶ τἀνδρὸσ</l>
-<note ligne="5">Petit × au-dessus de ρ|α (x 278–298, y 540–559) : grave de T barré d'un trait orangé ; il fait lire παραβάλλουσαι (Velsen : παρὰ βάλλουσαι R). Pas de blanc entre α et β : la coupe de R n'est pas celle de son accent. τῆσ τε : blanc de 6 px devant σ, στ en « α », ε lié au γ. Point bas après γυναικὸσ, sous la fin du trait du σ. Trait de remplissage après τἀνδρὸσ, non transcrit. Fin du vers à la l. 6.</note>
+<l n="5" v="803">παρ<subst main="Rrec"><del type="biffure">ὰ</del><add place="ligne">α</add></subst>βάλλουσαι τῆστεγυναικὸσ· καὶ τ᾽ἀνδρὸσ</l>
+<note ligne="5">Petit × au-dessus de ρ|α (x 278–298, y 540–559) : grave de T barré d'un trait orangé ; il fait lire παραβάλλουσαι (Velsen : παρὰ βάλλουσαι R). Pas de blanc entre α et β : la coupe de R n'est pas celle de son accent. τῆσ τε : blanc de 6 px devant σ, στ en « α », ε lié au γ. Point bas après γυναικὸσ, sous la fin du trait du σ. Trait de remplissage après τ᾽ἀνδρὸσ, non transcrit. Fin du vers à la l. 6.</note>
 ```
 
 - **Lettres.** β en « u », deux jambages sans haste : on lit « αιιαλλο ». Aigu de βάλλ- déporté au-dessus des λ. υ de -ουσαι étroit comme un ι.
@@ -760,4 +772,4 @@ Le XML est en UTF-8. Ne jamais employer d'entités, de capitales grecques, de `�
 
 ## Points laissés ouverts
 
-Ils ne se tranchent pas à la transcription. Les signaler en note, et les reporter dans la liste à contrôler sur l'original : nature de R3 ; repassage de 1516 (aucun tracé brun n'a été vu sous l'orangé) ; main de la marge intérieure ; vers suppléés 33 et 169 ; ligne ravivée du f. 162v (v. 28 ?) ; 51 corrections attestées par Velsen seul ; main des accents en V ; signaux du copiste (vv. 4, 807, 1135, 1176) ; petits signes inexpliqués (« ~ » du v. 11, trois points du f. 166r l. 16, deux virgules du f. 174r l. 6, paires « // » du f. 170r). Questions complètes : chap. 1, § 12 ; chap. 3, § 10 ; chap. 4, § 8 ; chap. 5, § 8.
+Ils ne se tranchent pas à la transcription. Les signaler en note, et les reporter dans la liste à contrôler sur l'original : nature de R3 ; repassage de 1516 (tracé brun possible sous l'orangé au f. 171v, l. 22 : indice, non preuve) ; main de la marge intérieure ; vers suppléés 33 et 169 ; ligne ravivée du f. 162v (v. 28 ?) ; 51 corrections attestées par Velsen seul ; main des accents en V ; signaux du copiste (vv. 4, 807, 1135, 1176) ; petits signes inexpliqués (« ~ » du v. 11, trois points du f. 166r l. 16, paires « // » du f. 170r). Questions complètes : chap. 1, § 12 ; chap. 3, § 10 ; chap. 4, § 8 ; chap. 5, § 8.
