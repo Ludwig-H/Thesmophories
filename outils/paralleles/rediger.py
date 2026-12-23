@@ -11,6 +11,7 @@ import difflib, glob, json, os, re, sys, unicodedata
 from collections import OrderedDict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from references import RANG_CAT, cle_tri, net_hsch, norm_ref, tex_ref
+from renvois_internes import aligner, etendue
 
 RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -151,6 +152,8 @@ def lieu(e):
     ref, cat = norm_ref(e['ref']), e['categorie']
     cit = nettoyer(e.get('citation') or '')
     cit = sans_francais(cit, ref)
+    if re.match(r'Ar\. Thesm\. \d', ref) and etendue(ref) and re.search('[α-ω]', cit) and not cit.startswith('('):
+        cit = aligner(*etendue(ref), cit)[0] or cit                    # la pièce se cite d'après le texte établi
     if ref.startswith('Hsch.'):
         cit = net_hsch(cit)
     return dict(ref=ref, cat=cat, cit=cit, P=int(e.get('pertinence') or 1), tri=(-int(e.get('pertinence') or 1), RANG_CAT.get(cat, 9)) + cle_tri(ref, cat), idem=[], src=e)
