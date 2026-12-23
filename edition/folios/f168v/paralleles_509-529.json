@@ -5,13 +5,14 @@
   "categorie": "testimonium",
   "ref": "Sud. η 637",
   "urn": "ia:suidaelexiconexr00suid#n496",
-  "citation": "ἦτρον· … τὸ κάλυμμα τῆς μήτρας, ὃ καλοῦσιν ἔλυτρον· Ἀριστοφάνης· « τὸ γὰρ ἦτρον τῆς χύτρας ἐλάκτισεν. » ἐν χύτραις γὰρ τὰ παιδία ἐξετίθεσαν.",
+  "citation": "ἦτρον: τὸ κάλυμμα τῆς μήτρας, ὃ καλοῦσιν ἔλυτρον· Ἀριστοφάνης· « τὸ γὰρ ἦτρον τῆς χύτρας ἐλάκτισεν. » ἐν χύτραις γὰρ τὰ παιδία ἐξετίθεσαν.",
   "traduction": "ἦτρον : l'enveloppe de la matrice, qu'on appelle ἔλυτρον ; Aristophane : « … ». Car on exposait les enfants dans des marmites.",
   "verifie": "scan",
   "verification": "Bekker 1854, p. 485, col. 2, s.v. ἦτρον (lu sur l'image ; Bekker réunit sous un seul lemme η 636-637 Adler) ; numéro Adler contrôlé sur la Suda On Line (eta,637)",
   "signale_par": "testimonia de l'auteur (509 : Suidas η 637)",
   "pertinence": 3,
-  "remarque": "Bekker renvoie par erreur à « Th. 516 »."
+  "remarque": "Bekker renvoie par erreur à « Th. 516 ».",
+  "controle": "23/12/2026 : Adler sépare η 636 (τὸ ὑπὸ τὸν ὀμφαλὸν μέρος) et η 637 : la glose 637 est donnée entière, sans lacune ; supprimer les points de suspension. [Adler II (.sources/web/testimonia/adler, texte OCR l. 44496 sqq.) ; Bekker 1854 p. 485 (image)]"
  },
  {
   "v": "509",
@@ -201,13 +202,14 @@
   "categorie": "scholies",
   "ref": "Σ Ar. Thesm. 509",
   "urn": "ia:scholiagraecain00unkngoog#n345",
-  "citation": "δέον εἰπεῖν « τὸ βρέφος τὸ ἦτρον τῆς μητρὸς ἐλάκτισεν » εἶπε τῆς χύτρας, ἐπειδὴ ἐν χύτρᾳ εἰσῆλθε τὸ παιδίον. τὸ κάλυμμα τῆς μήτρας, ὃ καλοῦμεν ἔλυτρον.",
+  "citation": "δέον εἰπεῖν « τὸ βρέφος τὸ ἦτρον τῆς μήτρας ἐλάκτισεν » εἶπε τῆς χύτρας, ἐπειδὴ ἐν χύτρᾳ εἰσῆλθε τὸ παιδίον. τὸ κάλυμμα τῆς μήτρας, ὃ καλοῦμεν ἔλυτρον.",
   "traduction": "au lieu de dire « l'enfant a donné des coups de pied dans le ventre de sa mère », il a dit « de la marmite », parce que l'enfant était entré dans une marmite. (ἦτρον :) l'enveloppe de la matrice, que nous appelons ἔλυτρον.",
   "verifie": "scan",
   "verification": "Dübner 1842, p. 267 (bas de la col. droite) – p. 268, l. 1-2, lu sur l'image",
   "signale_par": "lecture des scholies (Dübner)",
   "pertinence": 3,
-  "remarque": "confirme la lecture παρὰ προσδοκίαν du commentaire (τῆς χύτρας pour τῆς μητρός)."
+  "remarque": "confirme la lecture παρὰ προσδοκίαν du commentaire (τῆς χύτρας pour τῆς μητρός).",
+  "controle": "23/12/2026 : Dübner imprime τῆς μήτρας, non τῆς μητρὸς (faute de copie). [Dübner 1842 p. 267-268 (images n345-n346)]"
  },
  {
   "v": "509",
@@ -1865,7 +1867,7 @@
   "v": "527",
   "lemme": "ἀλλὰ πᾶν γένοιτ᾽ ἂν ἤδη",
   "categorie": "comiques",
-  "ref": "Macho ap. Ath. 6.246a-c",
+  "ref": "Macho ap. Ath. 6.246c",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:6.48",
   "citation": "νῦν πάντα, φασί, γίνεθ᾽· ἡ μὲν οὐ κύει, / ἐν γαστρὶ δ᾽ οὗτος λαμβάνει καθ᾽ ἡμέραν",
   "traduction": "maintenant tout arrive, dit-on : elle ne conçoit pas, mais lui devient gros chaque jour",
@@ -1873,27 +1875,29 @@
   "verification": "sqlite (index du corpus) : Ath. 6.48 (246a-c) (Perseus)",
   "signale_par": "Austin–Olson 2004 (n. 527 : Macho 51) ; Blaydes 1880 (n. 527)",
   "pertinence": 3,
-  "remarque": "νῦν πάντα γίνεται : le monde à l'envers à propos d'un parasite nourri par une vieille femme, avec le motif de la grossesse renversée — à rapprocher de l'histoire de l'enfant supposé (vv. 502-516)."
+  "remarque": "νῦν πάντα γίνεται : le monde à l'envers à propos d'un parasite nourri par une vieille femme, avec le motif de la grossesse renversée — à rapprocher de l'histoire de l'enfant supposé (vv. 502-516).",
+  "controle": "23/12/2026 : La citation est entière en 246c (jalon Casaubon) ; 246a-b ne contiennent pas ces vers. [Athénée, Perseus grc4, 6.48, jalon casaubonpage 246c]"
  },
  {
   "v": "527",
   "lemme": "ἀλλὰ πᾶν γένοιτ᾽ ἂν ἤδη",
   "categorie": "comiques",
-  "ref": "Eup. fr. 356 Kock",
+  "ref": "Eup. fr. 391 K.-A.",
   "urn": "ia:comicorumatticor01kockuoft#n382",
-  "citation": "ἦ πολλά γ᾽ ἐν μακρῷ χρόνῳ γίγνεται μεταλλαγῇ / πραγμάτων· μένει δὲ χρῆμ᾽ οὐδὲν ἐν ταὐτῷ ῥυθμῷ",
+  "citation": "ἦ πολλά γ᾽ ἐν μακρῷ χρόνῳ γίγνεται μεταλλαγῇ / ⟨τῶν⟩ πραγμάτων· μένει δὲ χρῆμ᾽ οὐδὲν ἐν ταὐτῷ ῥυθμῷ",
   "traduction": "oui, bien des choses arrivent avec le long temps, par le changement des affaires ; rien ne demeure dans le même état",
   "verifie": "scan",
   "verification": "Kock, CAF I, p. 353, fr. 356 (Orion, Anth. 5.4 ; Julien, Or. 7.204a), lu sur l'image (archive.org comicorumatticor01kockuoft n382)",
   "signale_par": "commentaire de l'auteur (527 : Eupolis fr. 391 (356) K.-A.) ; Austin–Olson 2004 (n. 527 : Eup. fr. 391)",
   "pertinence": 2,
-  "remarque": "= fr. 391 K.-A. selon l'auteur et Austin–Olson ; Julien le cite comme mot de la comédie (πολλὰ γίνεται ἐν μακρῷ χρόνῳ)."
+  "remarque": "= fr. 391 K.-A. selon l'auteur et Austin–Olson ; Julien le cite comme mot de la comédie (πολλὰ γίνεται ἐν μακρῷ χρόνῳ).",
+  "controle": "23/12/2026 : Numéro et texte usuels de Kassel–Austin : 391 K.-A. (= 356 Kock) ; ⟨τῶν⟩ add. Schneidewin. [PCG V p. 514 (image, PDF p. 544) ; Kock I p. 353 (image)]"
  },
  {
   "v": "527",
   "lemme": "ἀλλὰ πᾶν γένοιτ᾽ ἂν ἤδη",
   "categorie": "comiques",
-  "ref": "Men. fr. 593 Kock",
+  "ref": "Men. fr. 685 K.-A.",
   "urn": "drive:Grec/Lexiques/Stobée (Hense 18941912)/1.pdf#pdf142",
   "citation": "οὐκ ἔστ᾽ ἄπιστον οὐδὲν ἐν θνητῷ βίῳ, / οὐδ᾽ ἂν γένοιτο· πολλὰ ποικίλλει χρόνος / παράδοξα καὶ θαυμαστὰ καὶ ζώντων τρόποι",
   "traduction": "rien n'est incroyable dans la vie mortelle, et rien ne le deviendra : le temps varie bien des choses inattendues et étonnantes",
@@ -1901,7 +1905,8 @@
   "verification": "Stob. 1.8.31, éd. Wachsmuth I, p. 98, l. 14-17, lu sur l'image (PDF p. 142) ; Kock, CAF III, p. 179, fr. 593 (chercher.py)",
   "signale_par": "commentaire de l'auteur (527 : Ménandre fr. 685 K.-A., Stob. 1.8.31) ; Austin–Olson 2004 (n. 527 : Men. fr. 685)",
   "pertinence": 2,
-  "remarque": "= fr. 685 K.-A. selon l'auteur et Austin–Olson ; même chapitre de Stobée (περὶ χρόνου), 1.8.29 Φιλήμονος· Χρόνῳ τὰ πάντα γίγνεται καὶ κρίνεται."
+  "remarque": "= fr. 685 K.-A. selon l'auteur et Austin–Olson ; même chapitre de Stobée (περὶ χρόνου), 1.8.29 Φιλήμονος· Χρόνῳ τὰ πάντα γίγνεται καὶ κρίνεται.",
+  "controle": "23/12/2026 : Numéro usuel : 685 K.-A. (466 Körte ; 593 Kock d’après le collecteur) ; texte identique. [PCG VI 2 p. 341 (image, PDF p. 374) ; Stob. 1.8.31 Wachsmuth p. 98 (image)]"
  },
  {
   "v": "527",
@@ -2117,15 +2122,16 @@
   "v": "528-529",
   "lemme": "τὴν παροιμίαν δ᾽ ἐπαινῶ τὴν παλαιάν",
   "categorie": "comiques",
-  "ref": "Cratin. fr. 169 Kock",
+  "ref": "Cratin. fr. 182 K.-A.",
   "urn": "ia:comicorumatticor01kockuoft#n94",
-  "citation": "οἱ δ᾽ αὖθ᾽ ἡμεῖς, ὡς ὁ παλαιὸς / λόγος, αὐτομάτους ἀγαθοὺς ἰέναι / κομψῶν ἐπὶ δαῖτα θεατῶν",
+  "citation": "οἵδ᾽ αὖθ᾽ ἡμεῖς, ὡς ὁ παλαιὸς / λόγος, αὐτομάτους ἀγαθοὺς ἰέναι / κομψῶν ἐπὶ δαῖτα θεατῶν",
   "traduction": "et nous, comme dit le vieux proverbe, (il faut) que les bons aillent d'eux-mêmes au festin de spectateurs raffinés",
   "verifie": "scan",
   "verification": "Kock, CAF I, p. 65, fr. 169 (Pylaia), lu sur l'image (archive.org comicorumatticor01kockuoft n94)",
   "signale_par": "Austin–Olson 2004 (n. 528-530 : Cratin. fr. 182)",
   "pertinence": 2,
-  "remarque": "= fr. 182 K.-A. selon Austin–Olson ; Kock cite la forme du proverbe donnée par la scholie à Platon (αὐτόματοι δ᾽ ἀγαθοὶ δειλῶν ἐπὶ δαῖτας ἴασιν) et renvoie à Zen. 2.19 : Cratinos l'a retourné."
+  "remarque": "= fr. 182 K.-A. selon Austin–Olson ; Kock cite la forme du proverbe donnée par la scholie à Platon (αὐτόματοι δ᾽ ἀγαθοὶ δειλῶν ἐπὶ δαῖτας ἴασιν) et renvoie à Zen. 2.19 : Cratinos l'a retourné.",
+  "controle": "23/12/2026 : Numéro et texte de Kassel–Austin : 182 K.-A. (= 169 Kock) ; οἵδ᾽ αὖθ᾽ (οἱ δ᾽ Σ Plat., Kock). [PCG IV p. 214 (image, PDF p. 246) ; Kock I p. 65 (image)]"
  },
  {
   "v": "528-529",

@@ -241,7 +241,7 @@
   "v": "380",
   "lemme": "περίθου … τόνδε",
   "categorie": "scholies",
-  "ref": "Σ Thesm. 380 (Dübner, p. 267, l. 16–18)",
+  "ref": "Σ Thesm. 380 (Dübner, p. 267, col. a, l. 16–18)",
   "urn": "",
   "citation": "ἀντὶ τοῦ στέφανον· ἔθος γὰρ ἦν τοῖς λέγουσι στεφανοῦσθαι πρῶτον. τὸ δὲ περίθου, ὅπερ ἡμῖν σύνηθες ἐπίθου λέγειν.",
   "traduction": "« (τόνδε) pour « la couronne » : c’était l’usage que les orateurs se couronnent d’abord »",
@@ -249,7 +249,8 @@
   "verification": "Dübner 1842, p. 267, col. a, l. 16–18 (image lue : PDF p. 346)",
   "signale_par": "Dübner 1842 ; Blaydes 1880, p. 169 ; Rogers 1904, p. 42",
   "pertinence": 3,
-  "remarque": "τόνδε déictique = τὸν στέφανον"
+  "remarque": "τόνδε déictique = τὸν στέφανον",
+  "controle": "23/12/2026 : Texte exact ; colonne à préciser comme pour les autres scholies. [Dübner 1842 (scholiagraecain00unkngoog.pdf), image lue, p. 267, col. a, l. 16–18]"
  },
  {
   "v": "380",
@@ -521,15 +522,16 @@
   "v": "381",
   "lemme": "χρέμπτεται",
   "categorie": "comiques",
-  "ref": "Eup. fr. 176.4 K.-A. (= 163 Kock)",
+  "ref": "Eup. fr. 176 K.-A. (= 163 Kock)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:14.56",
-  "citation": "ὃς χαρίτων μὲν ὄζει, καλλαβίδας δὲ βαίνει, σησαμίδας δὲ χέζει, μῆλα δὲ χρέμπτεται.",
+  "citation": "ὃς χαρίτων μὲν ὄζει, / καλλαβίδας δὲ βαίνει, / σησαμίδας δὲ χέζει, / μῆλα δὲ χρέμπτεται",
   "traduction": "« qui sent les grâces, … et crache des pommes »",
   "verifie": "corpus",
   "verification": "chercher.py χρεμπτ* (Ath. 14.646f, Perseus 14.56) ; Kock, CAF I, p. 304, fr. 163 (image n333)",
   "signale_par": "Blaydes 1880, p. 169 ; Austin–Olson 2004, p. 174",
   "pertinence": 2,
-  "remarque": "Kolakes ; seul autre emploi comique du verbe simple avant Théocrite"
+  "remarque": "Kolakes ; seul autre emploi comique du verbe simple avant Théocrite",
+  "controle": "23/12/2026 : La citation donne les quatre vers du fragment. [PCG V, fr. 176 (163) (image lue, PDF p. 427)]"
  },
  {
   "v": "381",
@@ -1025,7 +1027,7 @@
   "v": "382",
   "lemme": "μακρὰν ἔοικε λέξειν",
   "categorie": "proverbes",
-  "ref": "Erasm. Adag. 2.3.32",
+  "ref": "Erasm. Adag. 2.4.32",
   "urn": "",
   "citation": "Apologus Alcinoi. Ἀπόλογος Ἀλκινόου. i. e. Apologus Alcinoi. De longis & anilibus fabulamentis.",
   "traduction": "",
@@ -1033,7 +1035,8 @@
   "verification": "image, Érasme, Opera omnia II (Leyde 1703), col. 533 C (PDF p. 285, .sources/web/latin/erasme/)",
   "signale_par": "recherche (Érasme)",
   "pertinence": 1,
-  "remarque": ""
+  "remarque": "",
+  "controle": "23/12/2026 : Le titre courant de LB, col. 533 (« Centur. III »), est fautif : la col. 529 porte déjà Centur. IV, Prov. XIX–XXIV, et l’adage est le n° 1332, soit II, iv, 32. Texte exact. [Érasme, Opera omnia II (LB, Leyde 1703), image lue, col. 533 ; Les Adages, éd. Belles Lettres, t. II, n° 1332 (II, iv, 32), PDF p. 473]"
  },
  {
   "v": "383–384",
@@ -1151,7 +1154,7 @@
   "v": "383",
   "lemme": "μὰ τὼ θεὼ",
   "categorie": "comiques",
-  "ref": "Alex. fr. 172.2 K.-A.",
+  "ref": "Alex. fr. 172.1–2 K.-A.",
   "urn": "",
   "citation": "γυναιξὶ δ᾽ ἀρκεῖ πάντ᾽, ἐὰν οἶνος παρῆι / πίνειν διαρκής. (Β.) ἀλλὰ μήν, νὴ τὼ θεώ,",
   "traduction": "« aux femmes tout suffit, pourvu qu’il y ait du vin à boire en suffisance. — Mais oui, par les deux déesses… »",
@@ -1159,7 +1162,8 @@
   "verification": "PCG II, p. 118, fr. 172 (167) (image lue : PDF p. 155) ; Ath. 10.441d (Perseus 10.57)",
   "signale_par": "Austin–Olson 2004, p. 176",
   "pertinence": 1,
-  "remarque": "Ὀρχηστρίς ; voir aussi le v. 393"
+  "remarque": "Ὀρχηστρίς ; voir aussi le v. 393",
+  "controle": "23/12/2026 : La citation couvre les vv. 1–2. [PCG II, p. 118, fr. 172 (167) (image lue)]"
  },
  {
   "v": "383",
@@ -1669,7 +1673,7 @@
   "v": "387",
   "lemme": "τοῦ τῆς λαχανοπωλητρίας",
   "categorie": "aristophane",
-  "ref": "Ar. Ach. 457–457a",
+  "ref": "Ar. Ach. 457",
   "urn": "urn:cts:greekLit:tlg0019.tlg001.perseus-grc2:457",
   "citation": "φεῦ· / εὐδαιμονοίης, ὥσπερ ἡ μήτηρ ποτέ.",
   "traduction": "« Ah ! sois heureux, comme ta mère autrefois »",
@@ -1677,7 +1681,8 @@
   "verification": "pp.py Ar. Ach. 457 458",
   "signale_par": "Sommerstein 1994, p. 182 ; Schott ap. Gaisford 1836, p. 103",
   "pertinence": 3,
-  "remarque": "la scholie explique : la mère marchande de légumes (Σ Ach. 457)"
+  "remarque": "la scholie explique : la mère marchande de légumes (Σ Ach. 457)",
+  "controle": "23/12/2026 : φεῦ est hors mètre ; le vers est le 457 des éditions usuelles (et des scholies), « 457a » n’étant qu’un découpage de Perseus. [TEI Perseus (canonical-greekLit), vers lus à la référence]"
  },
  {
   "v": "387",
@@ -1881,13 +1886,14 @@
   "categorie": "prose",
   "ref": "Val. Max. 3.4 ext. 2",
   "urn": "",
-  "citation": "Quem patrem Euripides aut quam matrem Demosthenes habuerit ipsorum quoque saeculo ignotum fuit. alterius autem matrem holera, alterius patrem cultellos uenditasse omnium paene doctorum litterae locuntur.",
+  "citation": "Quem patrem Euripides aut quam matrem Demosthenes habuerit ipsorum quoque saeculo ignotum fuit. alterius autem matrem ⟨holera, alterius patrem⟩ cultellos uenditasse omnium paene doctorum litterae locuntur.",
   "traduction": "« … presque tous les savants écrivent que la mère de l’un vendait des légumes, le père de l’autre des couteaux »",
   "verifie": "corpus",
   "verification": "Perseus (canonical-latinLit) phi1038.phi001.perseus-lat1, 3.4 ext. 2 (.sources/web/latin_perseus_dl_20261121/)",
   "signale_par": "Fritzsche 1838, p. 140 ; Schott ap. Gaisford 1836, p. 103",
   "pertinence": 1,
-  "remarque": ""
+  "remarque": "",
+  "controle": "23/12/2026 : holera, alterius patrem est un supplément d’éditeur (<add> dans le TEI) : à signaler par des crochets. [.sources/web/latin_perseus_dl_20261121/phi1038.phi001, 3.4 ext. 2]"
  },
  {
   "v": "387",
@@ -1921,7 +1927,7 @@
   "v": "387",
   "lemme": "τοῦ τῆς λαχανοπωλητρίας",
   "categorie": "scholies",
-  "ref": "Σ Ar. Eq. 19 (Dübner, p. 34, col. a, l. 14–18)",
+  "ref": "Σ Ar. Eq. 19 (Dübner, p. 34, col. a, l. 14–17)",
   "urn": "",
   "citation": "μὴ διασκανδικίσῃς: Διευριπιδίσῃς. (ἡ γὰρ μήτηρ Εὐριπίδου σκάνδικας ἐπίπρασκεν, ὅ ἐστιν ἄγρια λάχανα. … ) σκώπτει δὲ τὸν Εὐριπίδην ὡς λαχανοπώλιδος υἱόν.",
   "traduction": "« … car la mère d’Euripide vendait du cerfeuil, c’est-à-dire des légumes sauvages … il raille Euripide comme fils d’une marchande de légumes »",
@@ -1929,13 +1935,14 @@
   "verification": "Dübner 1842, p. 34, col. a, l. 14–18 (image lue : PDF p. 91)",
   "signale_par": "recherche dans le corpus (Σ Ar., Dübner)",
   "pertinence": 2,
-  "remarque": ""
+  "remarque": "",
+  "controle": "23/12/2026 : Texte exact ; la citation s’arrête à υἱόν, l. 17. [Dübner 1842 (scholiagraecain00unkngoog.pdf), image lue, p. 34, col. a]"
  },
  {
   "v": "387",
   "lemme": "τοῦ τῆς λαχανοπωλητρίας",
   "categorie": "scholies",
-  "ref": "Σ Ar. Ran. 840 (Dübner, p. 299, col. b, l. 24–27)",
+  "ref": "Σ Ar. Ran. 840 (Dübner, p. 299, col. b, l. 25–28)",
   "urn": "",
   "citation": "ὅτι δὲ λαχανοπώλιδος υἱὸς ἦν Κλειτοῦς ὁ Εὐριπίδης, Ἀλέξανδρός φησιν. εἴρηται δὲ ὁ στίχος παρὰ τὰ Εὐριπίδου· ἄληθες ὦ παῖ τῆς θαλασσίας θεοῦ.",
   "traduction": "« qu’Euripide était fils de Clitô, marchande de légumes, c’est Alexandre qui le dit »",
@@ -1943,7 +1950,8 @@
   "verification": "Dübner 1842, p. 299, col. b, l. 24–27 (image lue : PDF p. 400)",
   "signale_par": "Austin–Olson 2004, p. 177",
   "pertinence": 2,
-  "remarque": "Alexandre (comique, fr. 7 K. selon Austin–Olson) [à vérifier]"
+  "remarque": "Alexandre (comique, fr. 7 K. selon Austin–Olson) [à vérifier]",
+  "controle": "23/12/2026 : Texte exact ; ὅτι δὲ commence l. 25 et le vers d’Euripide est l. 28. [Dübner 1842 (scholiagraecain00unkngoog.pdf), image lue, p. 299, col. b (page entière, lignes comptées)]"
  },
  {
   "v": "387",
@@ -2187,7 +2195,7 @@
   "v": "389",
   "lemme": "τί γὰρ οὗτος … οὐκ … τῶν κακῶν;",
   "categorie": "aristophane",
-  "ref": "Ar. Ran. 1078–1082",
+  "ref": "Ar. Ran. 1078–1081",
   "urn": "urn:cts:greekLit:tlg0019.tlg009.perseus-grc2:1078",
   "citation": "ποίων δὲ κακῶν οὐκ αἴτιός ἐστ᾽; / οὐ προαγωγοὺς κατέδειξ᾽ οὗτος, / καὶ τικτούσας ἐν τοῖς ἱεροῖς, / καὶ μιγνυμένας τοῖσιν ἀδελφοῖς,",
   "traduction": "« de quels maux n’est-il pas cause ? N’a-t-il pas montré des entremetteuses, des femmes accouchant dans les temples, s’unissant à leurs frères ? »",
@@ -2195,7 +2203,8 @@
   "verification": "pp.py Ar. Ran. 1078 1082",
   "signale_par": "Austin–Olson 2004, p. 177–178",
   "pertinence": 3,
-  "remarque": "Eschyle accuse Euripide : même question indignée, même οὗτος hostile"
+  "remarque": "Eschyle accuse Euripide : même question indignée, même οὗτος hostile",
+  "controle": "23/12/2026 : La citation s’arrête à ἀδελφοῖς, fin du v. 1081. [TEI Perseus (canonical-greekLit), vers lus à la référence]"
  },
  {
   "v": "389",
@@ -2315,13 +2324,14 @@
   "categorie": "scholies",
   "ref": "Σ Thesm. 389 (Dübner, p. 267, col. a, l. 21–30)",
   "urn": "",
-  "citation": "ἐπιχρίει, ἐπιξύει. σμῆξαι δέ ἐστι τὸ τὸν ῥύπον ἐπιξῦσαι. μεταφορικῶς ἀπὸ τοῦ σμήχειν, οἷον ἐπιτρίβει· σφοδρὰν γάρ τινα τρίψιν καὶ τὴν σμῆξιν εἶναι. … Διόδωρος οὐ μεταφορικήν, ἀλλ᾽ ἐξ ἔθους γλωσσηματικήν … Ἄλλως. ἐπισμῇ· καὶ παρὰ Κρατίνῳ ἐστὶν ἐν Κλεοβουλίναις τὸ ἐπισμῇ. ἔστι δὲ λοιδορία, ἀπὸ τοῦ καθάπτεσθαι τῶν σμωμένων.",
+  "citation": "ἐπιχρίει, ἐπιξύει. σμῆξαι δέ ἐστι τὸ τὸν ῥύπον ἐπιξύσαι. μεταφορικῶς ἀπὸ τοῦ σμήχειν, οἷον ἐπιτρίβει· σφοδρὰν γάρ τινα τρίψιν καὶ τὴν σμῆξιν εἶναι. … Διόδωρος οὐ μεταφορικήν, ἀλλ᾽ ἐξ ἔθους γλωσσηματικήν … Ἄλλως. ἐπισμῇ· καὶ παρὰ Κρατίνῳ ἐστὶν ἐν Κλεοβουλίναις τὸ ἐπισμῇ. ἔστι δὲ λοιδορία, ἀπὸ τοῦ καθάπτεσθαι τῶν σμωμένων.",
   "traduction": "« il enduit, il racle … par métaphore, de σμήχειν, comme « broyer » … autrement : le mot est aussi chez Cratinus, dans les Cléobulines ; c’est une injure »",
   "verifie": "scan",
   "verification": "Dübner 1842, p. 267, col. a, l. 21–30 (image lue : PDF p. 346)",
   "signale_par": "Dübner 1842 ; Blaydes 1880, p. 170 ; Rogers 1904, p. 44 ; Taillardat 1965, § 570, p. 331",
   "pertinence": 3,
-  "remarque": "Diodore y voyait un mot de glossaire (« frapper, railler ») ; le reste de la scholie est dans Sud. σ 747"
+  "remarque": "Diodore y voyait un mot de glossaire (« frapper, railler ») ; le reste de la scholie est dans Sud. σ 747",
+  "controle": "23/12/2026 : Dübner accentue ἐπιξύσαι (non ἐπιξῦσαι) ; le reste est exact. [Dübner 1842 (scholiagraecain00unkngoog.pdf), image lue, p. 267, col. a, l. 21–30 (agrandissement)]"
  },
  {
   "v": "389",
@@ -2371,13 +2381,14 @@
   "categorie": "testimonium",
   "ref": "Σ Pl. Grg. 457b (Greene, p. 136)",
   "urn": "",
-  "citation": "ἔμβραχυ· συντόμως καὶ ἁπλῶς. … Ἀριστοφάνης Θεσμοφοριαζούσαις· ποῦ δ᾽ οὐχὶ διαβέβληκεν ὅπουπερ ἔμβραχυ / εἰσί⟨ν⟩ θεαταὶ καὶ τραγῳδικοὶ χοροί;",
+  "citation": "ἔμβραχυ· συντόμως καὶ ἁπλῶς. … Ἀριστοφάνης Θεσμοφοριαζούσαις· ποῦ δ᾽ οὐχὶ διαβέβληκεν ὅπουπερ ἔμβραχυ / εἰσὶ⟨ν⟩ θεαταὶ καὶ τραγῳδικοὶ χοροί;",
   "traduction": "« ἔμβραχυ : en bref et simplement … »",
   "verifie": "scan",
   "verification": "Greene, Scholia Platonica (1938), p. 136 (image lue : PDF p. 176)",
   "signale_par": "testimonia de l’auteur (scholium Plato Gorgias 457b = Theages 127c = Hippias min. 365d)",
   "pertinence": 3,
-  "remarque": "τραγῳδικοὶ χοροί pour τραγῳδοὶ καὶ χοροί ; idem Σ Pl. Hp. Mi. 365d (Greene, p. 178 : εἰσί) et Σ Pl. Thg. 127c (Greene, p. 112 : ὅπου περ ἐνβράχυ (sic)), images lues ; recherche/testimonia.md donne p. 135, 177, 111 (décalage d’une page, à corriger)"
+  "remarque": "τραγῳδικοὶ χοροί pour τραγῳδοὶ καὶ χοροί ; idem Σ Pl. Hp. Mi. 365d (Greene, p. 178 : εἰσί) et Σ Pl. Thg. 127c (Greene, p. 112 : ὅπου περ ἐνβράχυ (sic)), images lues ; recherche/testimonia.md donne p. 135, 177, 111 (décalage d’une page, à corriger)",
+  "controle": "23/12/2026 : Greene imprime εἰσὶ⟨ν⟩, avec l’accent grave ; le reste est exact. [Greene, Scholia Platonica, p. 136 (image lue)]"
  },
  {
   "v": "390–391",
@@ -2411,7 +2422,7 @@
   "v": "390–391",
   "lemme": "ἔμβραχυ",
   "categorie": "aristophane",
-  "ref": "Ar. Vesp. 1120",
+  "ref": "Ar. Vesp. 1120–1121",
   "urn": "urn:cts:greekLit:tlg0019.tlg004.perseus-grc2:1120",
   "citation": "ἀλλ᾽ ἐμοὶ δοκεῖ τὸ λοιπὸν τῶν πολιτῶν ἔμβραχυ / ὅστις ἂν μὴ ᾽χῃ τὸ κέντρον, μὴ φέρειν τριώβολον.",
   "traduction": "« à l’avenir, quiconque parmi les citoyens, absolument, n’a pas d’aiguillon ne doit pas toucher le triobole »",
@@ -2419,7 +2430,8 @@
   "verification": "pp.py Ar. Vesp. 1119 1121",
   "signale_par": "Blaydes 1880, p. 170 ; Enger 1844, p. 74 ; van Leeuwen 1904, p. 57 ; Austin–Olson 2004, p. 178",
   "pertinence": 3,
-  "remarque": "seul autre emploi chez Aristophane, avec un relatif"
+  "remarque": "seul autre emploi chez Aristophane, avec un relatif",
+  "controle": "23/12/2026 : La citation couvre deux vers. [TEI Perseus (canonical-greekLit), vers lus à la référence]"
  },
  {
   "v": "390–391",
@@ -2497,13 +2509,14 @@
   "categorie": "comiques",
   "ref": "Crates com. fr. 28 K.-A. (= 24 Kock)",
   "urn": "",
-  "citation": "τοῖς δὲ τραγῳδοῖς ἕτερος σεμνὸς πᾶσιν λόγος ἄλλος ὅδ’ ἐστιν",
+  "citation": "τοῖς δὲ τραγῳδοῖς ἕτερος σεμνὸς πᾶσιν λόγος ἄλλος ὅδ᾽ ἔστιν",
   "traduction": "« mais pour les tragiques, il y a, au su de tous, un autre discours, solennel, que voici »",
   "verifie": "scan",
   "verification": "PCG IV, p. 100, fr. 28 (24) (image lue : PDF p. 132) ; Phot. α 1010 = Sud. α 1317",
   "signale_par": "Mastromarco–Totaro 2006, p. 472, n. 64 (« autori tragici (cfr. Cratete, fr. 28) »)",
   "pertinence": 1,
-  "remarque": "Παιδιαί ; τραγῳδοί, « les poètes tragiques » (Kock, cité par K.-A.)"
+  "remarque": "Παιδιαί ; τραγῳδοί, « les poètes tragiques » (Kock, cité par K.-A.)",
+  "controle": "23/12/2026 : K.-A. impriment ὅδ᾽ ἔστιν. [PCG IV, p. 100, fr. 28 (24) (image lue)]"
  },
  {
   "v": "390–391",
@@ -2719,7 +2732,7 @@
   "v": "392",
   "lemme": "ἀνδρεραστρίας",
   "categorie": "testimonium",
-  "ref": "Eust. 380.15 (in Il. 3.39)",
+  "ref": "Eust. 380.14–16 (in Il. 3.39)",
   "urn": "",
   "citation": "γυνὴ δὲ ἀνδράσιν ἐπιμαινομένη ἄλλως μὲν δριμέως φίλανδρος ἐκλήθη σεμνότερον, ἡ δὲ κωμῳδία τὴν τοιαύτην ἀνδρεράστριαν σκώπτει.",
   "traduction": "« la femme enragée d’hommes a été appelée plus dignement φίλανδρος ; la comédie raille une telle femme comme ἀνδρεράστρια »",
@@ -2727,7 +2740,8 @@
   "verification": "Stallbaum, Eust. Il. I, p. 308 (Rome 380, 13–16) (image archive.org commentariiadho01eust, n315)",
   "signale_par": "testimonia de l’auteur (Eustathius 380.15)",
   "pertinence": 3,
-  "remarque": "dans la même phrase, Eustathe rapproche παρθενοπίπης et πυρροπίπης (voir v. 393)"
+  "remarque": "dans la même phrase, Eustathe rapproche παρθενοπίπης et πυρροπίπης (voir v. 393)",
+  "controle": "23/12/2026 : Texte exact ; γυνὴ δὲ ἀνδράσιν est à la fin de la l. 14, σκώπτει l. 16 de l’édition de Rome. [Stallbaum I, p. 308 (image lue) ; van der Valk I, app. ad 380, 15–16]"
  },
  {
   "v": "392",
@@ -2761,7 +2775,7 @@
   "v": "392",
   "lemme": "μοιχοτρόπους",
   "categorie": "aristophane",
-  "ref": "Ar. Pax 979–985",
+  "ref": "Ar. Pax 979–982",
   "urn": "urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:979",
   "citation": "καὶ μὴ ποίει γ᾽ ἅπερ αἱ / μοιχευόμεναι δρῶσι γυναῖκες. / καὶ γὰρ ἐκεῖναι παρακλίνασαι / τῆς αὐλείας παρακύπτουσιν,",
   "traduction": "« et ne fais pas comme les femmes adultères : elles entrouvrent la porte de la cour et jettent un coup d’œil … »",
@@ -2769,7 +2783,8 @@
   "verification": "pp.py Ar. Pax 979 985",
   "signale_par": "Blaydes 1880, p. 170 (Pac. 970)",
   "pertinence": 2,
-  "remarque": "les manèges de la femme adultère"
+  "remarque": "les manèges de la femme adultère",
+  "controle": "23/12/2026 : La citation s’arrête à παρακύπτουσιν, v. 982. [TEI Perseus (canonical-greekLit), vers lus à la référence]"
  },
  {
   "v": "392",
@@ -3125,7 +3140,7 @@
   "v": "393",
   "lemme": "τὰς οἰνοπίπας",
   "categorie": "scholies",
-  "ref": "Σ Ar. Eq. 407 (Dübner, p. 48, col. a, l. 1–6)",
+  "ref": "Σ Ar. Eq. 407 (Dübner, p. 48, col. a, l. 2–6)",
   "urn": "",
   "citation": "παιδοπίπην δὲ τὸν παράγοντα καὶ παρακρουόμενον καὶ ἀναπείθοντα τὰ μειράκια. τοῦτον δὲ ὁ Κρατῖνος πυροπίπην λέγει, τουτέστι τὸν φύλακα τοῦ σίτου, ὡς εἰς τὸ πρυτανεῖον παρέχοντα ἄρτους.",
   "traduction": "« παιδοπίπης : celui qui séduit, trompe et entraîne les jeunes gens ; Cratinus l’appelle πυροπίπης, c’est-à-dire le gardien du blé … »",
@@ -3133,7 +3148,8 @@
   "verification": "Dübner 1842, p. 48, col. a, l. 1–6 (image lue)",
   "signale_par": "Fritzsche 1838, p. 142 ; Hsch. π 77 (test.)",
   "pertinence": 2,
-  "remarque": "Cratin. fr. 484 K.-A. (παιδοπίπης), d’après l’éd. d’Hésychius ; Fritzsche corrige l’ordre des noms"
+  "remarque": "Cratin. fr. 484 K.-A. (παιδοπίπης), d’après l’éd. d’Hésychius ; Fritzsche corrige l’ordre des noms",
+  "controle": "23/12/2026 : Texte exact ; παιδοπίπην commence l. 2. [Dübner 1842 (scholiagraecain00unkngoog.pdf), image lue, p. 48, col. a]"
  },
  {
   "v": "393",
@@ -3629,7 +3645,7 @@
   "v": "395–396",
   "lemme": "εἰσιόντες … ὑποβλέπουσ᾽ … σκοποῦνται",
   "categorie": "aristophane",
-  "ref": "Ar. Ran. 980–988",
+  "ref": "Ar. Ran. 980–985",
   "urn": "urn:cts:greekLit:tlg0019.tlg009.perseus-grc2:980",
   "citation": "νὴ τοὺς θεοὺς νῦν γοῦν Ἀθηναίων / ἅπας τις εἰσιὼν / κέκραγε πρὸς τοὺς οἰκέτας / ζητεῖ τε, ποῦ ᾽στιν ἡ χύτρα; / τίς τὴν κεφαλὴν ἀπεδήδοκεν / τῆς μαινίδος;",
   "traduction": "« maintenant tout Athénien, en rentrant chez lui, crie après ses esclaves et cherche : où est la marmite ? qui a mangé la tête de l’anchois ? »",
@@ -3637,7 +3653,8 @@
   "verification": "pp.py Ar. Ran. 971 991",
   "signale_par": "van Leeuwen 1904, p. 57 (Simillima queritur chorus in Ranis) ; Austin–Olson 2004, p. 179–180",
   "pertinence": 3,
-  "remarque": "le même effet de l’enseignement d’Euripide sur les maris, vu du côté comique : soupçon domestique au retour (cf. aussi la χύτρα du v. 403)"
+  "remarque": "le même effet de l’enseignement d’Euripide sur les maris, vu du côté comique : soupçon domestique au retour (cf. aussi la χύτρα du v. 403)",
+  "controle": "23/12/2026 : La citation s’arrête à μαινίδος, v. 985. [TEI Perseus (canonical-greekLit), vers lus à la référence]"
  },
  {
   "v": "395",
@@ -3981,13 +3998,14 @@
   "categorie": "proverbes",
   "ref": "Phot. η 299 Theodoridis",
   "urn": "",
-  "citation": "ἡ Φαν†οῦ† θύρα· … ἐνίους δὲ λέγειν ὡς μοιχευομένης αὐτῷ τῆς γυναικὸς τὴν αὔλειον θύραν εἰργάσατο ὡς μὴ ἄνευ ψόφου ἀνοίγεσθαι· τῆς δὲ κατὰ τοῦ τέγους δεχομένης τὸν μοιχόν, χλευάζοντας τοὺς γείτονας ἐπὶ τῶν μηδὲν ἀνυόντων ἐν τῷ φυλάττειν „τὴν Φαν†οῦ† θύραν“ εἶναι λέγειν.",
+  "citation": "ἡ Φαν†οῦ† θύρα· … ἐνίους δὲ λέγειν ὡς μοιχευομένης αὐτῷ τῆς γυναικὸς τὴν αὔλειον θύραν εἰργάσατο ὡς μὴ ἄνευ ψόφου ἀνοίγεσθαι· τῆς δὲ κατὰ τοῦ τέγους δεχομένης τὸν μοιχόν, χλευάζοντας τοὺς γείτονας ἐπὶ τῶν μηδὲν ἁνυόντων ἐν τῷ φυλάττειν „τὴν Φαν†οῦ† θύραν“ εἶναι λέγειν.",
   "traduction": "« la porte de Phanos : … selon certains, comme sa femme le trompait, il fit faire la porte de la cour de façon qu’elle ne pût s’ouvrir sans bruit ; mais elle recevait l’amant par le toit, et les voisins, se moquant, disaient « la porte de Phanos » de ceux qui montent la garde pour rien »",
   "verifie": "scan",
   "verification": "Theodoridis II, p. 279, n° 299 (image lue : PDF p. 396) ; Adler II, p. 597, l. 14–20 (image lue : PDF p. 611)",
   "signale_par": "recherche dans le corpus (parémiographes : NEAR(φανου θυρα, 2))",
   "pertinence": 2,
-  "remarque": "Démon, FGrHist 327 F 11 ; idem Sud. η 655 (Φάνου … κατὰ τοῦ στέγους) ; la version sans l’amant : Zen. 4.24 et Diogenian. 5.5 (Ἡ Φανίου θύρα) ; le mari qui guette l’amant chez lui (cf. aussi vv. 414–417)"
+  "remarque": "Démon, FGrHist 327 F 11 ; idem Sud. η 655 (Φάνου … κατὰ τοῦ στέγους) ; la version sans l’amant : Zen. 4.24 et Diogenian. 5.5 (Ἡ Φανίου θύρα) ; le mari qui guette l’amant chez lui (cf. aussi vv. 414–417)",
+  "controle": "23/12/2026 : Theodoridis imprime ἁνυόντων, avec l’esprit rude ; le reste est exact. [Theodoridis II, p. 279, n° 299 (image agrandie)]"
  },
  {
   "v": "397",
@@ -4007,7 +4025,7 @@
   "v": "398",
   "lemme": "ὧνπερ καὶ πρὸ τοῦ",
   "categorie": "aristophane",
-  "ref": "Ar. Eccl. 221–228",
+  "ref": "Ar. Eccl. 221–223 (et 224–228)",
   "urn": "urn:cts:greekLit:tlg0019.tlg010.perseus-grc2:221",
   "citation": "καθήμεναι φρύγουσιν ὥσπερ καὶ πρὸ τοῦ· / ἐπὶ τῆς κεφαλῆς φέρουσιν ὥσπερ καὶ πρὸ τοῦ· / τὰ Θεσμοφόριʼ ἄγουσιν ὥσπερ καὶ πρὸ τοῦ·",
   "traduction": "« assises, elles font griller (l’orge) comme autrefois ; elles portent sur la tête comme autrefois ; elles célèbrent les Thesmophories comme autrefois »",
@@ -4015,7 +4033,8 @@
   "verification": "q.py \"ωσπερ και προ του\" ; pp.py Ar. Eccl. 221 228",
   "signale_par": "Austin–Olson 2004, p. 180 (« an Aristophanic set phrase ») ; Fritzsche 1838, p. 146",
   "pertinence": 3,
-  "remarque": "le refrain en fin de trimètre, huit fois de suite ; c’est la leçon de R et de la vulgate au v. 398 (ὥσπερ), que Kuster corrige en ὧνπερ ; cf. v. 397 (Eccl. 225a)"
+  "remarque": "le refrain en fin de trimètre, huit fois de suite ; c’est la leçon de R et de la vulgate au v. 398 (ὥσπερ), que Kuster corrige en ὧνπερ ; cf. v. 397 (Eccl. 225a)",
+  "controle": "23/12/2026 : Trois vers cités ; la même clausule ὥσπερ καὶ πρὸ τοῦ revient à chaque vers jusqu’au v. 228 (lu) : renvoi à garder. [TEI Perseus (canonical-greekLit), vers lus à la référence]"
  },
  {
   "v": "398",
@@ -4427,15 +4446,16 @@
   "v": "400–401",
   "lemme": "ξυμπλέκῃ / γυνὴ στέφανον",
   "categorie": "poetes",
-  "ref": "Sapph. fr. 73 Bergk⁴",
+  "ref": "Sapph. fr. 125 Voigt (= 73 Bergk⁴)",
   "urn": "",
-  "citation": "Αὐτὰρ ὀραῖαι στεφανηπλόκευν.",
+  "citation": "†αυταόρα† ἐστεφαναπλόκην (Αὐτὰρ ὀραῖαι στεφανηπλόκευν Bergk)",
   "traduction": "« mais celles qui étaient dans la fleur de l’âge tressaient des couronnes »",
   "verifie": "scan",
   "verification": "Bergk, PLG⁴ III, p. 113, fr. 73 et apparat (image archive.org poetaelyricigra02berggoog, n139)",
   "signale_par": "scholie au v. 401 ; commentaire de l’auteur (note : fr. 70 Reinach–Puech, 125 Voigt) ; Dict. des images, p. 442 (fr. 125)",
   "pertinence": 3,
-  "remarque": "transmis par la seule scholie au v. 401 (R : αυταόρα αιστεφανηπλόκουν) ; texte de Bergk (« quae correxi, similiter Hermann ») ; Ahrens αὔτα δ᾽ ὠράα (vel αὔτα ἐραῖσ᾽) ἐστεφανηπλόκην, Hartung αὔτα ὠραία στεφανηπλόκευν ; lecture de l’auteur : αὐτὰ κόραις στεφαναπλόκεο ; premier emploi connu de στεφανηπλοκέω (Dict. des images)"
+  "remarque": "transmis par la seule scholie au v. 401 (R : αυταόρα αιστεφανηπλόκουν) ; texte de Bergk (« quae correxi, similiter Hermann ») ; Ahrens αὔτα δ᾽ ὠράα (vel αὔτα ἐραῖσ᾽) ἐστεφανηπλόκην, Hartung αὔτα ὠραία στεφανηπλόκευν ; lecture de l’auteur : αὐτὰ κόραις στεφαναπλόκεο ; premier emploi connu de στεφανηπλοκέω (Dict. des images)",
+  "controle": "23/12/2026 : Fragment à citer d’après Voigt, édition de référence ; le texte de Bergk n’est qu’une conjecture sur αυταόρα αιστεφανηπλόκουν (R). Règle aussi le « non vérifié » de paralleles_380-401_non_verifies.json pour Voigt 125. [Voigt, p. 129, fr. 125 (image lue, PDF p. 137) ; Bergk⁴ III, p. 113, fr. 73 (image lue)]"
  },
  {
   "v": "400–401",

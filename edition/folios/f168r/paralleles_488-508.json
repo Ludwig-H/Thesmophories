@@ -3,7 +3,7 @@
   "v": 488,
   "lemme": "ἠρειδόμην",
   "categorie": "aristophane",
-  "ref": "Ar. Eccl. 616",
+  "ref": "Ar. Eccl. 615–616",
   "urn": "urn:cts:greekLit:tlg0019.tlg010.perseus-grc2:616",
   "citation": "πῶς οὖν οὐ πάντες ἴασιν / ἐπὶ τὴν ὡραιοτάτην αὐτῶν καὶ ζητήσουσιν ἐρείδειν;",
   "traduction": "« comment n'iront-ils pas tous à la plus belle d'entre elles, cherchant à la besogner ? »",
@@ -11,7 +11,8 @@
   "verification": "p.py Ar. Eccl. 615-616 (Perseus)",
   "signale_par": "Fritzsche 1838 ; Blaydes 1880 ; Austin–Olson 2004 ; Taillardat § 188",
   "pertinence": 3,
-  "remarque": "Seul autre emploi d'ἐρείδειν au sens obscène dans les comédies conservées ; la scholie (Σ Eccl. 616 : συνουσιάζειν) est à l'origine de la glose de la Souda (ε 2949)."
+  "remarque": "Seul autre emploi d'ἐρείδειν au sens obscène dans les comédies conservées ; la scholie (Σ Eccl. 616 : συνουσιάζειν) est à l'origine de la glose de la Souda (ε 2949).",
+  "controle": "23/12/2026 : πῶς οὖν οὐ πάντες ἴασιν est au v. 615. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 488,
@@ -45,7 +46,7 @@
   "v": 488,
   "lemme": "ἠρειδόμην",
   "categorie": "aristophane",
-  "ref": "Ar. Thesm. 204",
+  "ref": "Ar. Thesm. 204–205",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:204",
   "citation": "δοκῶν γυναικῶν ἔργα νυκτερείσια / κλέπτειν ὑφαρπάζειν τε θήλειαν Κύπριν",
   "traduction": "« passant pour dérober aux femmes leurs ouvrages de nuit et leur souffler la Cypris féminine »",
@@ -53,7 +54,8 @@
   "verification": "p.py Ar. Thesm. 203-205 (Perseus)",
   "signale_par": "Sommerstein 1994 ; Taillardat § 188",
   "pertinence": 2,
-  "remarque": "νυκτερείσια (Agathon) joue sur ἐρείδειν : les « besognes de nuit » des femmes ; écho interne au v. 488."
+  "remarque": "νυκτερείσια (Agathon) joue sur ἐρείδειν : les « besognes de nuit » des femmes ; écho interne au v. 488.",
+  "controle": "23/12/2026 : Deux vers cités. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 488,
@@ -285,27 +287,29 @@
   "categorie": "tragiques",
   "ref": "Soph. fr. 370 R.",
   "urn": "urn:cts:greekLit:tlg1389.tlg001.perseus-grc2:a.aguias",
-  "citation": "λάμπει δ᾽ ἀγυιεὺς βωμὸς ἀτμίζων πυρὶ / σμύρνης σταλαγμούς, βαρβάρων εὐοσμίας",
+  "citation": "λάμπει δ᾽ ἀγυιεὺς βωμὸς ἀτμίζων πυρὶ / σμύρνης σταλαγμούς, βαρβάρους εὐοσμίας",
   "traduction": "« l'autel de l'Agyieus resplendit, exhalant au feu des gouttes de myrrhe, parfums barbares »",
   "verifie": "corpus",
   "verification": "Harp. s.v. Ἀγυιᾶς (Perseus) ; numéro de Radt d'après Latte (apparat de Hsch. α 856 : « Soph. fr. 370, 1 R.? ») ; 341 Nauck (TGF² p. 212, OCR)",
   "signale_par": "Austin–Olson 2004 ; Hsch. α 856 (Latte)",
   "pertinence": 2,
-  "remarque": "Laocoon : selon Harpocration, Sophocle y transporte à Troie l'usage athénien de l'autel-agyieus devant les maisons."
+  "remarque": "Laocoon : selon Harpocration, Sophocle y transporte à Troie l'usage athénien de l'autel-agyieus devant les maisons.",
+  "controle": "23/12/2026 : Numéro exact ; Radt imprime βαρβάρους (βαρβάρων : Harpocration). [TrGF IV (Radt), p. 331 (PDF p. 329), image lue]"
  },
  {
   "v": 489,
   "lemme": "κύβδ᾽",
   "categorie": "poetes",
-  "ref": "Archil. fr. 42.2 W.",
+  "ref": "Archil. fr. 42.2 W. (Ath. 10.447b)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:10.67",
-  "citation": "ὥσπερ παρ᾽ αὐλῷ βρῦτον ἢ Θρέιξ ἀνὴρ / ἢ Φρὺξ ἔβρυζε· κύβδα δ᾽ ἦν πονευμένη.",
+  "citation": "… ἔμυζε (ἔβρυζε cod., corr. Wilamowitz)· κύβδα δ᾽ ἦν πονεομένη",
   "traduction": "« comme un Thrace ou un Phrygien aspire sa bière au chalumeau, elle suçait ; penchée en avant, elle besognait »",
   "verifie": "corpus",
   "verification": "Athen. 10.447b (Perseus 10.67) ; numéro de West d'après Degani (Hipponax, p. 42 : « Arch. 42, 2 W. ») et Austin–Olson ; 32 Bergk (PLG⁴ II p. 392, OCR)",
   "signale_par": "Blaydes 1880 ; Austin–Olson 2004 ; LSJ s.v. κύβδα",
   "pertinence": 2,
-  "remarque": "Premier emploi attesté de κύβδα au sens obscène ; texte d'Athénée (Toup : κύβδ᾽ ἔην πωλευμένη)."
+  "remarque": "Premier emploi attesté de κύβδα au sens obscène ; texte d'Athénée (Toup : κύβδ᾽ ἔην πωλευμένη).",
+  "controle": "23/12/2026 : La citation donnait le texte d’Athénée sous le numéro de West. West n’est pas dans les sources : je limite la citation au v. 2, dont Degani donne le texte. [Degani, Hipponax, p. 42 (PDF p. 44), image lue, qui cite le texte de West ; Ath. 10.447b (Perseus)]"
  },
  {
   "v": 489,
@@ -479,15 +483,16 @@
   "v": 489,
   "lemme": "κύβδ᾽",
   "categorie": "tragiques",
-  "ref": "Soph. Ichn. 128 (fr. 314.128 R.)",
+  "ref": "Soph. fr. 314.128 R. (Ichneutae)",
   "urn": "urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:128",
-  "citation": "[ἤ] τις πίθηκος κύβδα θυμαίνεις τινί.",
+  "citation": "[ἤ] τις πίθηκος κύβδ᾽ ἀποθυμαίνεις τινί.",
   "traduction": "« … comme un singe, tu t'emportes, penché en avant, contre quelqu'un »",
   "verifie": "corpus",
   "verification": "chercher.py 'κυβδα' (Perseus, Ichneutae, ligne 128)",
   "signale_par": "Austin–Olson 2004 (S. fr. 314.128) ; LSJ s.v. κύβδα",
   "pertinence": 1,
-  "remarque": "Drame satyrique : seul exemple hors de la comédie et de l'iambe."
+  "remarque": "Drame satyrique : seul exemple hors de la comédie et de l'iambe.",
+  "controle": "23/12/2026 : Vers exact, mais Radt adopte κύβδ᾽ ἀποθυμαίνεις (Wilamowitz) ; κύβδα θυμαίνεις est la lecture proposée avec doute par Hunt. [TrGF IV (Radt), p. 284 et apparat (PDF p. 282), image lue]"
  },
  {
   "v": 489,
@@ -537,13 +542,14 @@
   "categorie": "prose",
   "ref": "Xen. An. 5.4.33-34",
   "urn": "urn:cts:greekLit:tlg0032.tlg006.perseus-grc2:5.4.33",
-  "citation": "ἐζήτουν δὲ καὶ ταῖς ἑταίραις ἃς ἦγον οἱ Ἕλληνες ἐμφανῶς ξυγγίγνεσθαι· νόμος γὰρ ἦν οὗτός σφισι.",
+  "citation": "ἐζήτουν δὲ καὶ ταῖς ἑταίραις ἃς ἦγον οἱ Ἕλληνες ἐμφανῶς ξυγγίγνεσθαι· νόμος γὰρ ἦν οὗτός σφισι. … ἔν τε γὰρ ὄχλῳ ὄντες ἐποίουν ἅπερ ⟨ἂν⟩ ἄνθρωποι ἐν ἐρημίᾳ ποιήσειαν",
   "traduction": "« ils cherchaient même à s'unir au vu de tous aux courtisanes qu'emmenaient les Grecs : c'était leur coutume »",
   "verifie": "corpus",
   "verification": "p.py Xen. An. 5.4.33-34 (Perseus)",
   "signale_par": "Sommerstein 1994",
   "pertinence": 1,
-  "remarque": "Les Mossynèques, « les plus barbares » des peuples traversés (5.4.34 : ἐν ὄχλῳ ὄντες ἐποίουν ἅπερ ἂν ἄνθρωποι ἐν ἐρημίᾳ ποιήσειαν)."
+  "remarque": "Les Mossynèques, « les plus barbares » des peuples traversés (5.4.34 : ἐν ὄχλῳ ὄντες ἐποίουν ἅπερ ἂν ἄνθρωποι ἐν ἐρημίᾳ ποιήσειαν).",
+  "controle": "23/12/2026 : Le § 34, qui justifie la plage, manquait à la citation. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 489,
@@ -661,7 +667,7 @@
   "v": 490,
   "lemme": "ὁρᾶτ᾽",
   "categorie": "aristophane",
-  "ref": "Ar. Thesm. 556",
+  "ref": "Ar. Thesm. 556–557",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:556",
   "citation": "ἐπεὶ τάδ᾽ οὐκ εἴρηχ᾽, ὁρᾷς, ὡς στλεγγίδας λαβοῦσαι / ἔπειτα σιφωνίζομεν τὸν οἶνον.",
   "traduction": "« car il n'a pas dit, vois-tu, comment, prenant des strigiles, nous siphonnons ensuite le vin »",
@@ -669,13 +675,14 @@
   "verification": "p.py Ar. Thesm. 555-557 (Perseus)",
   "signale_par": "Fritzsche 1838 ; Austin–Olson 2004",
   "pertinence": 3,
-  "remarque": "Même tour (ὁρᾷς en incise, οὐκ εἴρηκε) dans la reprise du thème au deuxième épisode, où le Parent énumère de nouveau ce qu'Euripide a tu."
+  "remarque": "Même tour (ὁρᾷς en incise, οὐκ εἴρηκε) dans la reprise du thème au deuxième épisode, où le Parent énumère de nouveau ce qu'Euripide a tu.",
+  "controle": "23/12/2026 : Deux vers cités. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 490,
   "lemme": "ταῦτ᾽ οὐδεπώποτ᾽ εἶφ᾽ … Εὐριπίδης",
   "categorie": "aristophane",
-  "ref": "Ar. Thesm. 389-394",
+  "ref": "Ar. Thesm. 390–393",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:392",
   "citation": "ποῦ δ᾽ οὐχὶ διαβέβληχ᾽, ὅπουπερ ἔμβραχυ / εἰσὶν θεαταὶ καὶ τραγῳδοὶ καὶ χοροί, / τὰς μοιχοτρόπους, τὰς ἀνδρεραστίας καλῶν, / τὰς οἰνοπότιδας, τὰς προδότιδας, τὰς λάλους",
   "traduction": "« où ne nous a-t-il pas calomniées, partout où il y a, en un mot, spectateurs, acteurs et chœurs, nous traitant d'adultères, de mangeuses d'hommes, de soûlardes, de traîtresses, de bavardes »",
@@ -683,7 +690,8 @@
   "verification": "p.py Ar. Thesm. 389-394 (Perseus)",
   "signale_par": "corpus",
   "pertinence": 2,
-  "remarque": "Ce qu'Euripide a dit, selon la première oratrice : le Parent lui répond par ce qu'il n'a pas dit (ταῦτ᾽ οὐδεπώποτ᾽ εἶφ᾽), en donnant des exemples précisément de μοιχεία."
+  "remarque": "Ce qu'Euripide a dit, selon la première oratrice : le Parent lui répond par ce qu'il n'a pas dit (ταῦτ᾽ οὐδεπώποτ᾽ εἶφ᾽), en donnant des exemples précisément de μοιχεία.",
+  "controle": "23/12/2026 : Quatre vers cités. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 490,
@@ -719,13 +727,14 @@
   "categorie": "aristophane",
   "ref": "Ar. fr. 592.29-30 K.-A.",
   "urn": "drive:Grec/Aristophane/Aristophanes-Testimonia-Et-Fragmenta.pdf#pdf343",
-  "citation": "(Β.) φέρ᾽, εἰ [δ]ὲ τοῖς θεράπουσι κοινωσ[αίμεθα] / τὸ πρ[ᾶ]γμα, τί ἂν εἴη; λάθραι τε πια[",
+  "citation": "(Β.) φέρ᾽, εἰ [δ]ὲ τοῖς θεράπουσι κοινωσ[αίμεθα / τὸ πρ[ᾶ]γμα, τί ἂν εἴη; λάθραι τεπια[",
   "traduction": "« voyons, et si nous partagions la chose avec nos serviteurs, qu'en serait-il ? En cachette… »",
   "verifie": "scan",
   "verification": "PCG III.2, p. 314 (PDF p. 343), lu sur l'image (P.Oxy. 212)",
   "signale_par": "Austin–Olson 2004 ; Mastromarco–Totaro 2006 (n. 79) ; Sommerstein 1994",
   "pertinence": 3,
-  "remarque": "Dialogue de deux femmes, après une conversation sur les olisboi ; Grenfell et Hunt l'attribuaient aux secondes Thesmophories (au v. 35 du papyrus, Agathon). Même idée que les vv. 491-492 : à défaut de mieux, les esclaves."
+  "remarque": "Dialogue de deux femmes, après une conversation sur les olisboi ; Grenfell et Hunt l'attribuaient aux secondes Thesmophories (au v. 35 du papyrus, Agathon). Même idée que les vv. 491-492 : à défaut de mieux, les esclaves.",
+  "controle": "23/12/2026 : K.-A. ne séparent pas τεπια[ et ne ferment pas le crochet en fin de vers. [PCG III.2, image lue, p. 314 (PDF p. 343)]"
  },
  {
   "v": 491,
@@ -761,13 +770,14 @@
   "categorie": "aristophane",
   "ref": "Ar. fr. 642 K.-A.",
   "urn": "drive:Grec/Aristophane/Aristophanes-Testimonia-Et-Fragmenta.pdf#pdf365",
-  "citation": "ἑστῶτας ὥσπερ τοὺς ὀρεωκόμους ἄθρους",
+  "citation": "ἑστῶτας ὥσπερ τοὺς ὀρεωκόμους ἅθρους",
   "traduction": "« debout tous ensemble, comme les muletiers »",
   "verifie": "scan",
   "verification": "PCG III.2, p. 336 (PDF p. 365), lu sur l'image (source : Eust. in Od. p. 1387, 4 = Ael. Dion. α 46)",
   "signale_par": "Fritzsche 1838 ; Blaydes 1880 ; Austin–Olson 2004 ; Taillardat ; Kassel–Austin (qui renvoient à Thesm. 491)",
   "pertinence": 2,
-  "remarque": "Seule autre attestation du mot chez Aristophane, sous la même forme ὀρεω- (Fritzsche contre Lobeck, qui voulait ὀρεο-) : les muletiers, groupe connu de tous (Taillardat : « ces troupes de muletiers que tout le monde connaît »)."
+  "remarque": "Seule autre attestation du mot chez Aristophane, sous la même forme ὀρεω- (Fritzsche contre Lobeck, qui voulait ὀρεο-) : les muletiers, groupe connu de tous (Taillardat : « ces troupes de muletiers que tout le monde connaît »).",
+  "controle": "23/12/2026 : K.-A. impriment ἅθρους, avec l’esprit rude. [PCG III.2, image lue, p. 336 (PDF p. 365)]"
  },
  {
   "v": 491,
@@ -1123,7 +1133,7 @@
   "v": 494,
   "lemme": "ληκώμεθα / τὴν νύχθ᾽",
   "categorie": "aristophane",
-  "ref": "Ar. Eccl. 38-39",
+  "ref": "Ar. Eccl. 39",
   "urn": "urn:cts:greekLit:tlg0019.tlg010.perseus-grc2:39",
   "citation": "τὴν νύχθ᾽ ὅλην ἤλαυνέ μ᾽ ἐν τοῖς στρώμασιν",
   "traduction": "« toute la nuit il m'a fait ramer dans les couvertures »",
@@ -1131,7 +1141,8 @@
   "verification": "p.py Ar. Eccl. 39 (Perseus)",
   "signale_par": "Austin–Olson 2004 (Ec. 39 pour τὴν νύχθ᾽ ὅλην)",
   "pertinence": 2,
-  "remarque": "Une femme, de son mari marin : même durée (toute la nuit) et même valeur obscène que ληκώμεθα τὴν νύχθ᾽ ; la forme pleine τὴν νύχθ᾽ ὅλην est celle que donne la Souda au v. 494."
+  "remarque": "Une femme, de son mari marin : même durée (toute la nuit) et même valeur obscène que ληκώμεθα τὴν νύχθ᾽ ; la forme pleine τὴν νύχθ᾽ ὅλην est celle que donne la Souda au v. 494.",
+  "controle": "23/12/2026 : Un seul vers cité. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 494,
@@ -1615,13 +1626,14 @@
   "categorie": "scholies",
   "ref": "Σ Ar. Thesm. 500",
   "urn": "ia:scholiagraecain00unkngoog#n345",
-  "citation": "ὅτι καὶ συστολαῖς βιαίοις χρῶνται καὶ ἐκτάσεσι. καὶ ἄνω [176] « ἀλλ᾽ ὧνπερ οὕνεχ᾽ ἦλθον ἀλλ᾽ εἰπεῖν βούλομαι. »",
+  "citation": "ὅτι καὶ συστολαῖς βιαίοις χρῶνται καὶ ἐκτάσεσι. καὶ ἄνω [176] « ἀλλ᾽ ὧνπερ οὕνεκ᾽ ἦλθον ἀλλ᾽ εἰπεῖν βούλομαι. »",
   "traduction": "« (note) qu'ils usent d'abrègements forcés et d'allongements ; ainsi plus haut [176] … »",
   "verifie": "scan",
   "verification": "Dübner 1842, p. 267, col. droite, l. 44-46, lu sur l'image",
   "signale_par": "auteur (commentaire critique) ; Fritzsche 1838 ; Blaydes 1880",
   "pertinence": 3,
-  "remarque": "Le scholiaste lisait déjà ὑπ᾽ αὐγάς et en relevait l'abrègement (συστολὴ βίαιος) : la corruption, ou l'interpolation, est ancienne (argument du commentaire critique)."
+  "remarque": "Le scholiaste lisait déjà ὑπ᾽ αὐγάς et en relevait l'abrègement (συστολὴ βίαιος) : la corruption, ou l'interpolation, est ancienne (argument du commentaire critique).",
+  "controle": "23/12/2026 : Dübner imprime οὕνεκ᾽ (esprit doux de ἦλθον), non οὕνεχ᾽. [Dübner 1842 (scholiagraecain00unkngoog.pdf), image lue, p. 267, col. b, l. 45–47]"
  },
  {
   "v": 500,
@@ -1767,7 +1779,7 @@
   "v": 502,
   "lemme": "ἣ 'φασκεν ὠδίνειν",
   "categorie": "aristophane",
-  "ref": "Ar. Lys. 742-746",
+  "ref": "Ar. Lys. 742–745",
   "urn": "urn:cts:greekLit:tlg0019.tlg007.perseus-grc2:742",
   "citation": "(Γυ.) ὦ πότνι᾽ Εἰλείθυι᾽, ἐπίσχες τοῦ τόκου, / ἕως ἂν εἰς ὅσιον μόλω ᾽γὼ χωρίον. / (Λυ.) τί ταῦτα ληρεῖς; (Γυ.) αὐτίκα μάλα τέξομαι. / (Λυ.) ἀλλ᾽ οὐκ ἐκύεις σύ γ᾽ ἐχθές. (Γυ.) ἀλλὰ τήμερον.",
   "traduction": "« — Auguste Ilithye, retiens l'enfantement jusqu'à ce que j'atteigne un lieu profane ! — Quelles sottises dis-tu ? — Je vais accoucher tout de suite. — Mais hier tu n'étais pas enceinte. — Mais aujourd'hui, si. »",
@@ -1775,7 +1787,8 @@
   "verification": "p.py Ar. Lys. 742-746 (Perseus)",
   "signale_par": "van Leeuwen 1904 (Lys. 744 pour τέξομαι) ; Austin–Olson 2004",
   "pertinence": 3,
-  "remarque": "Autre grossesse simulée chez Aristophane, avec les mêmes cris (αὐτίκα μάλα τέξομαι ~ 508-509 ἤδη γὰρ … μοι δοκῶ τέξειν) et la même ruse pour s'échapper (le « ventre » est le casque d'Athéna)."
+  "remarque": "Autre grossesse simulée chez Aristophane, avec les mêmes cris (αὐτίκα μάλα τέξομαι ~ 508-509 ἤδη γὰρ … μοι δοκῶ τέξειν) et la même ruse pour s'échapper (le « ventre » est le casque d'Athéna).",
+  "controle": "23/12/2026 : Quatre vers cités. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 502,
@@ -1809,7 +1822,7 @@
   "v": 502,
   "lemme": "ὠδίνειν",
   "categorie": "aristophane",
-  "ref": "Ar. Eccl. 528-531",
+  "ref": "Ar. Eccl. 528–530",
   "urn": "urn:cts:greekLit:tlg0019.tlg010.perseus-grc2:529",
   "citation": "γυνή μέ τις νύκτωρ ἑταίρα καὶ φίλη / μετεπέμψατ᾽ ὠδίνουσα. (Βλ.) κᾆτ᾽ οὐκ ἦν ἐμοὶ / φράσασαν ἰέναι;",
   "traduction": "« une femme de mes amies, une intime, m'a envoyé chercher la nuit : elle était en couches. — Et tu ne pouvais pas me le dire avant de partir ? »",
@@ -1817,7 +1830,8 @@
   "verification": "p.py Ar. Eccl. 526-534 (Perseus)",
   "signale_par": "Austin–Olson 2004 (Ec. 520-1) ; Sommerstein 1994 (Eccl. 523-4)",
   "pertinence": 2,
-  "remarque": "L'accouchement d'une voisine comme prétexte féminin pour sortir de nuit : affaire de femmes, dont le mari est exclu (cf. v. 508)."
+  "remarque": "L'accouchement d'une voisine comme prétexte féminin pour sortir de nuit : affaire de femmes, dont le mari est exclu (cf. v. 508).",
+  "controle": "23/12/2026 : Trois vers cités. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 502,
@@ -1935,15 +1949,16 @@
   "v": 503,
   "lemme": "ἕως ἐπρίατο παιδίον",
   "categorie": "comiques",
-  "ref": "Telecl. fr. 44.1-2 K.-A.",
+  "ref": "Telecl. fr. 44.1–2 K.-A. (Plut. Nic. 4.5)",
   "urn": "urn:cts:greekLit:tlg0007.tlg038.perseus-grc2:4.4",
-  "citation": "Χαρικλέης μὲν οὖν ἔδωκε μνᾶν, ἵν᾽ αὐτὸν μὴ λέγῃ / ὡς ἔφυ τῇ μητρὶ παίδων πρῶτος ἐκ βαλλαντίου",
+  "citation": "Χαρικλέης μὲν οὐκ ἔδωκε μνᾶν, ἵν᾽ αὐτὸν μὴ λέγῃ / ὡς ἔφυ τῇ μητρὶ παίδων πρῶτος ἐκ βαλλαντίου;",
   "traduction": "« Chariclès a donc donné une mine pour qu'il ne dise pas qu'il fut le premier enfant que sa mère eut… de sa bourse »",
   "verifie": "corpus",
   "verification": "chercher.py 'βαλλαντίου Χαρικλέης' : Plut. Nic. 4.4 (Perseus) ; numéro de PCG VII p. 684 (« 44 (41) »)",
   "signale_par": "Blaydes 1880 ; van Leeuwen 1904 ; Austin–Olson 2004",
   "pertinence": 3,
-  "remarque": "L'enfant « né de la bourse », c'est-à-dire acheté : même grief comique que ἐπρίατο παιδίον."
+  "remarque": "L'enfant « né de la bourse », c'est-à-dire acheté : même grief comique que ἐπρίατο παιδίον.",
+  "controle": "23/12/2026 : K.-A. impriment οὐκ ἔδωκε et une interrogation ; μὲν οὖν ἔδωκε est le texte de Plutarque chez Perseus. [PCG VII, image lue, p. 684 (PDF p. 719)]"
  },
  {
   "v": 503,
@@ -1979,13 +1994,14 @@
   "categorie": "proverbes",
   "ref": "Apost. 17.58",
   "urn": "ia:corpusparoemiogr02leutuoft#n736",
-  "citation": "Ὑποβολιμαῖος εἶ: ἐπὶ τῶν εὐτελῶν· ἀπὸ τῶν ὑποβαλλομένων παιδίων καὶ χαμαιρρίφων, ἅπερ ἑαυτῶν ἀποβάλλουσιν ἢ ὑποβάλλουσιν αἱ γυναῖκες.",
+  "citation": "Ὑποβολιμαῖος εἶ: ἐπὶ τῶν εὐτελῶν· ἀπὸ τῶν ὑποβαλλομένων παιδίων καὶ χαμαιρριφῶν, ἅπερ ἑαυτῶν ἀποβάλλουσιν ἢ ὑποβάλλουσιν αἱ γυναῖκες.",
   "traduction": "« Tu es un enfant supposé : se dit des gens de rien ; tiré des enfants supposés et des enfants jetés à terre (exposés), que les femmes abandonnent ou se font passer pour leurs »",
   "verifie": "scan",
   "verification": "CPG II, p. 701, l. 5-7, lu sur l'image (archive.org, corpusparoemiogr02leutuoft n736)",
   "signale_par": "corpus (parémiographes) ; cf. Hsch. υ 576",
   "pertinence": 2,
-  "remarque": "L'enfant supposé, devenu injure proverbiale (« un rien du tout ») : c'est l'héritier que le mari dupe accueille avec joie (vv. 510-516)."
+  "remarque": "L'enfant supposé, devenu injure proverbiale (« un rien du tout ») : c'est l'héritier que le mari dupe accueille avec joie (vv. 510-516).",
+  "controle": "23/12/2026 : Accent : χαμαιρριφῶν, non χαμαιρρίφων. [CPG II, p. 701, l. 5–7 (corpusparoemiogr02leutuoft, n736), image lue]"
  },
  {
   "v": 504,
@@ -2075,7 +2091,7 @@
   "v": 504,
   "lemme": "περιήρχετ᾽ … ὠνούμενος",
   "categorie": "aristophane",
-  "ref": "Ar. Nub. 766-768",
+  "ref": "Ar. Nub. 767–768",
   "urn": "urn:cts:greekLit:tlg0019.tlg003.perseus-grc2:767",
   "citation": "ἤδη παρὰ τοῖσι φαρμακοπώλαις τὴν λίθον / ταύτην ἑόρακας τὴν καλήν, τὴν διαφανῆ",
   "traduction": "« as-tu déjà vu chez les marchands de drogues cette belle pierre transparente ? »",
@@ -2083,7 +2099,8 @@
   "verification": "p.py Ar. Nub. 766-768 (Perseus)",
   "signale_par": "Austin–Olson 2004",
   "pertinence": 1,
-  "remarque": "Les φαρμακοπῶλαι de l'agora, chez qui le mari va acheter ses ὠκυτόκια."
+  "remarque": "Les φαρμακοπῶλαι de l'agora, chez qui le mari va acheter ses ὠκυτόκια.",
+  "controle": "23/12/2026 : Deux vers cités. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": 504,
@@ -2411,7 +2428,7 @@
   "v": 507,
   "lemme": "εὐθὺς βοᾷ",
   "categorie": "comiques",
-  "ref": "Ter. An. 471-476",
+  "ref": "Ter. An. 472–476",
   "urn": "urn:cts:latinLit:phi0134.phi001.perseus-lat2:473",
   "citation": "Hanc simulant parere quo Chremetem absterreant. / (Glyc.) Iuno Lucina fer opem, serva me, obsecro. / (Simo) Hui tam cito? ridiculum: postquam ante ostium / me audivit stare approperat. non sat commode / divisa sunt temporibus tibi, Dave, haec.",
   "traduction": "« ils feignent qu'elle accouche, pour faire fuir Chrémès. — Junon Lucine, à l'aide, sauve-moi, je t'en supplie ! — Oh ! si vite ? C'est risible : à peine m'a-t-elle entendu à sa porte qu'elle se dépêche. Ton horaire est mal réglé, Dave »",
@@ -2419,7 +2436,8 @@
   "verification": "lat.py (Perseus, Térence, Andrienne 3.1.471-476)",
   "signale_par": "Fritzsche 1838 (Ter. Andr. III 1, 15) ; Σ Thesm. 506 (Ménandre)",
   "pertinence": 3,
-  "remarque": "Le cri de l'accouchée poussé au moment voulu, comme εὐθὺς βοᾷ au signal de la vieille ; mais ici le vieillard soupçonne une naissance simulée (l'Andrienne de Ménandre, imitée par Térence)."
+  "remarque": "Le cri de l'accouchée poussé au moment voulu, comme εὐθὺς βοᾷ au signal de la vieille ; mais ici le vieillard soupçonne une naissance simulée (l'Andrienne de Ménandre, imitée par Térence).",
+  "controle": "23/12/2026 : La citation commence au v. 472 ; seules les indications de personnages s’ajoutent au texte. [.sources/web/latin_perseus*, phi0134.phi001, 3.1.472–476]"
  },
  {
   "v": 507,

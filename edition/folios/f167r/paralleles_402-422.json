@@ -87,21 +87,22 @@
   "v": "402",
   "lemme": "σκεῦός τι",
   "categorie": "comiques",
-  "ref": "Eup. fr. 285 Kock",
+  "ref": "Eup. fr. 307 K.-A. (= 285 Kock)",
   "urn": "ia:comicorumatticor01kockuoft#n366",
-  "citation": "καὶ σκεῦος οὐδὲν εὗρον ἐν τᾠκήματι",
+  "citation": "καὶ σκεῦος οὐδὲν ηὗρον ἐν τᾠκήματι",
   "traduction": "et je n'ai trouvé aucun ustensile dans la pièce",
   "verifie": "scan",
   "verification": "Kock, CAF I, p. 336, fr. 285 (Χρυσοῦν γένος ; image archive.org comicorumatticor01kockuoft, n366, lue)",
   "signale_par": "Austin–Olson 2004, p. 181 (« Eup. fr. 307 » K.-A.)",
   "pertinence": 1,
-  "remarque": "σκεῦος au singulier chez les comiques ; = fr. 307 K.-A. d'après Austin–Olson (numéro K.-A. non contrôlé)"
+  "remarque": "σκεῦος au singulier chez les comiques ; = fr. 307 K.-A. d'après Austin–Olson (numéro K.-A. non contrôlé)",
+  "controle": "23/12/2026 : Fr. 307 K.-A. (= 285 Kock) ; K.-A. : ηὗρον. [PCG V, p. 476 (PDF p. 506), image lue]"
  },
  {
   "v": "402",
   "lemme": "σκεῦός τι",
   "categorie": "comiques",
-  "ref": "Anaxandr. fr. 12 Kock (Sud. α 32)",
+  "ref": "Anaxandr. fr. 12.1 K.-A. (Sud. α 32)",
   "urn": "urn:cts:greekLit:tlg9010.tlg001.1st1K-grc1:1.A.32",
   "citation": "ἄγκυρα, λέμβος, σκεῦος ὅ τι βούλει λέγε",
   "traduction": "ancre, canot, nomme l'ustensile que tu veux",
@@ -109,21 +110,23 @@
   "verification": "chercher.py NEAR(ἄγκυρα λέμβος σκεῦος, 3) : Souda (First1K) et Kock II, p. 139 (OCR)",
   "signale_par": "Austin–Olson 2004, p. 181 (« Anaxandr. fr. 12. 1 »)",
   "pertinence": 1,
-  "remarque": "σκεῦος, terme générique (Ἑλένη d'Anaxandride)"
+  "remarque": "σκεῦος, terme générique (Ἑλένη d'Anaxandride)",
+  "controle": "23/12/2026 : Même numéro chez K.-A. (12 = 12 Kock) : citer d'après K.-A., v. 1. [PCG II, p. 244 (PDF p. 281), image lue]"
  },
  {
   "v": "402",
   "lemme": "σκεῦός τι",
   "categorie": "comiques",
-  "ref": "Eub. fr. 31 Kock (Ath. 11.471d)",
+  "ref": "Eub. fr. 30 K.-A. (= 31 Kock ; Ath. 11.471c)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:11.42",
-  "citation": "διένιψα δ᾽ οὐδὲν σκεῦος οὐδεπώποτε· / καθαρώτερον γὰρ τὸν κέραμον εἰργαζόμην / ἢ Θηρικλῆς τὰς κύλικας, ἡνίκ᾽ ἦν νέος",
+  "citation": "διένιψα δ᾽ οὐδὲν σκεῦος οὐδεπώποτε· / καθαρώτερον γὰρ τὸν κέραμον ἠργαζόμην / ἢ Θηρικλῆς τὰς κύλικας, ἡνίκ᾽ ἦν νέος",
   "traduction": "je n'ai jamais lavé aucun ustensile : je travaillais la poterie plus proprement que Thériclès ses coupes, quand il était jeune",
   "verifie": "corpus",
   "verification": "chercher.py \"διένιψα δ᾽ οὐδὲν σκεῦος\" : Ath. 11.471c–f (Perseus) et Kock II, p. 174 (OCR)",
   "signale_par": "Austin–Olson 2004, p. 181 (« Eub. fr. 30. 1 » K.-A.)",
   "pertinence": 1,
-  "remarque": "Δόλων d'Eubule ; σκεῦος d'un vase de terre"
+  "remarque": "Δόλων d'Eubule ; σκεῦος d'un vase de terre",
+  "controle": "23/12/2026 : Fr. 30 K.-A. (= 31 Kock) ; K.-A. : ἠργαζόμην. [PCG V, p. 236 du PDF, image lue]"
  },
  {
   "v": "402",
@@ -465,15 +468,16 @@
   "v": "403-404",
   "lemme": "κατέαγεν … τῷ Κορινθίῳ ξένῳ",
   "categorie": "tragiques",
-  "ref": "Achae. TrGF 20 F 26 (Ath. 15.668a)",
+  "ref": "Achae. TrGF 20 F 26 (Linos ; Ath. 15.668a)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:15.6",
-  "citation": "ῥιπτοῦντες, ἐκβάλλοντες, ἀγνύντες, τί μ᾽ οὐ / λέγοντες; ὦ κάλλιστον Ἡρακλεῖ λάταξ",
+  "citation": "ῥιπτοῦντες ἐκβάλλοντες ἀγνύντες, τί μ᾽ οὐ / λέγοντες· ὦ κάλλιστον Ἡρακλεί⟨διον⟩ / λάταξ",
   "traduction": "lançant, jetant, brisant, que ne disaient-ils pas ? « Ô la plus belle goutte, pour Héraclès ! »",
   "verifie": "corpus",
   "verification": "p.py urn tlg0008.tlg001.perseus-grc4 15.6 (Ath. 15.668a) ; Nauck, TGF², p. 752, fr. 26 (image lue) ; TrGF 5, p. 621 (« praecedit Achaei 20 F 26 », image lue)",
   "signale_par": "recherche dans le corpus (NEAR(κοτταβ* ερωμεν*, 8))",
   "pertinence": 2,
-  "remarque": "drame satyrique (Linos) ; Athénée commente : τοῦτο δὲ λέγοντες παρ᾽ ὅσον τῶν ἐρωμένων ἐμέμνηντο ἀφιέντες ἐπ᾽ αὐτοῖς τοὺς λεγομένους κοσσάβους ; mêmes gestes que ἐκβάλῃ … κατέαγεν (vv. 401-403) et même dédicace au datif qu'au v. 404"
+  "remarque": "drame satyrique (Linos) ; Athénée commente : τοῦτο δὲ λέγοντες παρ᾽ ὅσον τῶν ἐρωμένων ἐμέμνηντο ἀφιέντες ἐπ᾽ αὐτοῖς τοὺς λεγομένους κοσσάβους ; mêmes gestes que ἐκβάλῃ … κατέαγεν (vv. 401-403) et même dédicace au datif qu'au v. 404",
+  "controle": "23/12/2026 : Snell : pas de question, Ἡρακλεί⟨διον⟩ et λέγοντες· ; Linos, drame satyrique ; Ath. 15.668a. [TrGF 1 (Snell–Kannicht), p. 122–123 (PDF p. 132–133), image lue]"
  },
  {
   "v": "404",
@@ -507,15 +511,16 @@
   "v": "404",
   "lemme": "τῷ Κορινθίῳ ξένῳ",
   "categorie": "comiques",
-  "ref": "Cratin. fr. 299 K.-A. (= 273 Kock)",
+  "ref": "Cratin. fr. 299.3–4 K.-A. (= 273 Kock)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:11.22",
-  "citation": "πίνουσ᾽ ἀπ᾽ ἀγκύλης ἐπονομάζουσ᾽ ἅμα / ἵησι λάταγας τῷ Κορινθίῳ πέει",
+  "citation": "πίνουσ᾽ ἀπ᾽ ἀγκύλης ἐπονομάζουσα ⟨ ⟩ / ἵησι λάταγας τῷ Κορινθίῳ πέει",
   "traduction": "buvant à l'ankylè, elle lance la lie en nommant… « au membre corinthien ! »",
   "verifie": "corpus",
   "verification": "chercher.py NEAR(ἀγκύλης λάταγας, 8) : Ath. 11.782d (Perseus) ; Kock I, p. 92–93 (OCR) ; numéro K.-A. d'après Austin–Olson 2004 et Sommerstein 1994",
   "signale_par": "Fritzsche 1838 ; Blaydes 1880, p. 171–172 ; van Leeuwen 1904 ; Sommerstein 1994 ; Austin–Olson 2004, p. 181",
   "pertinence": 3,
-  "remarque": "autre parodie du même vers d'Euripide (déjà Kock, I p. 93), au jeu du cottabe : πέει pour ξένῳ ; preuve de la célébrité du passage"
+  "remarque": "autre parodie du même vers d'Euripide (déjà Kock, I p. 93), au jeu du cottabe : πέει pour ξένῳ ; preuve de la célébrité du passage",
+  "controle": "23/12/2026 : Vers 3–4. K.-A. impriment ἐπονομάζουσα ⟨ ⟩ ; ἅμα est un supplément de Meineke (éd. d'Athénée). [PCG IV, p. 268 (PDF p. 300), image lue]"
  },
  {
   "v": "404",
@@ -901,13 +906,14 @@
   "categorie": "tragiques",
   "ref": "Soph. fr. 277 Radt (Inach.)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:15.6",
-  "citation": "ξανθὴ δ᾽ Ἀφροδισία λάταξ / πᾶσιν ἐπεκτύπει δόμοις",
+  "citation": "ξανθὰ δ᾽ Ἀφροδισία λάταξ / πᾶσιν ἐπεκτύπει δόμοις",
   "traduction": "la blonde goutte d'Aphrodite claquait dans toute la maison",
   "verifie": "corpus",
   "verification": "p.py urn tlg0008.tlg001.perseus-grc4 15.6 (Ath. 15.668b) ; numéro : TrGF 5, p. 621 (« F 277 »), image lue",
   "signale_par": "recherche dans le corpus (NEAR(ερωμενων εμεμνηντο, 3))",
   "pertinence": 1,
-  "remarque": "Athénée : διὸ καὶ Σοφοκλῆς ἐν Ἰνάχῳ Ἀφροδισίαν εἴρηκε τὴν λάταγα ; πᾶσιν … δόμοις Heath et Nauck (παιὰν ἐπεκύπτει δ. codd., selon Kannicht)"
+  "remarque": "Athénée : διὸ καὶ Σοφοκλῆς ἐν Ἰνάχῳ Ἀφροδισίαν εἴρηκε τὴν λάταγα ; πᾶσιν … δόμοις Heath et Nauck (παιὰν ἐπεκύπτει δ. codd., selon Kannicht)",
+  "controle": "23/12/2026 : Radt imprime ξανθὰ (ξανθὴ Ath.). [TrGF 4 (Radt), p. 261 (PDF p. 259), image lue]"
  },
  {
   "v": "404",
@@ -969,21 +975,22 @@
   "v": "405",
   "lemme": "κάμνει κόρη τις, εὐθὺς ἁδελφὸς λέγει",
   "categorie": "comiques",
-  "ref": "Eup. fr. 1 K.-A.",
+  "ref": "Eup. fr. 1.1–2 K.-A.",
   "urn": "ia:comicorumatticor01kockuoft#n287",
-  "citation": "ὡς δή ποτ᾽ αὐτῶν ἢν κάμῃ τις, εὐθέως / ἐρεῖ· πρίω μοι σελάχι᾽",
+  "citation": "†ὡς ἡ ποτ᾽ αὐτὸν ἢν κάμῃ τις, εὐθέως / ἐρεῖ πρὸς αὐτόν « πρίω μοι σελάχιον » τί δὲ ἢν λύκον†",
   "traduction": "si jamais l'une d'elles est souffrante, aussitôt il dira : « achète-moi des sélaques »",
   "verifie": "scan",
   "verification": "Kock I, Eupolis fr. 1 (Αἶγες), image archive.org comicorumatticor01kockuoft (feuillet 288) lue ; transmis par Érotien",
   "signale_par": "Austin–Olson 2004, p. 182 (« Eup. fr. 1 »)",
   "pertinence": 3,
-  "remarque": "même tour : maladie au présent ou au subjonctif, puis εὐθέως + verbe de parole ; les mss ont ἐρεῖ πρὸς αὐτόν (ἐρεῖ seul : Meineke, Kock) ; = fr. 1 Kock"
+  "remarque": "même tour : maladie au présent ou au subjonctif, puis εὐθέως + verbe de parole ; les mss ont ἐρεῖ πρὸς αὐτόν (ἐρεῖ seul : Meineke, Kock) ; = fr. 1 Kock",
+  "controle": "23/12/2026 : Le texte imprimé (δή ποτ᾽ αὐτῶν … σελάχι᾽) est la restitution de Kock, non celui de K.-A., qui mettent les v. 1–2 entre cruces. Transmis par Érotien σ 55. [PCG V, p. 303 (PDF p. 333), image lue]"
  },
  {
   "v": "405-406",
   "lemme": "κάμνει κόρη τις … τὸ χρῶμα τοῦτό μ᾽ οὐκ ἀρέσκει τῆς κόρης",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 682 Kannicht (Scyr.)",
+  "ref": "Eur. fr. 682.1–2 Kannicht (Scyr.)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:682",
   "citation": "ἡ παῖς νοσεῖ σου κἀπικινδύνως ἔχει. / πρὸς τοῦ; τίς αὐτὴν πημονὴ δαμάζεται;",
   "traduction": "ta fille est malade, et en danger. — De quoi ? Quel mal l'accable ?",
@@ -991,7 +998,8 @@
   "verification": "chercher.py \"παῖς νοσεῖ\" : Eur. fr. 682 (First1K) ; S.E. M. 1.308 (ἐπὶ τῇ Λυκομήδους θυγατρὶ Δηιδαμείᾳ)",
   "signale_par": "Sommerstein 1994 (Scyrii)",
   "pertinence": 2,
-  "remarque": "la « maladie » de Déidamie, enceinte d'Achille : candidate à la source de la scène des vv. 405–406, dont le v. 406, sans résolution, sonne comme une citation"
+  "remarque": "la « maladie » de Déidamie, enceinte d'Achille : candidate à la source de la scène des vv. 405–406, dont le v. 406, sans résolution, sonne comme une citation",
+  "controle": "23/12/2026 : Vers 1–2 ; texte et numéro conformes (S.E. M. 1.308). [TrGF 5 (Kannicht), p. 667–668 (PDF p. 665–666), image lue]"
  },
  {
   "v": "405",
@@ -1095,15 +1103,16 @@
   "v": "405",
   "lemme": "κάμνει κόρη τις, εὐθὺς ἁδελφὸς λέγει",
   "categorie": "comiques",
-  "ref": "Timocl. fr. 6 K.-A.",
+  "ref": "Timocl. fr. 6.13–16 K.-A.",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:6.2",
-  "citation": "ὀφθαλμιᾷ τις, εἰσὶ Φινεῖδαι τυφλοί, / τέθνηκέ τῳ παῖς, ἡ Νιόβη κεκούφικε. / χωλός τίς ἐστιν, τὸν Φιλοκτήτην ὁρᾷ. / γέρων τις ἀτυχεῖ, κατέμαθεν τὸν Οἰνέα",
+  "citation": "ὀφθαλμιᾷ τις· εἰσὶ Φινεῖδαι τυφλοί. / τέθνηκέ τῳ παῖς· ἡ Νιόβη κεκούφικε. / χωλός τις ἐστί· τὸν Φιλοκτήτην ὁρᾷ. / γέρων τις ἀτυχεῖ· κατέμαθεν τὸν Οἰνέα",
   "traduction": "quelqu'un a mal aux yeux : il y a les Phinéides aveugles ; un autre a perdu un enfant : Niobé le console ; un boiteux regarde Philoctète ; un vieillard malheureux découvre Œnée",
   "verifie": "corpus",
   "verification": "q.py -a Ath. 'NEAR(Τήλεφον πτωχότερον, 5)' : Ath. 6.223b–d (Perseus) ; numéro K.-A. d'après Austin–Olson 2004 (« Timocl. fr. 6. 13–16 »)",
   "signale_par": "Blaydes 1880, p. 172 (Timocl. ap. Ath. VI 223D) ; Austin–Olson 2004, p. 182",
   "pertinence": 3,
-  "remarque": "même tour asyndétique (situation domestique au présent, puis réaction), et la tragédie appliquée à la vie ordinaire — ici en bonne part, chez Mika en mauvaise"
+  "remarque": "même tour asyndétique (situation domestique au présent, puis réaction), et la tragédie appliquée à la vie ordinaire — ici en bonne part, chez Mika en mauvaise",
+  "controle": "23/12/2026 : Vers 13–16 à préciser ; K.-A. : χωλός τις ἐστί· (et non τίς ἐστιν). [PCG VII, p. 758–759 (PDF p. 793–794), image lue]"
  },
  {
   "v": "405",
@@ -1235,15 +1244,16 @@
   "v": "406",
   "lemme": "τὸ χρῶμα",
   "categorie": "poetes",
-  "ref": "Sapph. fr. 31.14 V. (Longin. 10.2)",
+  "ref": "Sapph. fr. 31.14–15 V. (Longin. 10.2)",
   "urn": "urn:cts:greekLit:tlg0560.tlg001.perseus-grc2:10.2",
-  "citation": "χλωροτέρα δὲ ποίας / ἐμμί",
+  "citation": "χλωροτέρα δὲ ποίας / ἔμμι",
   "traduction": "je suis plus verte que l'herbe",
   "verifie": "corpus",
   "verification": "chercher.py NEAR(χλωροτέρα ποίας, 2) : Longin. 10.2 (Perseus) ; Bergk, PLG⁴ III, p. 89 (OCR)",
   "signale_par": "recherche dans le corpus",
   "pertinence": 2,
-  "remarque": "la pâleur de l'amoureuse ; numéro de Voigt non contrôlé sur l'édition"
+  "remarque": "la pâleur de l'amoureuse ; numéro de Voigt non contrôlé sur l'édition",
+  "controle": "23/12/2026 : V. 14–15 ; Voigt : ἔμμι (éolien), et non ἐμμί. [Voigt, p. 58 (PDF p. 66), image lue]"
  },
  {
   "v": "406",
@@ -1573,13 +1583,14 @@
   "categorie": "tragiques",
   "ref": "Eur. Hipp. 297",
   "urn": "urn:cts:greekLit:tlg0006.tlg005.perseus-grc2:297",
-  "citation": "εἶεν· τί σιγᾷς; οὐκ ἐχρῆν σιγᾶν, τέκνον",
+  "citation": "εἶἑν· τί σιγᾷς; οὐκ ἐχρῆν σιγᾶν, τέκνον",
   "traduction": "",
   "verifie": "corpus",
   "verification": "p.py urn tlg0006.tlg005 297 (Perseus imprime la coquille εἶἑν)",
   "signale_par": "Austin–Olson 2004, p. 182",
   "pertinence": 1,
-  "remarque": "dans la bouche de la Nourrice de Phèdre"
+  "remarque": "dans la bouche de la Nourrice de Phèdre",
+  "controle": "23/12/2026 : εἶἑν n’est pas une coquille : c’est la graphie constante de Murray dans Euripide, conforme à l’aspiration enseignée par Synag. ε 96 (δασύνεται δὲ καὶ τὸ ἕν). [TEI Perseus (Murray), v. 297]"
  },
  {
   "v": "407",
@@ -2357,13 +2368,14 @@
   "categorie": "tragiques",
   "ref": "Eur. fr. 804 Kannicht (Phoen.)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:804",
-  "citation": "μοχθηρόν ἐστιν ἀνδρὶ πρεσβύτῃ τέκνα / δίδωσιν ὅστις οὐκέθ᾽ ὡραῖος γαμεῖ· / δέσποινα γὰρ γέροντι νυμφίῳ γυνή",
+  "citation": "μοχθηρόν ἐστιν ἀνδρὶ πρεσβύτῃ τέκνα / * * * / δίδωσιν, ὅστις οὐκέθ᾽ ὡραῖος γαμεῖ· / δέσποινα γὰρ γέροντι νυμφίῳ γυνή",
   "traduction": "c'est un tracas pour un vieillard … de se marier quand il n'en a plus l'âge ; car pour un vieil époux, la femme est une maîtresse",
   "verifie": "corpus",
   "verification": "chercher.py \"γέροντι νυμφίῳ\" : Eur. fr. 804 (First1K) ; Stob. Flor. 71.1 Meineke (OCR, p. 34)",
   "signale_par": "commentaire de l'auteur (413) ; Fritzsche 1838 ; Blaydes 1880 ; van Leeuwen 1904 ; Sommerstein 1994 ; Austin–Olson 2004",
   "pertinence": 3,
-  "remarque": "source du vers, cité textuellement (le Phénix d'Euripide)"
+  "remarque": "source du vers, cité textuellement (le Phénix d'Euripide)",
+  "controle": "23/12/2026 : Numéro confirmé. Kannicht marque une lacune (* * *) entre les v. 1 et 2 : la citation ne doit pas enchaîner. Stob. 4.22.109 ; v. 3 aussi [Men.] Monost. 191 Jäkel (γαμοῦντι). [TrGF 5 (Kannicht), p. 849 (PDF p. 847), image lue]"
  },
  {
   "v": "413",
@@ -2397,7 +2409,7 @@
   "v": "413",
   "lemme": "δέσποινα γὰρ γέροντι νυμφίῳ γυνή",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 317 Kannicht (Dan.)",
+  "ref": "Eur. fr. 317.2–4 Kannicht (Dan.)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:317",
   "citation": "μὴ πρὸς τὸ γῆρας ἀναβολὰς ποιουμένους / σχολῇ τεκνοῦσθαι παῖδας· οὐ γὰρ ἡδονή, / γυναικί τ᾽ ἐχθρὸν χρῆμα πρεσβύτης ἀνήρ",
   "traduction": "ne pas remettre à la vieillesse d'avoir des enfants : ce n'est pas un plaisir, et un vieux mari est chose odieuse à une femme",
@@ -2405,7 +2417,8 @@
   "verification": "chercher.py NEAR(πρεσβύτης ἀνήρ γυναικί ἐχθρὸν, 6) ; Stob. Flor. (Meineke), p. 35 (Εὐριπίδου Δανάης)",
   "signale_par": "Blaydes 1880, p. 172 (fr. 319 N.) ; Fritzsche 1838 ; Enger 1844 ; Austin–Olson 2004 (fr. 317.4)",
   "pertinence": 2,
-  "remarque": "la Danaé, que les vv. 414–417 semblent viser aussi"
+  "remarque": "la Danaé, que les vv. 414–417 semblent viser aussi",
+  "controle": "23/12/2026 : Vers cités : 2–4 du fragment ; texte conforme (Kannicht met οὐ γὰρ … ἀνήρ entre tirets). [TrGF 5 (Kannicht), p. 373 (PDF p. 371), image lue]"
  },
  {
   "v": "413",
@@ -2413,13 +2426,14 @@
   "categorie": "tragiques",
   "ref": "Eur. fr. 23 Kannicht (Aeol.)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:23",
-  "citation": "ἀλλ᾽ ἢ τὸ γῆρας τὴν Κύπριν χαίρειν ἐᾷ, / ἥ τ᾽ Ἀφροδίτη τοῖς γέρουσιν ἄχθεται",
+  "citation": "ἀλλ᾽ †ἢ† τὸ γῆρας τὴν Κύπριν χαίρειν ἐᾷ, / ἥ τ᾽ Ἀφροδίτη τοῖς γέρουσιν ἄχθεται",
   "traduction": "la vieillesse dit adieu à Cypris, et Aphrodite en veut aux vieillards",
   "verifie": "corpus",
   "verification": "p.py urn tlg0006.tlg020 23",
   "signale_par": "Tosi n° 326 (« Euripide, fr. 23 K. »)",
   "pertinence": 2,
-  "remarque": "lieu commun euripidéen sur l'amour des vieillards"
+  "remarque": "lieu commun euripidéen sur l'amour des vieillards",
+  "controle": "23/12/2026 : Kannicht imprime ἀλλ᾽ †ἢ† : cruces à reproduire. [TrGF 5 (Kannicht), p. 167 (PDF p. 165), image lue]"
  },
  {
   "v": "413",
@@ -2439,15 +2453,16 @@
   "v": "413",
   "lemme": "γέροντι νυμφίῳ γυνή",
   "categorie": "comiques",
-  "ref": "Theophil. fr. 6 K.-A.",
+  "ref": "Theophil. fr. 6.1–3 K.-A.",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:13.9",
-  "citation": "οὐ σύμφορον νέα ᾽στὶ πρεσβύτῃ γυνή. / ὥσπερ γὰρ ἄκατος οὐδὲ μικρὸν πείθεται / ἑνὶ πηδαλίῳ",
+  "citation": "οὐ συμφέρον νέα ᾽στὶ πρεσβύτῃ γυνή· / ὥσπερ γὰρ ἄκατος οὐδὲ μικρὸν πείθεται / ἑνὶ πηδαλίῳ",
   "traduction": "une jeune femme ne convient pas à un vieillard : comme une barque, elle n'obéit pas le moins du monde à un seul gouvernail",
   "verifie": "corpus",
   "verification": "p.py Ath. Deipnosophistae 13.9 ; PCG VII, fr. 6 (Νεοπτόλεμος ; texte du Drive, PDF p. 738 : οὐ συμφέρον K.-A.) ; Kock II, p. 474 (OCR)",
   "signale_par": "Blaydes 1880, p. 172 (« Theophil. com. III 628 ») ; Austin–Olson 2004, p. 183",
   "pertinence": 2,
-  "remarque": "réécriture comique de Théognis"
+  "remarque": "réécriture comique de Théognis",
+  "controle": "23/12/2026 : K.-A. : οὐ συμφέρον (σύμφορον est le texte de Perseus/Kock) ; v. 1–3. [PCG VII, p. 703 (PDF p. 738), image lue]"
  },
  {
   "v": "413",
@@ -2537,7 +2552,7 @@
   "v": "413",
   "lemme": "δέσποινα … γυνή",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 502 Kannicht (Melan.)",
+  "ref": "Eur. fr. 502.3–4 Kannicht (Melan.)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:502",
   "citation": "τὰ τῆς γυναικὸς γὰρ κρατοῦντ᾽ ἐν δώμασιν / δουλοῖ τὸν ἄνδρα, κοὐκέτ᾽ ἔστ᾽ ἐλεύθερος",
   "traduction": "quand ce qui vient de la femme est le plus fort dans la maison, cela asservit le mari, et il n'est plus libre",
@@ -2545,7 +2560,8 @@
   "verification": "q.py 'NEAR(γυναικος κρατουντ δουλοι, 6)' (First1K fr. 502 ; Stob. 4.22 ; TrGF 5, PDF p. 547, OCR)",
   "signale_par": "Tosi n° 370 (« Ménalippe, fr. 502 K. »)",
   "pertinence": 2,
-  "remarque": "le mari assujetti à l'épouse, dans Euripide même (Mélanippe) : la thèse que les femmes lui reprochent d'avoir répandue"
+  "remarque": "le mari assujetti à l'épouse, dans Euripide même (Mélanippe) : la thèse que les femmes lui reprochent d'avoir répandue",
+  "controle": "23/12/2026 : Vers 3–4 du fragment ; texte conforme (Μελανίππη Αʹ ou Βʹ, pièce incertaine). [TrGF 5 (Kannicht), p. 549 (PDF p. 547), image lue]"
  },
  {
   "v": "413",
@@ -2679,13 +2695,14 @@
   "categorie": "tragiques",
   "ref": "Eur. fr. 1063.9–14 Kannicht",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:1063",
-  "citation": "ὅστις δὲ μοχλοῖς καὶ διὰ σφραγισμάτων / σῴζει δάμαρτα, δρᾶν τι δὴ δοκῶν σοφὸν / μάταιός ἐστι καὶ φρονῶν οὐδὲν φρονεῖ· / ἥτις γὰρ ἡμῶν καρδίαν θύραζ᾽ ἔχει, / θᾶσσον μὲν οἰστοῦ καὶ πτεροῦ χαρίζεται, / λάθοι δ᾽ ἂν Ἄργου τὰς πυκνοφθάλμους κόρας",
+  "citation": "ὅστις δὲ μοχλοῖς καὶ διὰ σφραγισμάτων / σῴζει δάμαρτα, δρᾶν τι δὴ δοκῶν σοφὸν / μάταιός ἐστι καὶ φρονῶν οὐδὲν φρονεῖ· / ἥτις γὰρ ἡμῶν καρδίαν θύραζ᾽ ἔχει, / θᾶσσον μὲν οἰστοῦ καὶ πτεροῦ χωρίζεται, / λάθοι δ᾽ ἂν Ἄργου τὰς πυκνοφθάλμους κόρας",
   "traduction": "qui garde sa femme avec des barres et des sceaux, croyant faire là quelque chose d'habile, est un sot … celle d'entre nous qui a le cœur dehors échapperait aux mille yeux d'Argos",
   "verifie": "corpus",
   "verification": "chercher.py \"διὰ σφραγισμάτων\" (Eur. fr. 1063, First1K ; LSJ s.v. σφράγισμα : E. Fr. 1063.9) ; Meineke IV, p. 225 (OCR)",
   "signale_par": "Blaydes 1880, p. 172 (Cobet) ; Enger 1844 (Stob.) ; Austin–Olson 2004, p. 184",
   "pertinence": 3,
-  "remarque": "barres et sceaux, réputés vains ; λάθοι d'ailleurs fait écho au v. 408 (οὐδὲ τοῦτ᾽ ἔστιν λαθεῖν) ; numéros de vers d'après le LSJ"
+  "remarque": "barres et sceaux, réputés vains ; λάθοι d'ailleurs fait écho au v. 408 (οὐδὲ τοῦτ᾽ ἔστιν λαθεῖν) ; numéros de vers d'après le LSJ",
+  "controle": "23/12/2026 : Erreur de texte au v. 13 : χωρίζεται et non χαρίζεται. Vers 9–14 confirmés ; Kannicht renvoie à Thesm. 414–416. [TrGF 5 (Kannicht), p. 1004 (PDF p. 1002), image lue]"
  },
  {
   "v": "414",
@@ -2763,13 +2780,14 @@
   "categorie": "lexicographes",
   "ref": "Zonar. col. 1345 Tittmann (s.v. μεσαύλιος)",
   "urn": "drive:Grec/Lexiques/Zonarae lexicon ed. Tittmann/2.pdf#pdf144",
-  "citation": "Μεσαύλιος· ἡ κατὰ τὸν ἀγρὸν ἔπαυλις. Ἀττικοὶ δὲ τὴν μέσην τοῦ πυλῶνος καὶ τῆς αὐλῆς· ἢ τῆς ἀνδρωνίτιδος καὶ γυναικωνίτιδος",
+  "citation": "Μεσαύλιος· ἡ κατὰ τὸν ἀγρὸν ἔπαυλις. Ἀττικῶς δὲ τὴν μέσην τοῦ πυλῶνος καὶ τῆς αὐλῆς· ἢ τῆς ἀνδρωνίτιδος καὶ γυναικωνίτιδος",
   "traduction": "μεσαύλιος : la ferme aux champs ; chez les Attiques, la porte entre le vestibule et la cour, ou entre l'appartement des hommes et celui des femmes",
   "verifie": "scan",
   "verification": "img.py Zonaras (Tittmann) t. II, PDF p. 144 = col. 1345, image lue",
   "signale_par": "dépouillement des lexiques (Zonaras, s.v. μεῖραξ, même page)",
   "pertinence": 1,
-  "remarque": "la porte intérieure qui sépare les deux quartiers, celle que l'on scelle et que l'on barre (v. 415 ; cf. X. Oec. 9.5)"
+  "remarque": "la porte intérieure qui sépare les deux quartiers, celle que l'on scelle et que l'on barre (v. 415 ; cf. X. Oec. 9.5)",
+  "controle": "23/12/2026 : Tittmann imprime Ἀττικῶς, non Ἀττικοί. [Zonaras, éd. Tittmann t. II, col. 1345 (PDF p. 144), image agrandie lue]"
  },
  {
   "v": "414",
@@ -2845,15 +2863,16 @@
   "v": "414-421",
   "lemme": "σφραγῖδας … μοχλοὺς … κύνας … κλῄδια",
   "categorie": "lexicographes",
-  "ref": "Phot. η 299 Theodoridis (p. 270–271 Naber)",
+  "ref": "Phot. η 299 Theodoridis (= I p. 270–271 Naber)",
   "urn": "ia:photiipatriarch00nabegoog#n280",
-  "citation": "ἐνίους δὲ λέγειν ὡς μοιχευομένης αὐτῷ τῆς γυναικὸς τὴν αὔλειον θύραν εἰργάσατο ὡς μὴ ἄνευ ψόφου ἀνοίγεσθαι· τῆς δὲ κατὰ τοῦ τέγους δεχομένης τὸν μοιχόν, χλευάζοντας τοὺς γείτονας ἐπὶ τῶν μηδὲν ἀνυόντων ἐν τῷ φυλάττειν, τὴν Φανίου θύραν εἶναι λέγειν",
+  "citation": "ἐνίους δὲ λέγειν ὡς μοιχευομένης αὐτῷ τῆς γυναικὸς τὴν αὔλειον θύραν εἰργάσατο ὡς μὴ ἄνευ ψόφου ἀνοίγεσθαι· τῆς δὲ κατὰ τοῦ τέγους δεχομένης τὸν μοιχόν, χλευάζοντας τοὺς γείτονας ἐπὶ τῶν μηδὲν ἀνυόντων ἐν τῷ φυλάττειν « τὴν Φαν†οῦ† (Φανίου Naber) θύραν » εἶναι λέγειν",
   "traduction": "selon certains, comme sa femme le trompait, il fit faire une porte de cour qu'on ne pouvait ouvrir sans bruit ; mais elle recevait l'amant par le toit, et les voisins, pour railler ceux qui ne gagnent rien à garder, disaient : « c'est la porte de Phanias »",
   "verifie": "scan",
   "verification": "iap.py photiipatriarch00nabegoog 280–281 (Naber I, p. 270–271), images lues ; numéro : Theodoridis II, apparat (PDF p. 396 : « 299 Φανοῦ g … Φανίου Zen. Ath. … recte »)",
   "signale_par": "dépouillement des lexiques (lexiques_proverbes.py, v. 417, μοιχοῖς)",
   "pertinence": 3,
-  "remarque": "Photius (d'après Démon) ajoute la porte du cellier (ταμιεῖον) qu'on ne peut ouvrir sans bruit, puis la porte de cour contre l'épouse adultère : tout l'arsenal des maris jaloux, en vain ; Photius écrit Φανίαν"
+  "remarque": "Photius (d'après Démon) ajoute la porte du cellier (ταμιεῖον) qu'on ne peut ouvrir sans bruit, puis la porte de cour contre l'épouse adultère : tout l'arsenal des maris jaloux, en vain ; Photius écrit Φανίαν",
+  "controle": "23/12/2026 : Numéro 299 confirmé. Theodoridis imprime le nom entre cruces (Φαν†οῦ†) ; Φανίου est le texte de Naber : le signaler. [Photius, éd. Theodoridis, II, p. 279 (PDF p. 397), image lue ; Naber I, p. 270–271, images lues]"
  },
  {
   "v": "414-417",
@@ -2861,13 +2880,14 @@
   "categorie": "tragiques",
   "ref": "Eur. fr. 1061 Kannicht",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:1061",
-  "citation": "μοχθοῦμεν ἄλλως θῆλυ φρουροῦντες γένος· / ἥτις γὰρ αὐτὴ μὴ πέφυκεν ἔνδικος, / τί δεῖ φυλάσσειν κἀξαμαρτάνειν πλέον;",
+  "citation": "μοχθοῦμεν ἄλλως θῆλυ φρουροῦντες γένος· / ἥτις γὰρ αὐτὴ μὴ πέφυκεν †εν δος† (ἔνδικος Gesner), / τί δεῖ φυλάσσειν κἀξαμαρτάνειν πλέον;",
   "traduction": "c'est peine perdue de garder la race des femmes : celle qui n'est pas honnête par nature, à quoi bon la surveiller et redoubler la faute ?",
   "verifie": "corpus",
   "verification": "p.py urn tlg0006.tlg020 1061 (First1K) ; numéro et source : TrGF 5, OCR local (« 1061 Stob. 4,23,10 … γαμικὰ παραγγέλματα »)",
   "signale_par": "Tosi n° 356 (« fr. 1061, 1 K. »)",
   "pertinence": 3,
-  "remarque": "chez Euripide même, la vanité de la garde des femmes que les maris, selon l'oratrice, ont apprise de lui (cf. fr. 320 et 1063 déjà retenus)"
+  "remarque": "chez Euripide même, la vanité de la garde des femmes que les maris, selon l'oratrice, ont apprise de lui (cf. fr. 320 et 1063 déjà retenus)",
+  "controle": "23/12/2026 : Kannicht imprime †εν δος† (εν δος S, ἔνδος M, ἔνδον A) ; ἔνδικος est la conjecture de Gesner : à signaler. [TrGF 5 (Kannicht), p. 1003 (PDF p. 1001), image lue]"
  },
  {
   "v": "414-417",
@@ -2973,13 +2993,14 @@
   "categorie": "comiques",
   "ref": "Apollod. Car. fr. 6 K.-A.",
   "urn": "ia:comicorumatticor03kockuoft#n302",
-  "citation": "καὶ κλείεθ᾽ ἡ θύρα μοχλοῖς· ἀλλ᾽ οὐδὲ εἷς / τέκτων ὀχυρὰν οὕτως ἐποίησεν θύραν, / δι᾽ ἧς γαλῆ καὶ μοιχὸς οὐκ εἰσέρχεται",
+  "citation": "καὶ κλείεθ᾽ ἡ θύρα μοχλοῖς. (Β.) ἀλλ᾽ οὐδὲ εἷς / τέκτων ὀχυρὰν οὕτως ἐποίησεν θύραν, / δι᾽ ἧς γαλῆ καὶ μοιχὸς οὐκ εἰσέρχεται",
   "traduction": "on ferme la porte à la barre ; mais aucun charpentier n'a fait de porte assez solide pour que belette et amant n'y passent pas",
   "verifie": "corpus",
   "verification": "chercher.py NEAR(γαλῆ μοιχός, 6) : Kock III, p. 282 (fr. 6, Διάβολος ; κλῄεθ᾽ Kock) ; Meineke IV, p. 443 ; Stob. Flor. 6.28 Meineke (p. 148) ; Hense III, p. 281 (OCR concordants)",
   "signale_par": "van Leeuwen 1904 (Apollod. com. fr. 6) ; Austin–Olson 2004, p. 184",
   "pertinence": 3,
-  "remarque": "la barre impuissante contre l'amant (μοιχός, cf. v. 417)"
+  "remarque": "la barre impuissante contre l'amant (μοιχός, cf. v. 417)",
+  "controle": "23/12/2026 : Fr. 6 confirmé (Stob. 3.6.11) ; K.-A. distinguent un second interlocuteur ; ils renvoient à Thesm. 414 sqq. [PCG II, p. 491 (PDF p. 528), image lue]"
  },
  {
   "v": "415-417",
@@ -3223,7 +3244,7 @@
   "v": "415",
   "lemme": "σφραγῖδας",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 781.9–10 Kannicht (Phaeth. 222–223 Diggle)",
+  "ref": "Eur. fr. 781.8–10 Kannicht (Phaeth. 221–223 Diggle)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:781",
   "citation": "κρύψω δέ νιν / ξεστοῖσι θαλάμοις, ἔνθ᾽ ἐμῷ κεῖται πόσει / χρυσός, μόνη δὲ κλῇθρ᾽ ἐγὼ σφραγίζομαι",
   "traduction": "je le cacherai dans les chambres polies où repose l'or de mon époux ; je suis seule à sceller les verrous",
@@ -3231,7 +3252,8 @@
   "verification": "TrGF 5, p. 817 (PDF p. 815), image lue ; First1K fr. 781",
   "signale_par": "Sommerstein 1994 (« Eur. Phaethon 221-3 ») ; Austin–Olson 2004, p. 184 (« E. Phaeth. 223 with Diggle »)",
   "pertinence": 2,
-  "remarque": "chez Euripide, c'est l'épouse (Clymène) qui tient le sceau du trésor domestique : situation que les femmes des vv. 418-420 regrettent d'avoir perdue"
+  "remarque": "chez Euripide, c'est l'épouse (Clymène) qui tient le sceau du trésor domestique : situation que les femmes des vv. 418-420 regrettent d'avoir perdue",
+  "controle": "23/12/2026 : κρύψω δέ νιν est la fin du v. 8 (= 221 Diggle) : la citation couvre les v. 8–10. [TrGF 5 (Kannicht), p. 816–817 (PDF p. 814–815), image lue]"
  },
  {
   "v": "415",
@@ -3363,7 +3385,7 @@
   "v": "416",
   "lemme": "Μολοττικοὺς",
   "categorie": "prose",
-  "ref": "Ath. 12.540d",
+  "ref": "Ath. 12.540c–d",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:12.57",
   "citation": "Πολυκράτην φησὶ τὸν Σαμίων τύραννον ὑπὸ τρυφῆς τὰ πανταχόθεν συνάγειν, κύνας μὲν ἐξ Ἠπείρου",
   "traduction": "",
@@ -3371,7 +3393,8 @@
   "verification": "q.py 'NEAR(Μολοττί* κυν*, 8)' : Ath. 12.57 (540c–541a)",
   "signale_par": "LSJ s.v. κύων (Μολοττικαὶ κ., Alexis Hist. ap. Ath. 12.540d)",
   "pertinence": 1,
-  "remarque": "les chiens d'Épire, réputés : cf. la glose ἠπειρωτικούς"
+  "remarque": "les chiens d'Épire, réputés : cf. la glose ἠπειρωτικούς",
+  "controle": "23/12/2026 : La citation commence en 540c et finit en 540d. [Ath. 12.57, Perseus grc4, jalons de Casaubon]"
  },
  {
   "v": "416-417",
@@ -3405,7 +3428,7 @@
   "v": "416",
   "lemme": "Μολοττικοὺς",
   "categorie": "prose",
-  "ref": "Arist. HA 608a27–31",
+  "ref": "Arist. HA 608a28–31",
   "urn": "urn:cts:greekLit:tlg0086.tlg014.1st1K-grc1:9.1",
   "citation": "Τὸ δ᾽ ἐν τῇ Μολοττίᾳ γένος τῶν κυνῶν τὸ μὲν θηρευτικὸν οὐδὲν διαφέρει πρὸς τὸ παρὰ τοῖς ἄλλοις, τὸ δ᾽ ἀκόλουθον τοῖς προβάτοις τῷ μεγέθει καὶ τῇ ἀνδρίᾳ τῇ πρὸς τὰ θηρία",
   "traduction": "la race de chiens de Molossie : les chiens de chasse ne diffèrent pas des autres ; les chiens de berger l'emportent par la taille et le courage contre les bêtes",
@@ -3413,7 +3436,8 @@
   "verification": "sqlite Arist. HA 9.1 (First1K) ; Bekker 608a d'après Sommerstein 1994 et Austin–Olson 2004",
   "signale_par": "Rogers 1904 (HA 9.1) ; Sommerstein 1994 ; Austin–Olson 2004, p. 185",
   "pertinence": 2,
-  "remarque": "le molosse, chien de garde par excellence"
+  "remarque": "le molosse, chien de garde par excellence",
+  "controle": "23/12/2026 : La phrase sur les Molosses commence à la l. 28 ; 608a27 porte sur les Laconiennes. [Arist. HA 9.1 (First1K, texte) ; lignes : Sommerstein 1994 et Mastromarco–Totaro 2006 (608a28–31), LSJ s.v. κύων (608a27 = chiens de Laconie)]"
  },
  {
   "v": "416",
@@ -3461,7 +3485,7 @@
   "v": "416",
   "lemme": "Μολοττικοὺς",
   "categorie": "poetes",
-  "ref": "Verg. G. 3.404–408",
+  "ref": "Verg. G. 3.405–408",
   "urn": "phi0690.phi002.perseus-lat2:3.405",
   "citation": "velocis Spartae catulos acremque Molossum / pasce sero pingui. Numquam custodibus illis / nocturnum stabulis furem incursusque luporum … horrebis",
   "traduction": "nourris de petit-lait gras les chiens de Sparte et l'ardent molosse : avec ces gardiens, jamais tu ne craindras le voleur nocturne de tes étables",
@@ -3469,13 +3493,14 @@
   "verification": "lat.py phi0690.phi002 (Perseus latin) 3.404–408",
   "signale_par": "Rogers 1904 ; Sommerstein 1994 ; Austin–Olson 2004, p. 185",
   "pertinence": 2,
-  "remarque": "le molosse contre le voleur de nuit : ici l'amant"
+  "remarque": "le molosse contre le voleur de nuit : ici l'amant",
+  "controle": "23/12/2026 : Le texte cité commence au v. 405. [Perseus phi0690.phi002, G. 3.405–408]"
  },
  {
   "v": "416-417",
   "lemme": "Μολοττικοὺς … κύνας",
   "categorie": "tragiques",
-  "ref": "Eur. Hipp. 645–648",
+  "ref": "Eur. Hipp. 645–647",
   "urn": "urn:cts:greekLit:tlg0006.tlg005.perseus-grc2:645",
   "citation": "χρῆν δ᾽ ἐς γυναῖκα πρόσπολον μὲν οὐ περᾶν, / ἄφθογγα δ᾽ αὐταῖς συγκατοικίζειν δάκη / θηρῶν",
   "traduction": "il faudrait qu'aucune servante n'approche les femmes, et qu'on les loge avec des bêtes muettes",
@@ -3483,7 +3508,8 @@
   "verification": "p.py urn tlg0006.tlg005 645–648",
   "signale_par": "commentaire de l'auteur (416–7, note de Willems) ; Blaydes 1880, p. 173 ; Enger 1844 ; Rogers 1904",
   "pertinence": 3,
-  "remarque": "le vœu d'Hippolyte, réalisé par les maris : des bêtes pour garder les femmes"
+  "remarque": "le vœu d'Hippolyte, réalisé par les maris : des bêtes pour garder les femmes",
+  "controle": "23/12/2026 : θηρῶν est au v. 647, où finit la citation. [Perseus tlg0006.tlg005 (loc_tei : 645, 646, 647)]"
  },
  {
   "v": "416",
@@ -3561,13 +3587,14 @@
   "categorie": "comiques",
   "ref": "[Epich.] fr. 247.1–5 K.-A.",
   "urn": "drive:Grec/Poetae Comici Graeci & testimonia & fragmenta/Poetae Comici Graeci Vol. 1 Comoedia Dorica, Mimi, Phlyaces by R. Kassel, C. Austin (z-lib.org).pdf#pdf177",
-  "citation": "γυναῖ]κά φαμ᾽ ἐγὼ τῶν θηρ[ίων … / γ]ὰρ λέοντι σῖτον ἢ ποτὸν φ[ / ἢ κυσὶν Μολοσσικοῖσ[ι(ν) / … αἰκάλλοντι … / ἁ γυνὰ δὲ τὸν τρέφοντα[",
+  "citation": "γυναῖ]κά φαμ᾽ ἐγὼ τῶν θηρ[ίων / γ]ὰρ λέοντι σῖτον ἢ ποτὸν φ[ / ἢ κυσὶν Μολοσσικοῖσ[ι(ν) / .[...]ς αἰκάλλοντι το[ῖ]σι[ / ἁ γυνὰ δὲ τὸν τρέφοντα[",
   "traduction": "la femme, dis-je, (est pire) que les bêtes ; (qui porte) à un lion à manger ou à boire, ou aux chiens molosses, (ils le) flattent ; mais la femme, celui qui la nourrit…",
   "verifie": "scan",
   "verification": "PCG I, fr. 247 (CGFP 90 ; PDF p. 177), image lue (P.Berol. 9772)",
   "signale_par": "Austin–Olson 2004, p. 185 (« [Epich.] fr. 247. 3 ») ; Mastromarco–Totaro 2006, n. 68 (« Ps.-Epicarmo, fr. 247, 3 »)",
   "pertinence": 2,
-  "remarque": "Kassel–Austin renvoient eux-mêmes à Thesm. 416 sq. ; supplément de Wilamowitz au v. 5 : πρᾶτον εἴθισται δακεῖν ; topos misogyne (la femme pire que les fauves)"
+  "remarque": "Kassel–Austin renvoient eux-mêmes à Thesm. 416 sq. ; supplément de Wilamowitz au v. 5 : πρᾶτον εἴθισται δακεῖν ; topos misogyne (la femme pire que les fauves)",
+  "controle": "23/12/2026 : Texte conforme, mais il faut le crochet fermant de la fin perdue du v. 1 et ajouter το[ῖ]σι[ au v. 4 ; Γνῶμαι. [PCG I, p. 145 (PDF p. 177), image lue]"
  },
  {
   "v": "416-417",
@@ -3727,7 +3754,7 @@
   "v": "417",
   "lemme": "μορμολυκεῖα",
   "categorie": "testimonium",
-  "ref": "EM 590.52–57",
+  "ref": "EM 590.52–58",
   "urn": "ia:etymologikontome00etymuoft_201708#n287",
   "citation": "Μορμολυκεῖον, προπερισπᾶται. ἔστι προσωπεῖον ἐπίφοβον. Ἀριστοφάνης Γήρᾳ. δηλοῖ δὲ καὶ φόβητρον ἁπλῶς, ἐν Θεσμοφοριαζούσαις. … μεταφορικῶς ἐκ ταύτης τὰ πρὸς κατάπληξιν τυπωθέντα προσωπεῖα ἐκάλουν μορμολυκεῖα",
   "traduction": "masque effrayant (Aristophane, Vieillesse) ; signifie aussi simplement « épouvantail », dans les Thesmophories",
@@ -3735,7 +3762,8 @@
   "verification": "EM (Sylburg), p. 590, l. 52–57, image archive.org etymologikontome00etymuoft_201708 (n287) lue ; repère de marge 50",
   "signale_par": "testimonia de l'auteur (590.53) ; Enger 1844 ; Fritzsche 1838 (590, 52)",
   "pertinence": 3,
-  "remarque": "l'Etymologicum distingue le sens propre (Γῆρας) et le sens figuré du v. 417"
+  "remarque": "l'Etymologicum distingue le sens propre (Γῆρας) et le sens figuré du v. 417",
+  "controle": "23/12/2026 : μορμολυκεῖα est à la l. 58 (repères 50 et 591). [EM (Sylburg), p. 590 (archive.org etymologikontome00etymuoft_201708, n287), image lue]"
  },
  {
   "v": "417",
@@ -4049,7 +4077,7 @@
   "v": "417",
   "lemme": "μορμολυκεῖα … κύνας (μυχοῖς R)",
   "categorie": "comiques",
-  "ref": "Sophr. fr. 4.25–30 K.-A.",
+  "ref": "Sophr. fr. 4 b 26–29 K.-A.",
   "urn": "drive:Grec/Poetae Comici Graeci & testimonia & fragmenta/Poetae Comici Graeci Vol. 1 Comoedia Dorica, Mimi, Phlyaces by R. Kassel, C. Austin (z-lib.org).pdf#pdf228",
   "citation": "μυχοδ[ / μορμολυ[κ / κογχουαι[ / κυναναιδ[",
   "traduction": "(mots mutilés : « recoin… », « épouvantail… », « chien sans vergogne… »)",
@@ -4057,7 +4085,8 @@
   "verification": "PCG I, p. 196, fr. 4 b 25–30 (PDF p. 228), image lue",
   "signale_par": "Austin–Olson 2004, p. 185 (« Sophr. fr. 4. 27 »)",
   "pertinence": 1,
-  "remarque": "papyrus mutilé : la suite μυχο- / μορμολυκ- / κυν- rappelle μυχοῖς (R) … μορμολυκεῖα … κύνας ; en note, Μορμολύκα, nom donné par Sophron à la nourrice d'Achéron"
+  "remarque": "papyrus mutilé : la suite μυχο- / μορμολυκ- / κυν- rappelle μυχοῖς (R) … μορμολυκεῖα … κύνας ; en note, Μορμολύκα, nom donné par Sophron à la nourrice d'Achéron",
+  "controle": "23/12/2026 : Les quatre lignes citées sont les l. 26–29 (l. 25 = περρα.[ ; l. 30 = μισητατα[). [PCG I, p. 196 (PDF p. 228), image lue]"
  },
  {
   "v": "417",
@@ -4259,15 +4288,16 @@
   "v": "418",
   "lemme": "ξυγγνώσθ᾽",
   "categorie": "poetes",
-  "ref": "Simon. PMG 543.26–27",
+  "ref": "Simon. PMG 543.25–27",
   "urn": "urn:cts:greekLit:tlg0081.tlg012.perseus-grc2:26",
-  "citation": "ὅ τι δὴ θαρσαλέον ἔπος εὔχομαι / νόσφι δίκας, σύγγνωθί μοι",
+  "citation": "ὅττι δὲ θαρσαλέον ἔπος εὔχομαι / ἢ νόσφι δίκας, / σύγγνωθί μοι",
   "traduction": "si ma prière est trop hardie et contre le droit, pardonne-moi",
   "verifie": "corpus",
   "verification": "q.py 'NEAR(νοσφι δικας συγγνωθι, 4)' (D.H. Comp. 26, Perseus)",
   "signale_par": "Austin–Olson 2004, p. 185 (« συγγιγνώσκω is first attested at Simon. PMG 543. 27 »)",
   "pertinence": 1,
-  "remarque": "premier emploi attesté du verbe, dans la plainte de Danaé enfermée dans le coffre (cf. vv. 414-417 et Hor. Carm. 3.16)"
+  "remarque": "premier emploi attesté du verbe, dans la plainte de Danaé enfermée dans le coffre (cf. vv. 414-417 et Hor. Carm. 3.16)",
+  "controle": "23/12/2026 : Vers 25–27 ; Page : ὅττι δὲ … ἢ νόσφι δίκας (texte de Perseus différent). [PMG (Page), p. 284 (PDF p. 294), image lue]"
  },
  {
   "v": "418",
@@ -4695,13 +4725,14 @@
   "categorie": "comiques",
   "ref": "Men. fr. 218.1–4 K.-A.",
   "urn": "drive:Grec/Poetae Comici Graeci & testimonia & fragmenta/Menander. Testimonia et Fragmenta apud scriptores servata by Rudolf Kassel, Colin Austin (eds.) (z-lib.org).pdf#pdf185",
-  "citation": "τἀργύριον εἶναι, μειράκιον, σοι φαίνεται / οὐ τῶν ἀναγκαίων καθ᾽ ἡμέραν μόνον / τιμὴν παρασχεῖν δυνατόν, ἄρτων, ἀλφίτων, / ὄξους, ἐλαίου, μείζονος ⟨δ᾽⟩ ἄλλου τινός",
+  "citation": "τἀργύριον εἶναι μειράκιόν σοι φαίνεται / οὐ τῶν ἀναγκαίων καθ᾽ ἡμέραν μόνον / τιμὴν παρασχεῖν δυνατόν, ἄρτων, ἀλφίτων, / ὄξους, ἐλαίου, μείζονος ⟨δ᾽⟩ ἄλλου τινός",
   "traduction": "l'argent, jeune homme, te paraît pouvoir payer non seulement le nécessaire de chaque jour, pain, farine, vinaigre, huile, mais aussi quelque chose de plus grand",
   "verifie": "scan",
   "verification": "PCG VI.2, p. 152, fr. 218 (Κυβερνῆται ; 250 Kock ; PDF p. 185), image lue (Stob. 3.22.19)",
   "signale_par": "Austin–Olson 2004, p. 185–186 (« Men. fr. 218. 2-3 »)",
   "pertinence": 1,
-  "remarque": "farine et huile, denrées de base du ménage, comme au v. 420"
+  "remarque": "farine et huile, denrées de base du ménage, comme au v. 420",
+  "controle": "23/12/2026 : K.-A. : μειράκιόν σοι φαίνεται (et non vocatif entre virgules). [PCG VI.2, p. 152 (PDF p. 185), image lue]"
  },
  {
   "v": "421-422",
@@ -4903,21 +4934,22 @@
   "v": "422",
   "lemme": "κρυπτὰ κακοηθέστατα",
   "categorie": "testimonium",
-  "ref": "Eust. Il. 974.37–39",
+  "ref": "Eust. Il. 974.35–37",
   "urn": "ia:commentariiadhom03eust#n216",
-  "citation": "Ἰστέον δὲ ὡς κληῗδα κρυπτὴν λέγει ἢ τὴν ἔνδοθεν κλείσουσαν τὰς θύρας καὶ οὕτω κρυπτομένην τοῖς ἔξωθεν, ἢ τὴν δυσεπιχείρητον τοῖς ἐπιβουλεύουσιν, ὁποῖα καὶ τὰ παρὰ τῷ κωμικῷ κακοηθέστατα κλειδία",
+  "citation": "Ἰστέον δὲ ὡς κληῗδα κρυπτὴν λέγει ἢ τὴν ἔνδοθεν κλείουσαν τὰς θύρας καὶ οὕτω κρυπτομένην τοῖς ἔξωθεν, ἢ τὴν δυσεπιχείρητον τοῖς ἐπιβουλεύουσιν, ὁποῖα καὶ τὰ παρὰ τῷ κωμικῷ κακοηθέστατα κλειδία",
   "traduction": "il appelle « clé cachée » soit celle qui ferme les portes de l'intérieur et reste ainsi cachée à ceux du dehors, soit celle qui résiste aux tentatives des malintentionnés, comme les « clés très perfides » du comique",
   "verifie": "scan",
   "verification": "Eust., éd. Stallbaum III, p. 208 (Rome 974, l. 37–39 ; repère de marge 30), image archive.org commentariiadhom03eust (feuillet 216) lue",
   "signale_par": "testimonia de l'auteur (974.37)",
   "pertinence": 3,
-  "remarque": "Eustathe explique κρυπτά du v. 422 par Il. 14.168"
+  "remarque": "Eustathe explique κρυπτά du v. 422 par Il. 14.168",
+  "controle": "23/12/2026 : Lignes de Rome en marge et apparat (35s., 37) : 974.35–37. van der Valk : κλείουσαν (κλείσουσαν Stallbaum). [Eust., éd. van der Valk III, p. 602 (PDF p. 636), image lue ; Stallbaum III, p. 208, image lue]"
  },
  {
   "v": "422",
   "lemme": "κρυπτὰ κακοηθέστατα",
   "categorie": "testimonium",
-  "ref": "Eust. Il. 1108.25–26",
+  "ref": "Eust. Il. 1108.24–25",
   "urn": "ia:commentariiadhom04eust#n28",
   "citation": "κλειδίων δὲ θύρας χρῆσις παρὰ τῷ κωμικῷ, εἰπόντι κακοηθέστατα κλειδία τὰ κρυπτὰ καὶ δυσεπιβούλευτα",
   "traduction": "emploi de κλειδίον pour la porte chez le comique, qui appelle « très perfides » les petites clés cachées et difficiles à déjouer",
@@ -4925,7 +4957,8 @@
   "verification": "Eust., éd. Stallbaum IV, p. 24 (repère de marge 20 ; Rome 1108 d'après recherche/testimonia.md), image archive.org commentariiadhom04eust (feuillet 28) lue",
   "signale_par": "testimonia de l'auteur (1108.25)",
   "pertinence": 3,
-  "remarque": "paraphrase de κρυπτὰ κακοηθέστατα"
+  "remarque": "paraphrase de κρυπτὰ κακοηθέστατα",
+  "controle": "23/12/2026 : Lignes de Rome : 1108.24–25 (marge et apparat « 24s. »). [Eust., éd. van der Valk IV, p. 59 (PDF p. 89), image lue ; Stallbaum IV, p. 24, image lue]"
  },
  {
   "v": "422",

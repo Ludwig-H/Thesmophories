@@ -19,13 +19,14 @@
   "categorie": "aristophane",
   "ref": "Ar. fr. 257 K.-A.",
   "urn": "drive:Grec/Lexiques/Photius/Photii Patriarchae Lexicon N - Phi (German Edition) by Christos Theodoridis (z-lib.org).pdf#pdf515",
-  "citation": "ἀλλ᾽ εἴσιθ᾽, ὡς τὸ πρᾶγμα λέξαι βούλομαι / τουτί",
+  "citation": "ἀλλ᾽ εἴσιθ᾽, ὡς τὸ πρᾶγμ᾽ ἐλέγξαι βούλομαι / τουτί (πρᾶγμα λέξαι Phot. τ 398, Sud. τ 809 : corr. Dobree)",
   "traduction": "« mais entre, que je te dise cette affaire »",
   "verifie": "scan",
   "verification": "Phot. τ 398 Theodoridis (III, p. 486 ; PDF p. 515, image lue) ; PCG III 2, p. 149 (image lue) : K.-A. impriment ὡς τὸ πρᾶγμ᾽ ἐλέγξαι βούλομαι (corr. Dobree), πρᾶγμα λέξαι Phot., Sud. (τ 809)",
   "signale_par": "recherche dans le corpus (\"λέξαι βούλομαι\")",
   "pertinence": 1,
-  "remarque": "même fin de trimètre (λέξαι βούλομαι) dans le texte transmis par Photius et la Souda ; Kassel–Austin adoptent la correction de Dobree (ἐλέγξαι)"
+  "remarque": "même fin de trimètre (λέξαι βούλομαι) dans le texte transmis par Photius et la Souda ; Kassel–Austin adoptent la correction de Dobree (ἐλέγξαι)",
+  "controle": "23/12/2026 : La référence K.-A. demande leur texte ; la leçon des témoins, seule vraiment parallèle au v. 445, est donnée en variante. [PCG III.2, p. 149 (PDF p. 178) et Theodoridis III, p. 486, images lues]"
  },
  {
   "v": "445",
@@ -311,7 +312,7 @@
   "v": "446",
   "lemme": "ἐν Κύπρῳ (R)",
   "categorie": "prose",
-  "ref": "Isoc. 9.28–29",
+  "ref": "Isoc. 9.28",
   "urn": "urn:cts:greekLit:tlg0010.tlg015.perseus-grc2:28",
   "citation": "καὶ προελόμενος ἢ κατορθώσας τυραννεῖν ἢ διαμαρτὼν ἀποθανεῖν",
   "traduction": "« ayant choisi ou de régner s’il réussissait ou de mourir s’il échouait »",
@@ -319,7 +320,8 @@
   "verification": "p.py urn tlg0010.tlg015 28 29 (Perseus)",
   "signale_par": "Austin–Olson 2004, p. 191 (« Isoc. 9. 28-32 ») ; Mastromarco–Totaro 2006, n. 72 (Prato, d’après Cataldi : participation athénienne officieuse à la reconquête d’Évagoras, vers 412/411)",
   "pertinence": 1,
-  "remarque": "pour la leçon de R : le retour d’Évagoras à Salamine de Chypre, peu avant la pièce ; Austin–Olson ne voient aucune raison d’y supposer des Athéniens"
+  "remarque": "pour la leçon de R : le retour d’Évagoras à Salamine de Chypre, peu avant la pièce ; Austin–Olson ne voient aucune raison d’y supposer des Athéniens",
+  "controle": "23/12/2026 : Texte tout entier au § 28. [TEI, lu à la référence : tlg0010.tlg015.perseus-grc2:28]"
  },
  {
   "v": "447-449",
@@ -451,15 +453,16 @@
   "v": "448",
   "lemme": "ἐν ταῖς μυρρίναις",
   "categorie": "comiques",
-  "ref": "Eup. fr. 327 K.-A.",
+  "ref": "Eup. fr. 327.2–4 K.-A.",
   "urn": "ia:pollucisonomasti02polluoft#n170",
-  "citation": "περιῆλθον εἰς τὰ σκόροδα καὶ τὰ κρόμμυα / καὶ τὸν λιβανωτόν, κεὐθὺ τῶν ἀρωμάτων, / καὶ περὶ τὰ γέλγη.",
+  "citation": "περιῆλθον ἐς τὰ σκόροδα καὶ τὰ κρόμμυα / καὶ τὸν λιβανωτόν, κεὐθὺ τῶν ἀρωμάτων, / καὶ περὶ τὰ γέλγη",
   "traduction": "j'ai fait le tour des aulx et des oignons, de l'encens, puis droit vers les aromates, et autour de la friperie.",
   "verifie": "scan",
   "verification": "texte : Poll. 9.47, Bethe II p. 159, ll. 19–21 (image archive.org pollucisonomasti02polluoft n170) ; = fr. 304 Kock (Kock I p. 339, renvoi de Bethe) ; numéro K.-A. lu sur Theodoridis, Photius III p. 475 (τ 300), image de la page",
   "signale_par": "recherche directe (corpus) ; Pollux",
   "pertinence": 2,
-  "remarque": "Énumération comique des secteurs du marché désignés par la marchandise ; fragment cité aussi par Phot. τ 300 Th. (s.v. τοὖψον)."
+  "remarque": "Énumération comique des secteurs du marché désignés par la marchandise ; fragment cité aussi par Phot. τ 300 Th. (s.v. τοὖψον).",
+  "controle": "23/12/2026 : K.-A. impriment ἐς (εἰς chez Bethe, Poll. 9.47) et comptent οὗ τὰ βιβλί᾽ ὤνια comme v. 1. [PCG V, p. 485 (PDF p. 518) et Bethe II, p. 159, images lues]"
  },
  {
   "v": "448",
@@ -789,13 +792,14 @@
   "categorie": "poetes",
   "ref": "Sapph. fr. 125 V.",
   "urn": "ia:scholiagraecain00unkngoog#n345",
-  "citation": "πρὸς τὸ ἔθος, ὅτι ἐστεφανηπλόκουν αἱ παλαιαί. Σαπφὼ « αυταόρα αιστεφανηπλόκουν. »",
+  "citation": "†αυταόρα† ἐστεφαναπλόκην (Σ Ar. Thesm. 401 πρὸς τὸ ἔθος, ὅτι ἐστεφανηπλόκουν αἱ παλαιαί. Σαπφώ· αυταόρα αιστεφανηπλόκουν)",
   "traduction": "« parce que les femmes d’autrefois tressaient des couronnes ; Sappho : … »",
   "verifie": "scan",
   "verification": "Σ Ar. Thesm. 401, Dübner 1842, p. 267, col. a, l. 42-44 (image n345, lue) ; numéro du fragment : Austin–Olson 2004, p. 192, et l’apparat des travaux antérieurs de l’auteur (« Sappho … 70/125 »)",
   "signale_par": "Austin–Olson 2004, p. 192 ; Dictionnaire des images du poétique (fr. 125)",
   "pertinence": 2,
-  "remarque": "seule autre attestation du verbe : la scholie au v. 401 cite Sappho (texte corrompu dans R ; l’auteur conjecture αὐτὰ κόραις στεφαναπλόκεο). Le tressage des couronnes, occupation de femmes et d’amoureux (νεωτέρων καὶ ἐρωτικῶν, même scholie)"
+  "remarque": "seule autre attestation du verbe : la scholie au v. 401 cite Sappho (texte corrompu dans R ; l’auteur conjecture αὐτὰ κόραις στεφαναπλόκεο). Le tressage des couronnes, occupation de femmes et d’amoureux (νεωτέρων καὶ ἐρωτικῶν, même scholie)",
+  "controle": "23/12/2026 : Texte du fr. 125 donné d'après Voigt (p. 129) ; le texte brut du scholiaste passe en parenthèse. [Voigt, p. 129 (PDF p. 137) et Dübner p. 267, images lues]"
  },
  {
   "v": "448",
@@ -1333,7 +1337,7 @@
   "v": "449-452",
   "lemme": "τέως μὲν οὖν … νῦν δ᾽ … ὥστ᾽ οὐκέτ᾽ ἐμπολῶμεν",
   "categorie": "aristophane",
-  "ref": "Ar. Pax 1198–1201",
+  "ref": "Ar. Pax 1199–1201",
   "urn": "urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:1198",
   "citation": "ὡς πρὸ τοῦ / οὐδεὶς ἐπρίατ᾽ ἂν δρέπανον οὐδὲ κολλύβου, / νυνὶ δὲ πεντήκοντα δραχμῶν ἐμπολῶ·",
   "traduction": "« car auparavant personne ne m’aurait acheté une faucille même pour une petite pièce ; maintenant je les vends cinquante drachmes »",
@@ -1341,7 +1345,8 @@
   "verification": "p.py Ar. Pax 1198 1201 (Perseus)",
   "signale_par": "recherche dans le corpus (ἐμπολ- chez Aristophane)",
   "pertinence": 3,
-  "remarque": "l’envers exact de la plainte : un artisan dont le commerce, nul « auparavant » (πρὸ τοῦ), prospère « maintenant » (νυνὶ δέ … ἐμπολῶ), grâce à l’action d’un homme (la paix de Trygée)"
+  "remarque": "l’envers exact de la plainte : un artisan dont le commerce, nul « auparavant » (πρὸ τοῦ), prospère « maintenant » (νυνὶ δέ … ἐμπολῶ), grâce à l’action d’un homme (la paix de Trygée)",
+  "controle": "23/12/2026 : La citation commence au v. 1199 (ὡς πρὸ τοῦ). [TEI, lu à la référence : tlg0019.tlg005.perseus-grc2:1198]"
  },
  {
   "v": "449",
@@ -1489,13 +1494,14 @@
   "categorie": "tragiques",
   "ref": "Eur. fr. 286.1–3 Kn.",
   "urn": "drive:Grec/Tragicorum graecorum fragmenta/Tragicorum Graecorum Fragmenta, Volume 5 Euripides by Kannicht, Richard  (ed.) (z-lib.org).pdf#pdf352",
-  "citation": "φησίν τις εἶναι δῆτ᾽ ἐν οὐρανῷ θεούς; / οὐκ εἰσίν, οὐκ εἴσ᾽, εἴ τις ἀνθρώπων θέλει / μὴ τῷ παλαιῷ μῶρος ὢν χρῆσθαι λόγῳ.",
+  "citation": "φῆσίν τις εἶναι δῆτ᾽ ἐν οὐρανῷ θεούς; / οὐκ εἰσίν, οὐκ εἴσ᾽, εἴ τις ἀνθρώπων θέλει / μὴ τῷ παλαιῷ μῶρος ὢν χρῆσθαι λόγῳ.",
   "traduction": "« quelqu’un dit-il donc qu’il y a des dieux au ciel ? Il n’y en a pas, il n’y en a pas, si l’on ne veut, sottement, s’en tenir à la vieille croyance »",
   "verifie": "scan",
   "verification": "TrGF 5, p. 354 (Bellérophon ; PDF p. 352, image lue)",
   "signale_par": "commentaire de l’auteur (450-1 : fr. 286 Kannicht) ; Fritzsche 1838, p. 166 ; Blaydes 1880, p. 178 ; van Leeuwen 1904, p. 64 ; Rogers 1904, p. 51 ; Sommerstein 1994 ; Austin–Olson 2004, p. 193 ; Mastromarco–Totaro 2006, n. 73",
   "pertinence": 3,
-  "remarque": "le vers « théoclaste » par excellence, que vise la marchande"
+  "remarque": "le vers « théoclaste » par excellence, que vise la marchande",
+  "controle": "23/12/2026 : Kannicht imprime φῆσίν (image agrandie). [image lue : TrGF 5, p. 354 (Bellérophon]"
  },
  {
   "v": "451",
@@ -1613,7 +1619,7 @@
   "v": "451",
   "lemme": "οὐκ εἶναι θεούς",
   "categorie": "prose",
-  "ref": "Arist. Rh. 1416a28–35",
+  "ref": "Arist. Rh. 1416a28–32",
   "urn": "urn:cts:greekLit:tlg0086.tlg038.perseus-grc2:3.15.8",
   "citation": "ὥσπερ Εὐριπίδης πρὸς Ὑγιαίνοντα ἐν τῇ ἀντιδόσει κατηγοροῦντα ὡς ἀσεβής, ὅς γ᾽ ἐποίησε κελεύων ἐπιορκεῖν, ἡ γλῶσσ᾽ ὀμώμοχ᾽, ἡ δὲ φρὴν ἀνώμοτος.",
   "traduction": "« comme Euripide contre Hygiainon, qui l’accusait d’impiété dans un procès d’antidosis pour avoir écrit un vers exhortant au parjure : “la langue a juré, l’esprit n’a pas juré” »",
@@ -1621,7 +1627,8 @@
   "verification": "chercher.py NEAR(Ὑγιαίνοντα ἀσεβής, 30) (Perseus, Arist. Rh. 3.15.8) ; TrGF 5, test. (Kannicht, p. 94, OCR concordant)",
   "signale_par": "Sommerstein 1994 (451 n.)",
   "pertinence": 2,
-  "remarque": "accusation d’impiété contre Euripide fondée sur un vers de ses tragédies (Hipp. 612, raillé en Thesm. 275-276)"
+  "remarque": "accusation d’impiété contre Euripide fondée sur un vers de ses tragédies (Hipp. 612, raillé en Thesm. 275-276)",
+  "controle": "23/12/2026 : Le texte cité s'arrête au vers d'Hippolyte ; 1416a33–35 (ἔφη γὰρ…) n'est pas cité (jalons 30 et 35 du TEI). [TEI, lu à la référence : tlg0086.tlg038.perseus-grc2:3.15.8]"
  },
  {
   "v": "451",
@@ -1711,7 +1718,7 @@
   "v": "451",
   "lemme": "οὐκ εἶναι θεούς",
   "categorie": "aristophane",
-  "ref": "Ar. Eq. 32–34",
+  "ref": "Ar. Eq. 32–33",
   "urn": "urn:cts:greekLit:tlg0019.tlg002.perseus-grc2:32",
   "citation": "ἐτεὸν ἡγεῖ γὰρ θεούς; / ἔγωγε. / ποίῳ χρώμενος τεκμηρίῳ;",
   "traduction": "« crois-tu vraiment aux dieux ? — Oui. — Sur quelle preuve ? »",
@@ -1719,7 +1726,8 @@
   "verification": "p.py Ar. Eq. 32 34 (Perseus)",
   "signale_par": "recherche dans le corpus",
   "pertinence": 1,
-  "remarque": "la croyance aux dieux mise en question dans la comédie (ἡγεῖσθαι θεούς)"
+  "remarque": "la croyance aux dieux mise en question dans la comédie (ἡγεῖσθαι θεούς)",
+  "controle": "23/12/2026 : Le v. 34 n'est pas cité. [TEI, lu à la référence : tlg0019.tlg002.perseus-grc2:32]"
  },
  {
   "v": "451",
@@ -1781,7 +1789,7 @@
   "v": "452",
   "lemme": "οὐκέτ᾽ ἐμπολῶμεν",
   "categorie": "aristophane",
-  "ref": "Ar. Pax 1210–1213",
+  "ref": "Ar. Pax 1210–1212",
   "urn": "urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:1210",
   "citation": "οἴμ᾽ ὡς προθέλυμνόν μ᾽ ὦ Τρυγαῖ᾽ ἀπώλεσας. / … ἀπώλεσάς μου τὴν τέχνην καὶ τὸν βίον",
   "traduction": "« hélas, Trygée, comme tu m’as ruiné de fond en comble ! … tu as ruiné mon métier et ma vie »",
@@ -1789,7 +1797,8 @@
   "verification": "p.py Ar. Pax 1210 1216 (Perseus)",
   "signale_par": "recherche dans le corpus",
   "pertinence": 2,
-  "remarque": "plainte d’un artisan (le fabricant d’aigrettes) dont un homme a ruiné le métier et le gagne-pain"
+  "remarque": "plainte d’un artisan (le fabricant d’aigrettes) dont un homme a ruiné le métier et le gagne-pain",
+  "controle": "23/12/2026 : Le v. 1213 n'est pas cité ; Τρυγαῖ᾽ est juste (coquille de Perseus). [TEI, lu à la référence : tlg0019.tlg005.perseus-grc2:1210]"
  },
  {
   "v": "452",
@@ -2103,7 +2112,7 @@
   "v": "455",
   "lemme": "ἡμᾶς … δρᾷ κακά",
   "categorie": "aristophane",
-  "ref": "Ar. Thesm. 544–545",
+  "ref": "Ar. Thesm. 545",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:545",
   "citation": "ὑπὲρ ἀνδρὸς ἀντειπεῖν, ὃς ἡμᾶς πολλὰ κακὰ δέδρακεν",
   "traduction": "« (oser) plaider pour un homme qui nous a fait beaucoup de mal »",
@@ -2111,7 +2120,8 @@
   "verification": "chercher.py '\"ἡμᾶς πολλὰ κακὰ δέδρακεν\"' -a Ar. (Perseus)",
   "signale_par": "Austin–Olson 2004 (545 n. : « Cf. 455 (Kritylla’s summary) »)",
   "pertinence": 2,
-  "remarque": "la même accusation reprise contre Mnésiloque : Euripide « nous a fait beaucoup de mal »"
+  "remarque": "la même accusation reprise contre Mnésiloque : Euripide « nous a fait beaucoup de mal »",
+  "controle": "23/12/2026 : Seul le v. 545 est cité. [TEI, lu à la référence : tlg0019.tlg008.perseus-grc2:545]"
  },
  {
   "v": "455",
@@ -2341,7 +2351,7 @@
   "v": "456",
   "lemme": "αὐτὸς τραφείς",
   "categorie": "tragiques",
-  "ref": "Dicaeog. fr. 4 N²",
+  "ref": "Dicaeog. TrGF 52 F 4",
   "urn": "ia:tragicorumgraeco00naucuoft#n807",
   "citation": "αὐτὸς τραφεὶς δὲ τῶν φυτευσάντων ὕπο / καλῶς, τὸν αὐτὸν ἔρανον αὐτοῖσιν νέμεις.",
   "traduction": "« toi qui as été bien élevé par ceux qui t’ont engendré, tu leur rends le même écot »",
@@ -2349,7 +2359,8 @@
   "verification": "Nauck, TGF² (1889), p. 776 (image archive.org tragicorumgraeco00naucuoft n807, lue) : Stob. Flor. 79,6 (= 4.25.6 Hense) Δικαιογένους",
   "signale_par": "commentaire de l’auteur (455-6 : Stobée IV 25, 6 ; TrGF I 52)",
   "pertinence": 2,
-  "remarque": "la locution αὐτὸς τραφείς, que l’auteur tient pour proverbiale (retenue par Apostolius 5.30a) : l’éducation reçue des « semeurs » se rend en retour ; ironiquement, Euripide « élevé » dans les herbes sauvages rend aux femmes des maux sauvages"
+  "remarque": "la locution αὐτὸς τραφείς, que l’auteur tient pour proverbiale (retenue par Apostolius 5.30a) : l’éducation reçue des « semeurs » se rend en retour ; ironiquement, Euripide « élevé » dans les herbes sauvages rend aux femmes des maux sauvages",
+  "controle": "23/12/2026 : Même numéro chez Nauck² (p. 776) ; référence usuelle : Snell–Kannicht, TrGF 1, p. 192 (Stob. 4.25.6), image lue. Texte identique. [TrGF 1, p. 192 (PDF p. 202) et Nauck² p. 776, images lues]"
  },
  {
   "v": "456",
@@ -3083,7 +3094,7 @@
   "v": "460",
   "lemme": "ἀναπέφηνεν",
   "categorie": "tragiques",
-  "ref": "Soph. OC 1222",
+  "ref": "Soph. OC 1222–1223",
   "urn": "urn:cts:greekLit:tlg0011.tlg007.perseus-grc2:1222",
   "citation": "ἄλυρος ἄχορος ἀναπέφηνε, / θάνατος ἐς τελευτάν.",
   "traduction": "« sans lyre, sans chœur, la mort s’est montrée, pour finir »",
@@ -3091,7 +3102,8 @@
   "verification": "p.py urn tlg0011.tlg007 1222 1223 (Perseus)",
   "signale_par": "Austin–Olson 2004, p. 195 (ἀναπέφηνεν intransitif au parfait : S. OC 1222 ; Hdt. 2.15.2 ; X. HG 3.5.12)",
   "pertinence": 1,
-  "remarque": "parfait intransitif ἀναπέφηνε « s’est révélé, est apparu » (λῆμα en est le sujet)"
+  "remarque": "parfait intransitif ἀναπέφηνε « s’est révélé, est apparu » (λῆμα en est le sujet)",
+  "controle": "23/12/2026 : Deux vers cités. [TEI, lu à la référence : tlg0011.tlg007.perseus-grc2:1222]"
  },
  {
   "v": "460",
@@ -3125,7 +3137,7 @@
   "v": "461",
   "lemme": "οἷα κατεστωμύλατο",
   "categorie": "aristophane",
-  "ref": "Ar. Eq. 1375–1380",
+  "ref": "Ar. Eq. 1375–1379",
   "urn": "urn:cts:greekLit:tlg0019.tlg002.perseus-grc2:1375",
   "citation": "τὰ μειράκια ταυτὶ λέγω τἀν τῷ μύρῳ, / ἃ στωμυλεῖται τοιαδὶ καθήμενα· / σοφός γ᾽ ὁ Φαίαξ δεξιῶς τ᾽ οὐκ ἀπέθανεν. / συνερτικὸς γάρ ἐστι καὶ περαντικός, / καὶ γνωμοτυπικὸς καὶ σαφὴς καὶ κρουστικός",
   "traduction": "« je veux parler de ces jouvenceaux du marché aux parfums, qui bavardent ainsi, assis : “il est habile, Phaiax, et il s’en est tiré adroitement ; il sait lier et conclure, frapper des sentences, il est clair et percutant” »",
@@ -3133,7 +3145,8 @@
   "verification": "p.py Ar. Eq. 1375 1381 (Perseus)",
   "signale_par": "Austin–Olson 2004, p. 195 (« cf. Eq. 1375-80 »)",
   "pertinence": 3,
-  "remarque": "des auditeurs « connaisseurs » qui bavardent (στωμυλεῖται) en louant un orateur par une suite d’adjectifs : même parodie de critique oratoire que dans l’éloge du chœur (οὐκ ἄκαιρα … φρένας ἔχουσα … πολύπλοκον … πιθανά)"
+  "remarque": "des auditeurs « connaisseurs » qui bavardent (στωμυλεῖται) en louant un orateur par une suite d’adjectifs : même parodie de critique oratoire que dans l’éloge du chœur (οὐκ ἄκαιρα … φρένας ἔχουσα … πολύπλοκον … πιθανά)",
+  "controle": "23/12/2026 : Le v. 1380 n'est pas cité. [TEI, lu à la référence : tlg0019.tlg002.perseus-grc2:1375]"
  },
  {
   "v": "461",
@@ -3181,7 +3194,7 @@
   "v": "461",
   "lemme": "κατεστωμύλατο",
   "categorie": "prose",
-  "ref": "Numen. fr. 1 (Eus. PE 14.5.14)",
+  "ref": "Numen. fr. 1 Mullach (Eus. PE 14.5.14)",
   "urn": "urn:cts:greekLit:tlg1542.tlg001.1st1K-grc1:1",
   "citation": "διεκόσμησε λόγου δεινότητι τῇ Πλάτωνος φλήναφόν τινα κατεστωμυλμένον",
   "traduction": "« il para d’une éloquence platonicienne quelque bavardage débité à flots »",
@@ -3189,21 +3202,23 @@
   "verification": "p.py urn tlg1542.tlg001 1 (First1KGreek) ; chercher.py κατεστωμυλ*",
   "signale_par": "LSJ s.v. καταστωμύλλομαι (« Numen. ap. Eus. »)",
   "pertinence": 1,
-  "remarque": "emploi tardif du composé, au sens péjoratif de bavardage spécieux"
+  "remarque": "emploi tardif du composé, au sens péjoratif de bavardage spécieux",
+  "controle": "23/12/2026 : Le n° 1 est celui de Mullach (FPhG III) ; à préciser, la numérotation usuelle de des Places étant différente (édition absente du fonds). Texte vérifié aussi chez Eusèbe, 14.5.14. [TEI, lu à la référence : tlg1542.tlg001.1st1K-grc1:1]"
  },
  {
   "v": "461",
   "lemme": "κατεστωμύλατο",
   "categorie": "lexicographes",
-  "ref": "Phryn. PS p. 45 B.",
+  "ref": "Phryn. PS p. 78 B.",
   "urn": "ia:bub_gb_y5sQAAAAIAAJ#n52",
-  "citation": "Κατεστωμυλμένος: ὁ πολλῇ τῇ στωμυλίᾳ χρώμενος.",
+  "citation": "κατεστωμυλμένος ⟨ἄνθρωπος⟩: ὁ πολλῇ τῇ στωμυλίᾳ χρώμενος.",
   "traduction": "« katestômylménos : qui use d’un grand bavardage »",
   "verifie": "scan",
   "verification": "Bekker, Anecdota Graeca I (1814), p. 45, l. 25 (image archive.org bub_gb_y5sQAAAAIAAJ n52, lue) ; même glose dans l’éd. de Borries (1911), d’après l’OCR d’archive.org (phrynichoutouara00phry), non contrôlée sur l’image",
   "signale_par": "Fritzsche 1838, p. 169 (« Phrynichus Bekkeri p. 45, 25 »)",
   "pertinence": 2,
-  "remarque": "la glose atticiste du participe (Ran. 1160)"
+  "remarque": "la glose atticiste du participe (Ran. 1160)",
+  "controle": "23/12/2026 : « p. 45 » est la page de Bekker (AG I, 45.25), alors que « B. » désigne ailleurs de Borries (cf. PS p. 61 B. au v. 423) : p. 78, l. 25–26 de Borries, image lue. [de Borries, p. 78 (phrynichoutouara00phry, n127) ; Bekker, AG I, p. 45, images lues]"
  },
  {
   "v": "461",
@@ -3321,7 +3336,7 @@
   "v": "462",
   "lemme": "οὐκ ἄκαιρα",
   "categorie": "prose",
-  "ref": "Plut. Comp. Ar. et Men. 853c",
+  "ref": "Plut. Comp. Ar. et Men. 853b",
   "urn": "urn:cts:greekLit:tlg0007.tlg122.perseus-grc2:1",
   "citation": "ὁ δὲ καὶ πολλάκις καὶ οὐκ εὐκαίρως καὶ ψυχρῶς",
   "traduction": "« lui (Aristophane), souvent, mal à propos et froidement »",
@@ -3329,7 +3344,8 @@
   "verification": "sqlite (Perseus, urn tlg0007.tlg122, § 1)",
   "signale_par": "recherche dans le corpus (même passage que le testimonium des vv. 455-456)",
   "pertinence": 1,
-  "remarque": "jugement inverse : là où le chœur trouve les paroles de la marchande « non hors de propos », Plutarque range justement ses jeux de mots (vv. 455-456) parmi les traits « inopportuns et froids »"
+  "remarque": "jugement inverse : là où le chœur trouve les paroles de la marchande « non hors de propos », Plutarque range justement ses jeux de mots (vv. 455-456) parmi les traits « inopportuns et froids »",
+  "controle": "23/12/2026 : Le passage est en 853b (jalon Stephanus du TEI, l. 10), non 853c. [TEI, lu à la référence : tlg0007.tlg122.perseus-grc2:1]"
  },
  {
   "v": "462",
@@ -3587,7 +3603,7 @@
   "v": "464",
   "lemme": "πιθανὰ πάντα",
   "categorie": "aristophane",
-  "ref": "Ar. Thesm. 266–268",
+  "ref": "Ar. Thesm. 267–268",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:266",
   "citation": "ἢν λαλῇς δ᾽, ὅπως τῷ φθέγματι / γυναικιεῖς εὖ καὶ πιθανῶς.",
   "traduction": "« et si tu parles, fais en sorte de prendre une voix de femme, bien et de façon persuasive »",
@@ -3595,7 +3611,8 @@
   "verification": "p.py Ar. Thesm. 266 268 (Perseus)",
   "signale_par": "Austin–Olson 2004, p. 195 (« πιθανά : 266-8 n. »)",
   "pertinence": 2,
-  "remarque": "πιθανός, maître mot de l’éloquence « euripidienne » : Euripide recommande à Mnésiloque de parler en femme « de façon persuasive » ; le chœur en loue la marchande"
+  "remarque": "πιθανός, maître mot de l’éloquence « euripidienne » : Euripide recommande à Mnésiloque de parler en femme « de façon persuasive » ; le chœur en loue la marchande",
+  "controle": "23/12/2026 : Le v. 266 n'est pas cité. [TEI, lu à la référence : tlg0019.tlg008.perseus-grc2:266]"
  },
  {
   "v": "464",
@@ -3657,7 +3674,7 @@
   "v": "465",
   "lemme": "τὸν ἄνδρα περιφανῶς δοῦναι δίκην",
   "categorie": "aristophane",
-  "ref": "Ar. Plut. 946–949",
+  "ref": "Ar. Plut. 947–949",
   "urn": "urn:cts:greekLit:tlg0019.tlg011.perseus-grc2:946",
   "citation": "ἐγὼ ποιήσω τήμερον δοῦναι δίκην, / ὁτιὴ καταλύει περιφανῶς εἷς ὢν μόνος / τὴν δημοκρατίαν",
   "traduction": "« je ferai payer aujourd’hui sa peine à ce dieu puissant, parce qu’à lui seul il renverse ouvertement la démocratie »",
@@ -3665,7 +3682,8 @@
   "verification": "chercher.py περιφανῶς -a Ar. ; p.py Ar. Plut. 946 949 (Perseus)",
   "signale_par": "Fritzsche 1838, p. 170 (« Plut. 948 … περιφανῶς ») ; recherche dans le corpus",
   "pertinence": 3,
-  "remarque": "même réquisitoire : faire payer sa peine (δοῦναι δίκην) à un seul homme qui « ouvertement » (περιφανῶς) ruine la cité"
+  "remarque": "même réquisitoire : faire payer sa peine (δοῦναι δίκην) à un seul homme qui « ouvertement » (περιφανῶς) ruine la cité",
+  "controle": "23/12/2026 : Le v. 946 n'est pas cité ; εἷς est juste (coquille de Perseus : εἶς). [TEI, lu à la référence : tlg0019.tlg011.perseus-grc2:946]"
  },
  {
   "v": "465",

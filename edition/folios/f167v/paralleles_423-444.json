@@ -311,7 +311,7 @@
   "v": "424",
   "lemme": "ὑποῖξαι",
   "categorie": "prose",
-  "ref": "Alcim. FGrH 560 F 2 (Ath. 10.441a)",
+  "ref": "Alcim. FGrHist 560 F 2 (Ath. 10.441a)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:10.56",
   "citation": "ἔτυχε δ᾽ ἡ γυνὴ τοῦ τὴν οἰκίαν κεκτημένου πίθον οἴνου λαθραίως ὑποίξασα·",
   "traduction": "il se trouvait que la femme du maître de maison avait ouvert en cachette une jarre de vin",
@@ -319,7 +319,8 @@
   "verification": "p.py urn tlg0008.tlg001 10.56 (Perseus, Ath. 10.440d–441b)",
   "signale_par": "Austin–Olson 2004, p. 186–187 (« Alkimos FGrHist 560 F 2 ») ; recherche directe (corpus : ὑποιξ*)",
   "pertinence": 3,
-  "remarque": "étiologie de l'interdiction du vin aux femmes d'Italie (Héraclès à Crotone) : même verbe, même larcin féminin, même secret (λαθραίως)"
+  "remarque": "étiologie de l'interdiction du vin aux femmes d'Italie (Héraclès à Crotone) : même verbe, même larcin féminin, même secret (λαθραίως)",
+  "controle": "23/12/2026 : Sigle uniformisé (FGrHist, comme dans les autres folios) ; numéro confirmé par Austin–Olson 2004, p. 187 ; texte et page de Casaubon exacts. [Perseus, Ath. 10.56 (441a) ; Austin–Olson 2004, p. 187 (couche texte)]"
  },
  {
   "v": "424-426",
@@ -815,7 +816,7 @@
   "v": "426",
   "lemme": "ᾡκότριψ",
   "categorie": "poetes",
-  "ref": "Critias fr. 6.13 W.",
+  "ref": "Critias fr. 6.13–14 W.",
   "urn": "urn:cts:greekLit:tlg0319.tlg004.1st1K-grc1:6",
   "citation": "νοῦς δὲ παρέσφαλται· δμῶες δ᾽ ἀκόλαστον ἔχουσιν / ἦθος· ἐπεισπίπτει δ᾽ οἰκοτριβὴς δαπάνη.",
   "traduction": "l'esprit chancelle ; les serviteurs prennent des manières sans retenue ; survient la dépense qui ruine la maison",
@@ -823,7 +824,8 @@
   "verification": "sqlite First1K Critias fr. 6 (= 88 B 6 D.-K. ; v. 13 en comptant les vers) ; Bergk, PLG⁴ II, p. 281 (v. 14 chez Bergk), image lue ; Ath. 10.432e",
   "signale_par": "Blaydes 1880, p. 175 (« in carmine Critiae apud Athen. p. 432 ») ; Sommerstein 1994",
   "pertinence": 2,
-  "remarque": "sens actif de -τριβής, « qui use la maison » : d'où la traduction « fléau des maisons » (Bergler, Brunck), que Fritzsche et l'auteur écartent"
+  "remarque": "sens actif de -τριβής, « qui use la maison » : d'où la traduction « fléau des maisons » (Bergler, Brunck), que Fritzsche et l'auteur écartent",
+  "controle": "23/12/2026 : Deux vers cités : 13 (νοῦς…) et 14 (ἦθος…) d'après la numérotation imprimée par Bergk (v. 15 = οἱ Λακεδαιμονίων). L'édition de West manque au fonds : même fr. 6 chez Diels–Kranz ; n° de vers contrôlé sur Bergk seulement. [Bergk PLG⁴ II, p. 281 (n291), image lue ; First1K]"
  },
  {
   "v": "426",
@@ -915,13 +917,14 @@
   "categorie": "lexicographes",
   "ref": "Sud. θ 503",
   "urn": "ia:adler-a.-suidae-lexicon-3-./Adler A., Suidae Lexicon 2 (Δ-Θ)#n743",
-  "citation": "Θριπηδέστατον: ἀντὶ τοῦ βεβρωμένον καὶ διεφθαρμένον. ἢ ξύλα ἀπὸ θριπῶν βεβρωμένα, οἷς ἐσφράγιζον. θρῖπες δὲ εἶδος σκωλήκων. θρὶψ γὰρ ζῷόν ἐστι κατεσθίον ξύλα καὶ κέρατα. μέμνηται Ὑπερίδης ἐν τῷ κατὰ Δημάδου.",
+  "citation": "Θριπηδέστατον: ἀντὶ τοῦ βεβρωμένον καὶ διεφθαρμένον. ἢ ξύλα ἀπὸ θριπῶν βεβρωμένα, οἷς ἐσφράγιζον. θρίπες δὲ εἶδος σκωλήκων. θρὶψ γὰρ ζῷόν ἐστι κατεσθίον ξύλα καὶ κέρατα. μέμνηται Ὑπερίδης ἐν τῷ κατὰ Δημάδου.",
   "traduction": "« très rongé » : pour « mangé et gâté » ; ou bien les bois rongés par les vers, avec lesquels on scellait…",
   "verifie": "scan",
   "verification": "Adler II, p. 730, l. 11–14 (image lue, PDF local p. 744)",
   "signale_par": "recherche/testimonia.md (Souda θ 503, « tiré de la scholie au v. 427 »)",
   "pertinence": 3,
-  "remarque": "la Souda lit la forme superlative (θριπηδέστατον), comme dans ses deux citations des vv. 421–427 (κ 159, λ 64) ; Adler marque Ar. en marge pour la phrase tirée de la scholie"
+  "remarque": "la Souda lit la forme superlative (θριπηδέστατον), comme dans ses deux citations des vv. 421–427 (κ 159, λ 64) ; Adler marque Ar. en marge pour la phrase tirée de la scholie",
+  "controle": "23/12/2026 : Adler imprime θρίπες (accent aigu), image agrandie. [image lue : Adler II, p. 730, l. 11–14 (image lue, PDF local p. 744)]"
  },
  {
   "v": "427",
@@ -943,13 +946,14 @@
   "categorie": "lexicographes",
   "ref": "Hsch. θ 761",
   "urn": "drive:hsch:II#pdf431",
-  "citation": "θριπόβρωτος· οἱ Λάκωνες σφραγῖσιν ἐχρῶντο ξύλοις ὑπὸ σητῶν βεβρωμένοις, κατασημαινόμενοι ὁπότε βούλοιντο. Φιλοστέφανος (FHG fr. 31) δέ φησι πρῶτον Ἡρακλέα χρήσασθαι",
+  "citation": "θριπόβρωτος· οἱ Λάκωνες σφραγίσιν ἐχρῶντο ξύλοις ὑπὸ σητῶν βεβρωμένοις, κατασημαινόμενοι ὁπότε βούλοιντο. Φιλοστέφανος (FHG fr. 31) δέ φησι πρῶτον Ἡρακλέα χρήσασθαι",
   "traduction": "θριπόβρωτος : les Laconiens se servaient comme sceaux de bois rongés par les vers, scellant quand ils voulaient ; Philostéphanos dit qu'Héraclès fut le premier à s'en servir",
   "verifie": "corpus",
   "verification": "hlx.py ^θριπ (Latte II, p. 419)",
   "signale_par": "Blaydes 1880, p. 176 (d'après Schneider) ; Fritzsche 1838, p. 157 ; Rogers 1904 ; Austin–Olson 2004, p. 187 ; Mastromarco–Totaro 2006, n. 69 (« Hsch. θ 761, 765 Latte ») ; Sommerstein 1994 (Philostephanus fr. 31)",
   "pertinence": 3,
-  "remarque": "le sceau vermoulu est, lui aussi, « laconien » (cf. v. 423) ; Fritzsche y cherchait l'indice d'un drame d'Euripide (le Syleus satyrique, Héraclès)"
+  "remarque": "le sceau vermoulu est, lui aussi, « laconien » (cf. v. 423) ; Fritzsche y cherchait l'indice d'un drame d'Euripide (le Syleus satyrique, Héraclès)",
+  "controle": "23/12/2026 : L'édition Latte–Cunningham imprime σφραγίσιν (image). [Latte–Cunningham II, θ 761 (.travail/hesychius/voir/θ_761.png), image lue]"
  },
  {
   "v": "427",
@@ -1069,13 +1073,14 @@
   "categorie": "proverbes",
   "ref": "Diogenian. 5.78",
   "urn": "urn:cts:greekLit:tlg0097.tlg001.1st1K-grc1:5.78",
-  "citation": "Κακὰ μὲν θρῖπες, κακὰ δ᾽ ἶπες: ἐπὶ τῶν ἑκατέρως βλαπτικῶν.",
+  "citation": "Κακὰ μὲν θρίπες, κακὰ δ᾽ ἶπες: ἐπὶ τῶν ἑκατέρως βλαπτικῶν.",
   "traduction": "« Mauvais les vers du bois, mauvais les vers de la corne » : se dit de deux maux également nuisibles",
   "verifie": "corpus",
   "verification": "q.py 'NEAR(θρῖπες ἶπες, 3)' (First1K, Diogenian.) ; Érasme, Adages 1935 (II 10 35), éd. Belles Lettres II, p. 524 (image lue)",
   "signale_par": "Blaydes 1880, p. 176",
   "pertinence": 2,
-  "remarque": "idem Greg. Cypr. 2.92 (ἴπες ; ἄμφω γὰρ λυμαντικοί· καὶ οἱ μὲν τὰ ξύλα, οἱ δὲ κέρατα ἐσθίουσιν) ; Érasme, Mali thripes, mali ipes"
+  "remarque": "idem Greg. Cypr. 2.92 (ἴπες ; ἄμφω γὰρ λυμαντικοί· καὶ οἱ μὲν τὰ ξύλα, οἱ δὲ κέρατα ἐσθίουσιν) ; Érasme, Mali thripes, mali ipes",
+  "controle": "23/12/2026 : CPG I, p. 266 imprime θρίπες (image) ; θρῖπες est la graphie d'autres éditions. [CPG I, p. 266 (bub_gb_bT0OAAAAYAAJ n314), image lue]"
  },
  {
   "v": "427",
@@ -1375,15 +1380,16 @@
   "v": "429",
   "lemme": "κυρκανᾶν",
   "categorie": "poetes",
-  "ref": "Sapph. ap. Arist. Rh. 1367a",
+  "ref": "Sapph. fr. 137.3–4 V. (Arist. Rh. 1367a)",
   "urn": "urn:cts:greekLit:tlg0086.tlg038.perseus-grc2:1.9.20",
-  "citation": "αἱ δ᾽ ἦχες ἐσθλῶν ἵμερον ἢ καλῶν / καὶ μή τι εἰπῆν γλῶσσ᾽ ἐκύκα κακόν",
+  "citation": "αἰ δ᾽ ἦχες ἔσλων ἴμερον ἢ κάλων / καὶ μή τί τ᾽ εἴπην γλῶσσ᾽ ἐκύκα κάκον",
   "traduction": "si tu avais désir de choses nobles ou belles, et si ta langue ne remuait pas quelque mal à dire…",
   "verifie": "corpus",
   "verification": "sqlite Arist. Rh. 1.9.20 (Perseus)",
   "signale_par": "Blaydes 1880, p. 177 (« Sappho Fr. 32 ») ; LSJ s.v. κυκάω (« Sapph. 28 »)",
   "pertinence": 2,
-  "remarque": "κυκᾶν κακόν, « brasser du mal », image ancienne du verbe simple"
+  "remarque": "κυκᾶν κακόν, « brasser du mal », image ancienne du verbe simple",
+  "controle": "23/12/2026 : Numéro de fragment ajouté et texte de Voigt (elle met les v. 3–6 entre crochets : authenticité contestée par Maas). Le texte collecté était celui de Perseus (Arist. Rh. 1.9.20). [Voigt, p. 134 (PDF p. 142), image lue ; Perseus, Arist. Rh. 1.9.20]"
  },
  {
   "v": "429",
@@ -1489,13 +1495,14 @@
   "categorie": "tragiques",
   "ref": "E. fr. 464 Kn.",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:464",
-  "citation": "γαμεῖτε νῦν, γαμεῖτε, κᾆτα θνῄσκετε / ἢ φαρμάκοισιν ἐκ γυναικὸς ἢ δόλοις.",
+  "citation": "γαμεῖτέ νυν, γαμεῖτε, κᾆτα θνῄσκετε / ἢ φαρμάκοισιν ἐκ γυναικὸς ἢ δόλοις.",
   "traduction": "mariez-vous donc, mariez-vous, et puis mourez, ou par les poisons d'une femme, ou par ses ruses !",
   "verifie": "corpus",
   "verification": "q.py 'NEAR(φαρμάκοισιν γυναικὸς δόλοις, 6)' (First1K, Eur. fr. 464) ; TrGF 5, p. 498 (Κρῆσσαι F 464, OCR local) ; TGF² Nauck p. 503 (fr. 464)",
   "signale_par": "Fritzsche 1838, p. 158 (« in Cressis ») ; Sommerstein 1994 (« Eur. fr. 464.2 ») ; Austin–Olson 2004, p. 188",
   "pertinence": 3,
-  "remarque": "Euripide lui-même (Κρῆσσαι, fragment transmis par Stobée) a mis en vers le danger des poisons féminins ; Fritzsche : in ipsum Euripidem faba cuditur domestica"
+  "remarque": "Euripide lui-même (Κρῆσσαι, fragment transmis par Stobée) a mis en vers le danger des poisons féminins ; Fritzsche : in ipsum Euripidem faba cuditur domestica",
+  "controle": "23/12/2026 : Kannicht imprime γαμεῖτέ νυν (corr. Blaydes, Buchwald, West) ; γαμεῖτε νῦν est le texte vulgate (Nauck). Lu sur l'image, TrGF 5, p. 498. [TrGF 5, p. 498 (PDF p. 496), image lue]"
  },
  {
   "v": "430",
@@ -1713,13 +1720,14 @@
   "categorie": "aristophane",
   "ref": "Ar. Th. 372–374",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:373-375",
-  "citation": "ἄκουε πᾶς. ἔδοξε τῇ βουλῇ τάδε / τῇ τῶν γυναικῶν· Τιμόκλει᾽ ἐπεστάτει, / Λύσιλλ᾽ ἐγραμμάτευεν, εἶπε Σωστράτη·",
+  "citation": "ἄκουε πᾶσ᾽. ἔδοξε τῇ βουλῇ τάδε / τῇ τῶν γυναικῶν· Τιμόκλει᾽ ἐπεστάτει, / Λύσιλλ᾽ ἐγραμμάτευεν, εἶπε Σωστράτη·",
   "traduction": "Écoutez tous. Il a plu au conseil des femmes : Timocleia présidait, Lysilla était greffière, Zostrate a fait la proposition",
   "verifie": "corpus",
   "verification": "sqlite Ar. Thesm. 373–375 (Perseus ; = 372–374 de la numérotation usuelle)",
   "signale_par": "Blaydes 1880, p. 177 (« V. 372 ») ; van Leeuwen 1904, p. 62, n. 1 (« Vid. vs. 374 ») ; Fritzsche 1838, p. 159",
   "pertinence": 3,
-  "remarque": "la « greffière » est Lysilla, désignée dans le prescrit parodique du décret"
+  "remarque": "la « greffière » est Lysilla, désignée dans le prescrit parodique du décret",
+  "controle": "23/12/2026 : La citation suivait Perseus (πᾶς) ; le texte établi de la présente édition porte πᾶσ᾽ (v. 372). Numérotation conforme à l'édition. [texte.tex de l'édition, vv. 372–374]"
  },
  {
   "v": "432",
@@ -2061,7 +2069,7 @@
   "v": "436",
   "lemme": "δεινότερον λεγούσης",
   "categorie": "prose",
-  "ref": "Pl. Ap. 17b",
+  "ref": "Pl. Ap. 17a–b",
   "urn": "urn:cts:greekLit:tlg0059.tlg002.perseus-grc2:17",
   "citation": "ἔλεγον ὡς χρῆν ὑμᾶς εὐλαβεῖσθαι μὴ ὑπ᾽ ἐμοῦ ἐξαπατηθῆτε ὡς δεινοῦ ὄντος λέγειν.",
   "traduction": "(ils ont dit) qu'il fallait vous garder d'être trompés par moi, habile parleur que je serais",
@@ -2069,7 +2077,8 @@
   "verification": "q.py '\"δεινοῦ ὄντος λέγειν\"' (Perseus)",
   "signale_par": "recherche directe (corpus)",
   "pertinence": 1,
-  "remarque": "δεινὸς λέγειν, qualification de l'orateur redoutable"
+  "remarque": "δεινὸς λέγειν, qualification de l'orateur redoutable",
+  "controle": "23/12/2026 : Le passage commence en 17a et finit en 17b (jalons Stephanus). [TEI, lu à la référence : tlg0059.tlg002.perseus-grc2:17]"
  },
  {
   "v": "437-439",
@@ -2201,7 +2210,7 @@
   "v": "438",
   "lemme": "ἐβάστασεν φρενί",
   "categorie": "tragiques",
-  "ref": "A. Pr. 887–888",
+  "ref": "A. Pr. 887–889",
   "urn": "urn:cts:greekLit:tlg0085.tlg003.perseus-grc2:887-888",
   "citation": "ἦ σοφὸς ἦ σοφὸς [ἦν] ὃς / πρῶτος ἐν γνώμᾳ τόδ᾽ ἐβάστασε καὶ γλώσ- / σᾳ διεμυθολόγησεν,",
   "traduction": "sage, oui, sage était celui qui le premier pesa cela dans son esprit et l'exprima en paroles",
@@ -2209,7 +2218,8 @@
   "verification": "p.py urn tlg0085.tlg003 887 888 (Perseus)",
   "signale_par": "Blaydes 1880, p. 177 ; Fritzsche 1838, p. 162 (après Bergler) ; Enger 1844, p. 82 ; van Leeuwen 1904, p. 62, n. 9 ; Rogers 1904 ; Austin–Olson 2004, p. 190",
   "pertinence": 3,
-  "remarque": "βαστάζειν ἐν γνώμᾳ, « peser en son esprit » : tour lyrique tragique que le chœur transpose (φρενί)"
+  "remarque": "βαστάζειν ἐν γνώμᾳ, « peser en son esprit » : tour lyrique tragique que le chœur transpose (φρενί)",
+  "controle": "23/12/2026 : σᾳ διεμυθολόγησεν est le v. 889 (Perseus ; LSJ s.v. διαμυθολογέω : « A. Pr. 889 »). [TEI, lu à la référence : tlg0085.tlg003.perseus-grc2:887-888]"
  },
  {
   "v": "438",

@@ -117,13 +117,14 @@
   "categorie": "lexicographes",
   "ref": "Sud. υ 554",
   "urn": "ia:suidaelexiconexr00suid#n1081",
-  "citation": "ὑπὸ παντὶ λίθῳ σκορπίος. ἐλλείπει ὕπεστι. λέγεται ἐπὶ τῶν κακοήθων καὶ ἐπὶ ἐριστικῶν.",
+  "citation": "ὑπὸ παντὶ λίθῳ σκορπίος· ἐλλείπει ὕπεστιν. λέγεται ἐπὶ τῶν κακοήθων, καὶ ἐπὶ ἐριστικῶν λέγεται. παραινεῖ μὴ προπετῶς λαλεῖν, τοῦ μὴ δηχθῆναι.",
   "traduction": "",
   "verifie": "scan",
   "verification": "Souda, éd. Bekker (1854), p. 1070, col. droite (image, page n1081 du scan) ; numéro Adler υ 554 donné par Theodoridis (« Photium exscripsit Suid. υ 554 ») et par Tosi",
   "signale_par": "commentaire de l'auteur ; Tosi n. 2218",
   "pertinence": 2,
-  "remarque": "Copie de Photius. Lettre υ absente de l'Adler TEI : texte contrôlé sur Bekker."
+  "remarque": "Copie de Photius. Lettre υ absente de l'Adler TEI : texte contrôlé sur Bekker.",
+  "controle": "23/12/2026 : La citation suivait Bekker ; Adler υ 554 a ὕπεστιν, répète λέγεται et ajoute παραινεῖ… δηχθῆναι (petits caractères), qui éclaire directement μὴ δάκῃ ῥήτωρ. [Adler IV p. 674 (image, PDF p. 690) ; Bekker p. 1070 (image)]"
  },
  {
   "v": "530",
@@ -255,7 +256,7 @@
   "v": "530",
   "lemme": "μὴ δάκῃ ῥήτωρ",
   "categorie": "comiques",
-  "ref": "Eup. fr. 231 Kock",
+  "ref": "Eup. fr. 245 K.-A.",
   "urn": "ia:comicorumatticor01kockuoft#n349",
   "citation": "Τῆνος αὕτη, / πολλοὺς ἔχουσα σκορπίους ἔχεις τε συκοφάντας.",
   "traduction": "Voici Ténos, qui a force scorpions, vipères et sycophantes.",
@@ -263,7 +264,8 @@
   "verification": "Kock, CAF I, p. 320, fr. 231 (Πόλεις ; ap. Σ Ar. Plut. 718), image de la page",
   "signale_par": "corpus (recherche σκορπίος + κέντρον) ; Kock rapproche D. 25.52",
   "pertinence": 3,
-  "remarque": "Scorpions et sycophantes mis sur le même plan : même ressort comique qu'en Th. 530. Numéro K.-A. (PCG V, Πόλεις) à établir."
+  "remarque": "Scorpions et sycophantes mis sur le même plan : même ressort comique qu'en Th. 530. Numéro K.-A. (PCG V, Πόλεις) à établir.",
+  "controle": "23/12/2026 : Numéro usuel : 245 K.-A. (= 231 Kock) ; texte identique. [PCG V p. 437 (image, PDF p. 467) ; Kock I p. 320 (image)]"
  },
  {
   "v": "530",
@@ -313,13 +315,14 @@
   "categorie": "comiques",
   "ref": "Cratin. fr. 80 K.-A.",
   "urn": "urn:cts:greekLit:tlg9010.tlg001.1st1K-grc1:3.Ο255.130",
-  "citation": "ὀκτώπουν ἀνεγείρῃς",
+  "citation": "ὀκτώπουν ἀνεγείρεις (ἀνεγείρῃς Phot. ο 195)",
   "traduction": "(que) tu réveilles l'(animal) à huit pattes",
   "verifie": "scan",
   "verification": "Theodoridis, Phot. ο 195 (vol. III p. 71, PDF p. 100, image) : « Κρατῖνος Θρᾴτταις (fr. 80 K.-A.)· ‘ὀκτώπουν ἀνεγείρῃς’, ἀντὶ τοῦ σκορπίον· παροιμία γὰρ ‘σκορπίον ὀκτώπουν ἀνεγείρεις’ » ; même texte dans Sud. ο 130 (Adler, TEI : ἀνεγείρεις)",
   "signale_par": "Tosi (Cratinos fr. 80 K.-A., Souda ο 130) ; corpus",
   "pertinence": 1,
-  "remarque": "Θρᾷτται. Autre proverbe du scorpion (ne pas réveiller le scorpion qui dort)."
+  "remarque": "Θρᾷτται. Autre proverbe du scorpion (ne pas réveiller le scorpion qui dort).",
+  "controle": "23/12/2026 : Kassel–Austin impriment ἀνεγείρεις (Suda) ; ἀνεγείρης est la leçon de Photius (« fort. recte »). [PCG IV p. 163 (image, PDF p. 195) ; Sud. ο 130 (TEI)]"
  },
  {
   "v": "530",
@@ -523,13 +526,14 @@
   "categorie": "comiques",
   "ref": "Metag. fr. 14 K.-A.",
   "urn": "drive:Grec/Poetae Comici Graeci & testimonia & fragmenta/Poetae comici Graeci VII Menecrates-Xenophon by Rudolf Kassel C. Austin (z-lib.org).pdf#pdf46",
-  "citation": "ὦ πολῖται, δεινὰ πάσχω. τίς πολίτης δ᾽ ἐστὶ ⟨⏑⟩ / πλὴν ἄρ᾽ εἰ Σάκας ὁ Μυσὸς καὶ τὸ Καλλίου νόθον;",
+  "citation": "ὦ πολῖται, δεινὰ πάσχω. τίς πολίτης δ᾽ ἐστὶ ⟨⏒⟩ / πλὴν ἄρ᾽ εἰ Σάκας ὁ Μυσὸς καὶ τὸ Καλλίου νόθον;",
   "traduction": "citoyens, on me fait outrage ! qui est encore citoyen, sinon, comme on voit, Sacas le Mysien et le bâtard de Callias ?",
   "verifie": "scan",
   "verification": "PCG VII, p. 11 (PDF p. 46), Φιλοθύτης, fr. 14 (13), image de la page ; ap. Σ Ar. V. 1221",
   "signale_par": "Austin–Olson 2004 ad 531-2",
   "pertinence": 2,
-  "remarque": "Même tour πλὴν ἄρ᾽ εἰ en fin de période, avec chute satirique ; Kassel–Austin comparent Ar. Thesm. 532 πλὴν ἄρ᾽ εἰ, Av. 601 πλὴν εἰ."
+  "remarque": "Même tour πλὴν ἄρ᾽ εἰ en fin de période, avec chute satirique ; Kassel–Austin comparent Ar. Thesm. 532 πλὴν ἄρ᾽ εἰ, Av. 601 πλὴν εἰ.",
+  "controle": "23/12/2026 : La lacune est marquée ⟨⏒⟩ (longue sur brève), non ⟨⏑⟩. [PCG VII p. 11 (image agrandie, PDF p. 46)]"
  },
  {
   "v": "531–532",
@@ -635,13 +639,14 @@
   "categorie": "poetes",
   "ref": "Semon. fr. 6 West",
   "urn": "urn:cts:greekLit:tlg2018.tlg001.1st1K-grc1:10.3.18",
-  "citation": "γυναικὸς οὐδὲν χρῆμ᾽ ἀνὴρ ληΐζεται / ἄμεινον ἐσθλῆς, οὐδὲ ῥίγιον κακῆς.",
+  "citation": "γυναικὸς οὐδὲν χρῆμ᾽ ἀνὴρ ληΐζεται / ἐσθλῆς ἄμεινον, οὐδὲ ῥίγιον κακῆς (ἄμεινον ἐσθλῆς Eus.)",
   "traduction": "l'homme ne gagne rien de meilleur qu'une femme de bien, ni rien de plus affreux qu'une mauvaise.",
   "verifie": "corpus",
   "verification": "chercher.py 'NEAR(γυναικὸς ληΐζεται ῥίγιον, 8)' : Eus. PE 10.3.18 et Clem. Strom. 6.2.13 (First1K) ; numéro West lu dans TrGF 5 p. 543 (image)",
   "signale_par": "Kannicht, TrGF 5 p. 543 (testimonia de E. fr. 494, 27-29)",
   "pertinence": 1,
-  "remarque": "Clément place ἐσθλῆς avant ἄμεινον (leçon approuvée par Kannicht)."
+  "remarque": "Clément place ἐσθλῆς avant ἄμεινον (leçon approuvée par Kannicht).",
+  "controle": "23/12/2026 : Eusèbe a ἄμεινον ἐσθλῆς, Clément ἐσθλῆς ἄμεινον, que Kannicht juge correct (« recte Clem. ») : adopter l’ordre de Clément et noter la variante. Texte de West non consulté. [Clem. Strom. 6.2.13 et Eus. PE 10.3.18 (First1K) ; TrGF 5 p. 543, apparat (image)]"
  },
  {
   "v": "531–532",
@@ -1599,7 +1604,7 @@
   "v": "537",
   "lemme": "τέφραν",
   "categorie": "comiques",
-  "ref": "Ath. 7.293b (Sotad. Com.)",
+  "ref": "Ath. 7.293e (Sotad. Com.)",
   "urn": "urn:cts:greekLit:tlg0008.tlg001.perseus-grc4:7.41",
   "citation": "ἐνέκρυψά θ᾽ ὥσπερ δαλὸν εἰς πολλὴν τέφραν",
   "traduction": "et je l'ai enfoui, comme un tison, sous force cendre (chaude)",
@@ -1607,7 +1612,8 @@
   "verification": "chercher.py 'τέφραν OR τέφρᾳ OR τέφρας' -a Ath (Perseus, éd. Kaibel)",
   "signale_par": "Austin–Olson 2004 ad 537-8 (« Sotad. Com. fr. 1. 29 »)",
   "pertinence": 1,
-  "remarque": "τέφρα : cendre mêlée de braises (cuisine). Numéro K.-A. donné par Austin–Olson, non contrôlé sur PCG."
+  "remarque": "τέφρα : cendre mêlée de braises (cuisine). Numéro K.-A. donné par Austin–Olson, non contrôlé sur PCG.",
+  "controle": "23/12/2026 : Le vers est en 293e, non en 293b. [Athénée, Perseus grc4, 7.41, jalon casaubonpage 293e]"
  },
  {
   "v": "537",
@@ -2285,7 +2291,7 @@
   "v": "546–547",
   "lemme": "ἐπίτηδες εὑρίσκων λόγους, ὅπου γυνὴ πονηρὰ / ἐγένετο",
   "categorie": "aristophane",
-  "ref": "Ar. Ra. 1052–1055",
+  "ref": "Ar. Ra. 1052–1054",
   "urn": "urn:cts:greekLit:tlg0019.tlg009.perseus-grc2:1052",
   "citation": "πότερον δ᾽ οὐκ ὄντα λόγον τοῦτον περὶ τῆς Φαίδρας ξυνέθηκα; / — μὰ Δί᾽ ἀλλ᾽ ὄντ᾽· ἀλλ᾽ ἀποκρύπτειν χρὴ τὸ πονηρὸν τόν γε ποιητήν, / καὶ μὴ παράγειν μηδὲ διδάσκειν.",
   "traduction": "cette histoire de Phèdre, l'ai-je inventée sans qu'elle existât ? — Non, par Zeus, elle existait ; mais le poète doit cacher le vice, au lieu de le produire sur la scène et de l'enseigner.",
@@ -2293,7 +2299,8 @@
   "verification": "base du corpus, Ar. Ra. 1052-1055 (Perseus)",
   "signale_par": "corpus (Ra. 1043 signalé par Austin–Olson ad 546-8)",
   "pertinence": 3,
-  "remarque": "Même grief (λόγος « histoire » choisie pour exhiber une femme πονηρά, Phèdre) et même vocabulaire (λόγον, τὸ πονηρόν, ποιητήν)."
+  "remarque": "Même grief (λόγος « histoire » choisie pour exhiber une femme πονηρά, Phèdre) et même vocabulaire (λόγον, τὸ πονηρόν, ποιητήν).",
+  "controle": "23/12/2026 : Les mots cités s’arrêtent au v. 1054. [Perseus tlg0019.tlg009 grc2]"
  },
  {
   "v": "546",
@@ -2397,15 +2404,16 @@
   "v": "547–550",
   "lemme": "Πηνελόπην … Φαίδρας δ᾽ ἁπαξαπάσας",
   "categorie": "comiques",
-  "ref": "Eub. fr. 115.6–15 K.-A.",
+  "ref": "Eub. fr. 115.8–15 K.-A.",
   "urn": "drive:Grec/Poetae Comici Graeci & testimonia & fragmenta/Poetae Comici Graeci Volumen V Damoxenus - Magnes by Rudolf Kassel, Colin Austin (eds.) (z-lib.org).pdf#pdf291",
-  "citation": "εἰ δ᾽ ἐγένετο / κακὴ γυνὴ Μήδεια, Πηνελόπη δέ ⟨γε⟩ / μέγα πρᾶγμ᾽. ἐρεῖ τις ὡς Κλυταιμήστρα κακή· / Ἄλκηστιν ἀντέθηκα χρηστήν. ἀλλ᾽ ἴσως / Φαίδραν ἐρεῖ κακῶς τις· ἀλλὰ νὴ Δία / χρηστή — τίς ἦν μέντοι; τίς; οἴμοι δείλαιος, / ταχέως γέ μ᾽ αἱ χρησταὶ γυναῖκες ἐπέλιπον, / τῶν δ᾽ αὖ πονηρῶν ἔτι λέγειν πολλὰς ἔχω",
+  "citation": "εἰ δ᾽ ἐγένετο / κακὴ γυνὴ Μήδεια, Πηνελόπη δέ ⟨γε⟩ / μέγα πρᾶγμ᾽. ἐρεῖ τις ὡς Κλυταιμήστρα κακή· / Ἄλκηστιν ἀντέθηκα χρηστήν· ἀλλ᾽ ἴσως / Φαίδραν ἐρεῖ κακῶς τις· ἀλλὰ νὴ Δία / χρηστή — τίς ἦν μέντοι; τίς; οἴμοι δείλαιος, / ταχέως γέ μ᾽ αἱ χρησταὶ γυναῖκες ἐπέλιπον, / τῶν δ᾽ αὖ πονηρῶν ἔτι λέγειν πολλὰς ἔχω",
   "traduction": "si Médée fut une méchante femme, Pénélope fut une grande chose ; on dira que Clytemnestre fut mauvaise : je lui oppose la vertueuse Alceste ; mais peut-être dira-t-on du mal de Phèdre : eh bien, par Zeus, une vertueuse… qui donc ? qui ? malheureux ! les femmes vertueuses m'ont vite fait défaut, et des mauvaises j'en ai encore beaucoup à citer.",
   "verifie": "scan",
   "verification": "PCG V, p. 258 (PDF p. 291), Χρύσιλλα, fr. 115 (116. 117 Kock), image de la page ; ap. Ath. 13.559b",
   "signale_par": "commentaire de l'auteur (note de Willems) ; Austin–Olson 2004 ad 549-50 ; Mastromarco–Totaro 2006, n. 89 ; Sommerstein 1994 ad 547-8",
   "pertinence": 3,
-  "remarque": "Même catalogue des héroïnes, Pénélope pour la vertu, Phèdre pour le vice, et même chute : les bonnes femmes manquent, les mauvaises abondent (cf. 549-550)."
+  "remarque": "Même catalogue des héroïnes, Pénélope pour la vertu, Phèdre pour le vice, et même chute : les bonnes femmes manquent, les mauvaises abondent (cf. 549-550).",
+  "controle": "23/12/2026 : Les vers cités sont 8–15 dans la numérotation de Kassel–Austin (v. 8 : πάντων ἄριστον κτημάτων. εἰ δ᾽ ἐγένετο) ; point en haut après χρηστήν. [PCG V p. 258 (image, PDF p. 291)]"
  },
  {
   "v": "547",
@@ -2467,7 +2475,7 @@
   "v": "548",
   "lemme": "Πηνελόπην",
   "categorie": "poetes",
-  "ref": "AP 15.8.6",
+  "ref": "AP 15.8.5–6",
   "urn": "urn:cts:greekLit:tlg7000.tlg001.perseus-grc10:15.8",
   "citation": "αὐτὰρ ἐμὲ Σευουήραν ἀνήρ, τέκος, ἤθεα, κάλλος, / τῆς πρὶν Πηνελόπης θήσει ἀοιδοτέρην.",
   "traduction": "et moi, Sévéra, mon mari, mon enfant, mes mœurs, ma beauté me rendront plus chantée que la Pénélope d'autrefois.",
@@ -2475,7 +2483,8 @@
   "verification": "base du corpus, Anth. Gr. 15.8 (Perseus)",
   "signale_par": "Tosi n. 308",
   "pertinence": 1,
-  "remarque": "Pénélope, mesure de la gloire de l'épouse."
+  "remarque": "Pénélope, mesure de la gloire de l'épouse.",
+  "controle": "23/12/2026 : Deux vers cités : 5–6 de l’épigramme. [Anth. Gr. 15.8, Perseus grc10]"
  },
  {
   "v": "548",

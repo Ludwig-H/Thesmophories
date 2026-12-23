@@ -19,13 +19,14 @@
   "categorie": "lexicographes",
   "ref": "Poll. 2.231",
   "urn": "ia:iuliipollucison00dindgoog#n246",
-  "citation": "θυμόσοφος, καὶ θυμοῦσθαι, βαρύθυμος, ὀξύθυμος, καὶ ὀξυθυμίας. καὶ ὀξυθυμήθη, παρὰ Ἀριστοφάνει.",
+  "citation": "θυμόσοφος, βαρύθυμος, ὀξύθυμος, καὶ ὀξυθυμίας, καὶ ὠξυθυμήθη παρ᾽ Ἀριστοφάνει.",
   "traduction": "",
   "verifie": "scan",
   "verification": "chercher.py 'οξυθυμ*' -a Poll ; page lue en image : Dindorf 1824, I, p. 132",
   "signale_par": "Kock I p. 588 (Ar. fr. 894 Kock) ; corpus",
   "pertinence": 2,
-  "remarque": "Dindorf imprime ὀξυθυμήθη (Kock : ὠξυθυμήθη, compté comme fragment). Peut viser Vesp. 501 (ὀξυθυμηθεῖσα)."
+  "remarque": "Dindorf imprime ὀξυθυμήθη (Kock : ὠξυθυμήθη, compté comme fragment). Peut viser Vesp. 501 (ὀξυθυμηθεῖσα).",
+  "controle": "23/12/2026 : Le collecteur citait Dindorf ; Bethe, édition de référence, omet καὶ θυμοῦσθαι (leçon de A et S) et écrit ὠξυθυμήθη. [Bethe I, p. 153, l. 21–22 (PDF p. 177), image lue ; Dindorf 1824, I, p. 132 (image)]"
  },
  {
   "v": "466",
@@ -59,7 +60,7 @@
   "v": "466",
   "lemme": "ὀξυθυμεῖσθαι",
   "categorie": "tragiques",
-  "ref": "Eur. Med. 319",
+  "ref": "Eur. Med. 319–320",
   "urn": "urn:cts:greekLit:tlg0006.tlg003.perseus-grc2:319",
   "citation": "γυνὴ γὰρ ὀξύθυμος, ὡς δ’ αὔτως ἀνήρ, / ῥᾴων φυλάσσειν ἢ σιωπηλὸς σοφός",
   "traduction": "« une femme prompte à la colère, comme un homme, est plus facile à surveiller qu'un habile silencieux »",
@@ -67,7 +68,8 @@
   "verification": "chercher.py 'ὀξυθυμ*' -a Eur ; texte de Med. 319-320 lu dans le corpus",
   "signale_par": "corpus",
   "pertinence": 2,
-  "remarque": "La colère féminine chez Euripide lui-même (Créon à Médée)."
+  "remarque": "La colère féminine chez Euripide lui-même (Créon à Médée).",
+  "controle": "23/12/2026 : Deux vers cités. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": "466",
@@ -87,7 +89,7 @@
   "v": "466",
   "lemme": "τὸ μὲν ὦ γυναῖκες … (début du discours)",
   "categorie": "aristophane",
-  "ref": "Ar. Ach. 497–556",
+  "ref": "Ar. Ach. 496–498 (tirade : 496–556)",
   "urn": "urn:cts:greekLit:tlg0019.tlg001.perseus-grc2:496",
   "citation": "μή μοι φθονήσητʼ ἄνδρες οἱ θεώμενοι, / εἰ πτωχὸς ὢν ἔπειτʼ ἐν Ἀθηναίοις λέγειν / μέλλω περὶ τῆς πόλεως",
   "traduction": "",
@@ -95,13 +97,14 @@
   "verification": "lecture d'Ach. 496-518 dans le corpus (numérotation Perseus décalée d'une unité pour 497-499)",
   "signale_par": "van Leeuwen 1904 ; Sommerstein 1994 ; Blaydes 1880",
   "pertinence": 3,
-  "remarque": "Le discours de Mnésiloque reprend la structure du plaidoyer de Dicéopolis, parodie du discours de Télèphe : cf. 470 ~ Ach. 509, 472 ~ Ach. 504, 473 ~ Ach. 514, 476 ~ Ach. 515-516."
+  "remarque": "Le discours de Mnésiloque reprend la structure du plaidoyer de Dicéopolis, parodie du discours de Télèphe : cf. 470 ~ Ach. 509, 472 ~ Ach. 504, 473 ~ Ach. 514, 476 ~ Ach. 515-516.",
+  "controle": "23/12/2026 : La tirade commence au v. 496 ; la citation couvre 496–498. [Perseus ; Wilson, OCT I, p. 26 (PDF p. 34), image et apparat (« 496 οἱ ») ; Kannicht ad fr. 703 (« Ach. 496 sq. »)]"
  },
  {
   "v": "466",
   "lemme": "τὸ μὲν ὦ γυναῖκες … (discours de Télèphe)",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 703 N²",
+  "ref": "Eur. fr. 703 Kannicht (Telephus)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:703",
   "citation": "μή μοι φθονήσητ’, ἄνδρες Ἑλλήνων ἄκροι, / εἰ πτωχὸς ὢν τέτληκ’ ἐν ἐσθλοῖσιν λέγειν.",
   "traduction": "« ne m'en veuillez pas, chefs des Grecs, si, mendiant, j'ose parler parmi les nobles »",
@@ -109,21 +112,23 @@
   "verification": "chercher.py 'φθονήσητ*' ; Nauck² (First1K)",
   "signale_par": "Sommerstein 1994 (modèle du Télèphe) ; corpus",
   "pertinence": 2,
-  "remarque": "Début du discours de Télèphe déguisé, parodié en Ach. 497-499 ; le plaidoyer de Mnésiloque, intrus déguisé défendant l'ennemi commun, suit le même modèle (Sommerstein ad 466-519)."
+  "remarque": "Début du discours de Télèphe déguisé, parodié en Ach. 497-499 ; le plaidoyer de Mnésiloque, intrus déguisé défendant l'ennemi commun, suit le même modèle (Sommerstein ad 466-519).",
+  "controle": "23/12/2026 : Même numéro et même texte ; donner l’édition de référence. [TrGF V (Kannicht), image lue, p. 692 (PDF p. 690)]"
  },
  {
   "v": "466",
   "lemme": "ὀξυθυμεῖσθαι",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 711 N²",
+  "ref": "Eur. fr. 711 Kannicht (Telephus)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:711",
-  "citation": "εἶτα δὴ θυμούμεθα / παθόντες οὐδὲν μεῖζον ἢ δεδρακότες;",
+  "citation": "εἶτα δὴ θυμούμεθα / παθόντες οὐδὲν μᾶλλον ἢ δεδρακότες;",
   "traduction": "« et puis nous nous emportons, sans avoir rien souffert de plus que nous n'avons fait ? »",
   "verifie": "corpus",
   "verification": "lecture des fr. 696-727 (Télèphe) dans Nauck² (First1K)",
   "signale_par": "corpus",
   "pertinence": 2,
-  "remarque": "Vers du Télèphe parodié à la fin du même discours (518-519 κᾆτ' Εὐριπίδῃ θυμούμεθα, / οὐδὲν παθοῦσαι μεῖζον ἢ δεδράκαμεν) : la colère encadre le plaidoyer (466 ὀξυθυμεῖσθαι ~ 518 θυμούμεθα)."
+  "remarque": "Vers du Télèphe parodié à la fin du même discours (518-519 κᾆτ' Εὐριπίδῃ θυμούμεθα, / οὐδὲν παθοῦσαι μεῖζον ἢ δεδράκαμεν) : la colère encadre le plaidoyer (466 ὀξυθυμεῖσθαι ~ 518 θυμούμεθα).",
+  "controle": "23/12/2026 : Kannicht imprime μᾶλλον ; μεῖζον est le texte de Nauck (cf. Thesm. 519). [TrGF V (Kannicht), image lue, p. 697 (PDF p. 695)]"
  },
  {
   "v": "467",
@@ -185,7 +190,7 @@
   "v": "468",
   "lemme": "ἐπιζεῖν",
   "categorie": "aristophane",
-  "ref": "Ar. Eq. 919–920",
+  "ref": "Ar. Eq. 919–921",
   "urn": "urn:cts:greekLit:tlg0019.tlg002.perseus-grc2:920",
   "citation": "ἁνὴρ παφλάζει, παῦε παῦʼ, / ὑπερζέων· ὑφελκτέον / τῶν δᾳδίων",
   "traduction": "« l'homme bouillonne, arrête, arrête, il déborde : il faut retirer des tisons »",
@@ -193,7 +198,8 @@
   "verification": "lecture d'Eq. 918-923 dans le corpus",
   "signale_par": "van Leeuwen 1904 (« de verbo ad Eq. 919 ») ; corpus",
   "pertinence": 2,
-  "remarque": "La colère comme marmite qui déborde."
+  "remarque": "La colère comme marmite qui déborde.",
+  "controle": "23/12/2026 : La citation déborde sur le v. 921. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": "468",
@@ -271,13 +277,14 @@
   "categorie": "prose",
   "ref": "Arist. de An. 403a30–b1",
   "urn": "urn:cts:greekLit:tlg0086.tlg002.1st1K-grc2:1.1",
-  "citation": "οἷον ὀργὴ τί ἐστιν· ὁ μὲν γὰρ ὄρεξιν ἀντιλυπήσεως τι τοιοῦτον, ὁ δὲ ζέσιν τοῦ περὶ καρδίαν αἵματος καὶ θερμοῦ",
+  "citation": "οἷον ὀργὴ τί ἐστιν· ὁ μὲν γὰρ ὄρεξιν ἀντιλυπήσεως ἤ τι τοιοῦτον, ὁ δὲ ζέσιν τοῦ περὶ καρδίαν αἵματος καὶ θερμοῦ",
   "traduction": "« par exemple, ce qu'est la colère : pour l'un, un désir de rendre la peine ; pour l'autre, une ébullition du sang et du chaud autour du cœur »",
   "verifie": "corpus",
   "verification": "chercher.py 'NEAR(ζέσιν αἵματος, 4)' -a Arist ; repères Bekker du fichier TEI First1K (lb 30, marge 403b)",
   "signale_par": "corpus",
   "pertinence": 1,
-  "remarque": "La colère définie comme « ébullition » : fondement physiologique de la métaphore."
+  "remarque": "La colère définie comme « ébullition » : fondement physiologique de la métaphore.",
+  "controle": "23/12/2026 : La particule ἤ manquait (oubli de la numérisation grc2 ; présente dans l’autre édition). [.sources/corpus, First1KGreek tlg0086.tlg002 (1st1K-grc1 et grc2), jalons Bekker]"
  },
  {
   "v": "469",
@@ -605,15 +612,16 @@
   "v": "469–470",
   "lemme": "οὕτως ὀναίμην … μισῶ τὸν ἄνδρ᾽ ἐκεῖνον (le déguisé parle de son parent)",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 707 N²",
+  "ref": "Eur. fr. 707 Kannicht (Telephus)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:707",
-  "citation": "καλῶς ἔχοι μοι· Τηλέφῳ δ᾽ ἁγὼ φρονῶ",
+  "citation": "εὖ σοι γένοιτο· Τηλέφῳ δ᾽, ἁγὼ φρονῶ",
   "traduction": "« puissé-je être heureux ! et à Télèphe, ce que je pense ! »",
   "verifie": "corpus",
   "verification": "p.py urn tlg0006.tlg020.1st1K 707 (Nauck²) ; parodie : Ar. Ach. 446 εὐδαιμονοίης, Τηλέφῳ δ᾽ ἁγὼ φρονῶ (et Σ Ach. 446)",
   "signale_par": "corpus (Télèphe, modèle du discours selon Sommerstein 1994 et Austin–Olson 2004)",
   "pertinence": 2,
-  "remarque": "vœu en incise et parole à double entente du héros déguisé sur « Télèphe », c'est-à-dire sur lui-même ; Mnésiloque, déguisé, proteste de même de sa haine pour son propre parent."
+  "remarque": "vœu en incise et parole à double entente du héros déguisé sur « Télèphe », c'est-à-dire sur lui-même ; Mnésiloque, déguisé, proteste de même de sa haine pour son propre parent.",
+  "controle": "23/12/2026 : Kannicht suit Hérodicus (Ath. 5.186c) ; καλῶς ἔχοι μοι est le texte de Nauck d’après la scholie d’Ach. 446 (ἔχοιμι). [TrGF V (Kannicht), image lue, p. 695 (PDF p. 693)]"
  },
  {
   "v": "470",
@@ -731,7 +739,7 @@
   "v": "470",
   "lemme": "μισῶ",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 905 N²",
+  "ref": "Eur. fr. 905 Kannicht",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:905",
   "citation": "μισῶ σοφιστήν, ὅστις οὐχ αὑτῷ σοφός.",
   "traduction": "« je hais le sage qui n'est pas sage pour lui-même »",
@@ -739,7 +747,8 @@
   "verification": "chercher.py '\"μισῶ σοφιστὴν\"' (Nauck², First1KGreek)",
   "signale_par": "corpus",
   "pertinence": 1,
-  "remarque": "μισῶ en tête de vers, sentence euripidéenne devenue proverbe (Plut. Alex. 53.2 ; Luc. Apol. 5 ; Mant. Prov. 2.23, CPG II, p. 762 : ἐπὶ τῶν διὰ μισθὸν ἢ δι᾽ ἄλλο τι διδασκόντων, image lue, PDF p. 1369 ; Tosi n° 1728)."
+  "remarque": "μισῶ en tête de vers, sentence euripidéenne devenue proverbe (Plut. Alex. 53.2 ; Luc. Apol. 5 ; Mant. Prov. 2.23, CPG II, p. 762 : ἐπὶ τῶν διὰ μισθὸν ἢ δι᾽ ἄλλο τι διδασκόντων, image lue, PDF p. 1369 ; Tosi n° 1728).",
+  "controle": "23/12/2026 : Même numéro et même texte ; donner l’édition de référence. [TrGF V (Kannicht), image lue, p. 913 (PDF p. 911)]"
  },
  {
   "v": "470",
@@ -747,13 +756,14 @@
   "categorie": "proverbes",
   "ref": "Zen. 3.23",
   "urn": "urn:cts:greekLit:tlg0098.tlg001.1st1K-grc1:3.23",
-  "citation": "Διπλοῦς ἀνήρ: τὰ δισύλλαβα ἀνδρῶν ὀνόματα. Ὅθεν ἐπίγραμμα, Μισῶ τὸν ἄνδρα τὸν διπλοῦν πεφυκότα, χρηστὸν λόγοισι, πολέμιον δὲ τοῖς τρόποις.",
+  "citation": "Διπλοῦς ἄνδρας: τὰ δισύλλαβα ἀνδρῶν ὀνόματα. Ὅθεν ἐπίγραμμα, Μισῶ τὸν ἄνδρα τὸν διπλοῦν πεφυκότα, χρηστὸν λόγοισι, πολέμιον δὲ τοῖς τρόποις.",
   "traduction": "« … je hais l'homme double par nature, bon en paroles, ennemi par sa conduite »",
   "verifie": "corpus",
   "verification": "chercher.py 'NEAR(διπλοῦν πεφυκότα, 2)' (First1KGreek ; CPG I, p. 64)",
   "signale_par": "corpus (parémiographes)",
   "pertinence": 2,
-  "remarque": "même attaque μισῶ τὸν ἄνδρα ; ironie : Mnésiloque est lui-même, pour les femmes, l'homme « double », bon en paroles, ennemi en actes. Le vers est d'abord une épigramme de Palladas (Anth. Pal. 10.95)."
+  "remarque": "même attaque μισῶ τὸν ἄνδρα ; ironie : Mnésiloque est lui-même, pour les femmes, l'homme « double », bon en paroles, ennemi en actes. Le vers est d'abord une épigramme de Palladas (Anth. Pal. 10.95).",
+  "controle": "23/12/2026 : Le lemme est Διπλοῦς ἄνδρας ; ἀνήρ était faux (ἄνθρας, coquille du TEI). [CPG (Corpus paroemiographorum, PDF du Drive), image lue, I, p. 64 (PDF p. 108)]"
  },
  {
   "v": "471",
@@ -829,7 +839,7 @@
   "v": "471",
   "lemme": "χρὴ δοῦναι λόγον (parler franchement)",
   "categorie": "tragiques",
-  "ref": "Eur. fr. 706 N²",
+  "ref": "Eur. fr. 706 Kannicht (Telephus)",
   "urn": "urn:cts:greekLit:tlg0006.tlg020.1st1K-grc1:706",
   "citation": "Ἀγάμεμνον, οὐδ᾽ εἰ πέλεκυν ἐν χεροῖν ἔχων / μέλλοι τις εἰς τράχηλον ἐμβαλεῖν ἐμόν, / σιγήσομαι δίκαιά γ᾽ ἀντειπεῖν ἔχων.",
   "traduction": "« Agamemnon, même si quelqu'un, une hache dans les mains, allait me l'abattre sur la nuque, je ne me tairai pas, ayant de justes choses à répondre »",
@@ -837,13 +847,14 @@
   "verification": "p.py urn tlg0006.tlg020.1st1K 706 (Nauck²)",
   "signale_par": "corpus (Télèphe, modèle du discours selon Sommerstein 1994)",
   "pertinence": 2,
-  "remarque": "la résolution de Télèphe à parler pour l'ennemi, la tête offerte au coup ; cf. Ach. 317-318 et 355-356 (λέγειν ὑπὲρ ἐπιξήνου)."
+  "remarque": "la résolution de Télèphe à parler pour l'ennemi, la tête offerte au coup ; cf. Ach. 317-318 et 355-356 (λέγειν ὑπὲρ ἐπιξήνου).",
+  "controle": "23/12/2026 : Même numéro et même texte ; donner l’édition de référence. [TrGF V (Kannicht), image lue, p. 694 (PDF p. 692)]"
  },
  {
   "v": "471",
   "lemme": "ἐν ἀλλήλαισι (« parmi »)",
   "categorie": "aristophane",
-  "ref": "Ar. Ach. 498",
+  "ref": "Ar. Ach. 497–498",
   "urn": "urn:cts:greekLit:tlg0019.tlg001.perseus-grc2:497",
   "citation": "εἰ πτωχὸς ὢν ἔπειτ᾽ ἐν Ἀθηναίοις λέγειν / μέλλω περὶ τῆς πόλεως",
   "traduction": "« si, mendiant, je vais parler devant les Athéniens de la cité »",
@@ -851,7 +862,8 @@
   "verification": "lecture d'Ach. 495-501 dans le corpus (Perseus numérote ce vers 497)",
   "signale_par": "Austin–Olson 2004",
   "pertinence": 2,
-  "remarque": "ἐν + datif de personnes « devant, parmi », au début du discours télèphien (= Eur. fr. 703 ἐν ἐσθλοῖσιν λέγειν)."
+  "remarque": "ἐν + datif de personnes « devant, parmi », au début du discours télèphien (= Eur. fr. 703 ἐν ἐσθλοῖσιν λέγειν).",
+  "controle": "23/12/2026 : εἰ πτωχός est le v. 497. [Perseus ; Wilson, OCT I, p. 26 (PDF p. 34), image et apparat (« 496 οἱ ») ; Kannicht ad fr. 703 (« Ach. 496 sq. »)]"
  },
  {
   "v": "471",
@@ -1613,15 +1625,16 @@
   "v": "475",
   "lemme": "κακὰ … (la femme, un mal)",
   "categorie": "proverbes",
-  "ref": "Tosi n° 284",
+  "ref": "Philem. fr. 165 K.-A. (Stob. 4.22b.30 ; Tosi n° 284)",
   "urn": "",
-  "citation": "Κακὸν ἀναγκαῖον γυνή",
+  "citation": "ἀθάνατόν ἐστι κακὸν ἀναγκαῖον γυνή",
   "traduction": "« La femme est un mal nécessaire »",
   "verifie": "corpus",
   "verification": "chercher.py -a Tosi 'NEAR(γυν* κακ*, 3)' ; texte OCR du Drive, n° 284 (Philem. fr. 165 K.-A. ; Stob. 4.22h.30 ; Arsen. 1.57a)",
   "signale_par": "corpus (Tosi)",
   "pertinence": 1,
-  "remarque": "le topos de la femme κακόν, que le discours de Mnésiloque pousse à l'extrême."
+  "remarque": "le topos de la femme κακόν, que le discours de Mnésiloque pousse à l'extrême.",
+  "controle": "23/12/2026 : Numéro de Tosi exact, mais la source est Philémon : la citer en tête, avec le vers entier. [PCG VII, fr. 165 (PDF p. 342), image lue ; Tosi, texte OCR du Drive, n° 284]"
  },
  {
   "v": "475",
@@ -1993,13 +2006,14 @@
   "categorie": "aristophane",
   "ref": "Ar. Nub. 49–52",
   "urn": "urn:cts:greekLit:tlg0019.tlg003.perseus-grc2:49",
-  "citation": "ταύτην ὅτ᾽ ἐγάμουν, συγκατεκλινόμην ἐγὼ / ὄζων τρυγὸς τρασιᾶς ἐρίων περιουσίας, / ἡ δ᾽ αὖ μύρου κρόκου καταγλωττισμάτων",
+  "citation": "ταύτην ὅτ᾽ ἐγάμουν, συγκατεκλινόμην ἐγὼ / ὄζων τρυγὸς τρασιᾶς ἐρίων περιουσίας, / ἡ δ᾽ αὖ μύρου κρόκου καταγλωττισμάτων, / δαπάνης λαφυγμοῦ Κωλιάδος Γενετυλλίδος.",
   "traduction": "« quand je l'épousai, je me couchai près d'elle sentant la lie, les claies à figues, la laine, l'abondance ; elle, le parfum, le safran, les baisers à langue… »",
   "verifie": "corpus",
   "verification": "p.py Ar. Nub. 49 52",
   "signale_par": "Austin–Olson 2004",
   "pertinence": 2,
-  "remarque": "la nuit de noces du mari rustique et de l'épouse raffinée : le couple mal assorti."
+  "remarque": "la nuit de noces du mari rustique et de l'épouse raffinée : le couple mal assorti.",
+  "controle": "23/12/2026 : Le v. 52 manquait à la citation ; je le rétablis (Génétyllis). [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": "479",
@@ -2313,7 +2327,7 @@
   "v": "481",
   "lemme": "οὗτος πόθῳ μου ᾽κνυεν ἐλθὼν τὴν θύραν",
   "categorie": "testimonium",
-  "ref": "Hdn. Pros. cath. (GG III.1, éd. Lentz)",
+  "ref": "Hdn. Pros. cath. 16 (1.445 Lentz)",
   "urn": "urn:cts:greekLit:tlg0087.tlg001.1st1K-grc1:16",
   "citation": "ἄμεινον οὖν Φιλοξένῳ συγκατατίθεσθαι εἰπόντι, ὅτι παρὰ τὸ κνύω γίνεται, ὃ δηλοῖ τὸ ξύω, Δωρικὸν μὲν ὄν, προφερόμενον δὲ παρὰ Ἀττικοῖς καὶ Ἴωσιν … καὶ παρὰ τῷ κωμικῷ ἐν Θεσμοφοριαζούσαις « οὗτος πόθῳ μου ἔκνυεν ἐλθὼν τὴν θύραν » ἤγουν διὰ τὸν πόθον μου ἔξυε τὴν θύραν.",
   "traduction": "« mieux vaut suivre Philoxène, qui le tire de κνύω, qui signifie « gratter », mot dorien mais employé chez les Attiques et les Ioniens… et chez le comique dans les Thesmophories… c'est-à-dire : par désir de moi, il grattait la porte »",
@@ -2321,7 +2335,8 @@
   "verification": "chercher.py 'NEAR(Θεσμοφοριαζούσαις πόθῳ, 4)' (First1KGreek, Lentz)",
   "signale_par": "recherche/testimonia.md ; Fritzsche 1838, p. 174 (d'après Eust. 1746)",
   "pertinence": 2,
-  "remarque": "texte reconstitué par Lentz d'après Eustathe (Od. 1746, 3 sqq., avec μοὔκνυεν ἕλκων) ; la même notice cite Démocrite B 127 et Eccl. 36 (κνῦμα δακτύλων)."
+  "remarque": "texte reconstitué par Lentz d'après Eustathe (Od. 1746, 3 sqq., avec μοὔκνυεν ἕλκων) ; la même notice cite Démocrite B 127 et Eccl. 36 (κνῦμα δακτύλων).",
+  "controle": "23/12/2026 : Référence sans page : la donner. La page est déduite de la pagination du fac-similé, non lue sur une image. Le texte est exact ; la coupure (…) omet Sophron et Démocrite. [First1KGreek, tlg0087.tlg001, livre 16, feuillet 0681 ; page confirmée par le renvoi « Hrd. 1, 446, 10 » de Theodoridis pour la suite immédiate du passage]"
  },
  {
   "v": "481",
@@ -2453,7 +2468,7 @@
   "v": "481",
   "lemme": "οὗτος πόθῳ μου ᾽κνυεν ἐλθὼν τὴν θύραν",
   "categorie": "testimonium",
-  "ref": "Eust. ad Od. 1746.5–6",
+  "ref": "Eust. ad Od. 1746.3–6",
   "urn": "",
   "citation": "ἐπικρίνει δέ, ἄμεινον εἶναι Φιλοξένῳ πείθεσθαι, εἰπόντι ὡς παρὰ τὸ κνύω γίνεται, ὃ δηλοῖ τὸ ξύω, Δωρικὸν μὲν ὄν, προφερόμενον δὲ καὶ παρὰ Ἀττικοῖς καὶ Ἴωσιν. οὗ χρῆσις καὶ παρὰ τῷ κωμικῷ ἐν Θεσμοφοριαζούσαις· οὗτος πόθῳ μοὔκνυεν ἕλκων τὴν θύραν, ἤγουν διὰ τὸν πόθον μου ἔξυε τὴν θύραν.",
   "traduction": "« [Hérodien] juge préférable de suivre Philoxène… emploi chez le comique dans les Thesmophories : … c'est-à-dire : par désir de moi, il grattait la porte »",
@@ -2461,7 +2476,8 @@
   "verification": "Stallbaum, Od. II, p. 54 (pagination de Rome 1746 en marge), image lue (archive.org commentariiadhom02eust, feuillet 62)",
   "signale_par": "auteur (testimonia, T0213) ; Fritzsche 1838, p. 174 ; recherche/testimonia.md",
   "pertinence": 2,
-  "remarque": "μοὔκνυεν ἕλκων contre μου ᾽κνυεν ἐλθών de R ; Fritzsche rejette ἕλκων (« fallitur fallitque »). Même page : κναίω ἀντὶ τοῦ διαφθείρω, οὗ χρῆσις καὶ παρὰ τῷ κωμικῷ (cf. Eccl. 957 διακναίσας)."
+  "remarque": "μοὔκνυεν ἕλκων contre μου ᾽κνυεν ἐλθών de R ; Fritzsche rejette ἕλκων (« fallitur fallitque »). Même page : κναίω ἀντὶ τοῦ διαφθείρω, οὗ χρῆσις καὶ παρὰ τῷ κωμικῷ (cf. Eccl. 957 διακναίσας).",
+  "controle": "23/12/2026 : Texte exact ; la citation commence plus haut (ἐπικρίνει δέ), vers la l. 3 de la page de Rome. [Stallbaum, Od. II, p. 54 (PDF du Drive p. 60), image lue ; Austin–Olson, testimonia au v. 481 (« Eust. p. 1746. 6 »)]"
  },
  {
   "v": "482",
@@ -2579,7 +2595,7 @@
   "v": "484",
   "lemme": "στρόφος μ᾽ ἔχει τὴν γαστέρ᾽ ὦνερ κὠδύνη",
   "categorie": "testimonium",
-  "ref": "Eust. ad Od. 1746.45–47",
+  "ref": "Eust. ad Od. 1746.44–45",
   "urn": "",
   "citation": "ὅτι δὲ στρόφος οὐ μόνον ὁ ποιητικός, ἀλλὰ καί τι νόσημα ζωϊκόν, δηλοῖ καὶ ὁ κωμικὸς ἐν τῷ, στρόφος μ᾽ ἔχει, ὦ ἄνερ, καὶ ὀδύνη τὴν γαστέρα.",
   "traduction": "« que στρόφος n'est pas seulement le mot poétique (la courroie), mais aussi une maladie des êtres vivants, le comique le montre dans : la colique me tient, mon homme, et la douleur au ventre »",
@@ -2587,21 +2603,23 @@
   "verification": "Stallbaum, Od. II, p. 55 (pagination de Rome 1746 en marge), image lue (archive.org commentariiadhom02eust, feuillet 63)",
   "signale_par": "auteur (testimonia, T0214) ; recherche/testimonia.md",
   "pertinence": 3,
-  "remarque": "ordre des mots et ὦ ἄνερ, καὶ ὀδύνη (texte τὴν γαστέρ᾽ ὦνερ κὠδύνη) ; Eustathe poursuit : ἐκ τοῦ στρόφος ἡ στροφή, κατὰ τὸ χόλος χολή."
+  "remarque": "ordre des mots et ὦ ἄνερ, καὶ ὀδύνη (texte τὴν γαστέρ᾽ ὦνερ κὠδύνη) ; Eustathe poursuit : ἐκ τοῦ στρόφος ἡ στροφή, κατὰ τὸ χόλος χολή.",
+  "controle": "23/12/2026 : Texte exact ; lignes de Rome comptées entre les repères 40 et 50 de la marge. [Stallbaum, Od. II, p. 55 (PDF du Drive p. 61), image lue ; Austin–Olson, testimonia au v. 484 (« Eust. p. 1746. 45 »)]"
  },
  {
   "v": "484",
   "lemme": "στρόφος",
   "categorie": "testimonium",
-  "ref": "Eust. ad Il. 503.19–20",
+  "ref": "Eust. ad Il. 503.18–19",
   "urn": "",
-  "citation": "Ὥσπερ δὲ ὠνὴ καὶ ὦνος, βία βίος καὶ βιός, ὥρα ὧρος, βιοτή βίοτος, δίνη δῖνος, φθογγή φθόγγος, στροφή στρόφος παρὰ τῷ Κωμικῷ, οὕτω καὶ χολή",
+  "citation": "Ὥσπερ δὲ ὠνὴ καὶ ὦνος, βία βίος καὶ βιός, ὥρα ὦρος, βιοτή βίοτος, δίνη δῖνος, φθογγή φθόγγος, στροφή στρόφος παρὰ τῷ Κωμικῷ, οὕτω καὶ χολή",
   "traduction": "« de même que ὠνή et ὦνος…, στροφή et στρόφος chez le Comique, de même aussi χολή… »",
   "verifie": "scan",
   "verification": "van der Valk I, p. 797, l. 19–20 (PDF p. 961, pagination de Rome 503 en marge), image lue",
   "signale_par": "auteur (testimonia, T0214 : « Eustathius 503.20 ») ; Enger 1844, p. 90 (« 503. 19 »)",
   "pertinence": 2,
-  "remarque": "le renvoi de l'auteur, resté non contrôlé dans recherche/testimonia.md, est exact (ad Il. 4.513)."
+  "remarque": "le renvoi de l'auteur, resté non contrôlé dans recherche/testimonia.md, est exact (ad Il. 4.513).",
+  "controle": "23/12/2026 : 19–20 sont les lignes de van der Valk ; celles de Rome sont 503.18–19 (apparat des sources). Il imprime ὦρος, faute de l’autographe signalée en note (« debebat ὧρος »). [van der Valk I, p. 797, l. 19–20 (PDF p. 961), image lue, avec son apparat]"
  },
  {
   "v": "484",
@@ -3281,13 +3299,14 @@
   "categorie": "aristophane",
   "ref": "Ar. Pax 979–985",
   "urn": "urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:979",
-  "citation": "καὶ μὴ ποίει γ᾽ ἅπερ αἱ / μοιχευόμεναι δρῶσι γυναῖκες. / καὶ γὰρ ἐκεῖναι παρακλίνασαι / τῆς αὐλείας παρακύπτουσιν,",
+  "citation": "καὶ μὴ ποίει γ᾽ ἅπερ αἱ / μοιχευόμεναι δρῶσι γυναῖκες. / καὶ γὰρ ἐκεῖναι παρακλίνασαι / τῆς αὐλείας παρακύπτουσιν, / κἄν τις προσέχῃ τὸν νοῦν αὐταῖς / ἀναχωροῦσιν, / κᾆτ᾽ ἢν ἀπίῃ παρακύπτουσιν.",
   "traduction": "« et ne fais pas comme les femmes adultères : elles entrouvrent la porte de la cour et passent la tête… »",
   "verifie": "corpus",
   "verification": "p.py Ar. Pax 979 985",
   "signale_par": "Kassel–Austin ad Ar. fr. 266 (Pax 982)",
   "pertinence": 2,
-  "remarque": "la porte de la cour, lieu des manèges des épouses adultères."
+  "remarque": "la porte de la cour, lieu des manèges des épouses adultères.",
+  "controle": "23/12/2026 : La citation s’arrêtait au v. 982 : je la complète jusqu’à la fin de la comparaison. [.sources/corpus (TEI Perseus), texte lu à la référence]"
  },
  {
   "v": "487",
