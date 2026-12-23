@@ -147,7 +147,7 @@ sources (répertoire critique) — les erreurs d'attribution de Coulon sont conn
 
 ## 6. La traduction
 
-- Celle de l'auteur, alignée vers à vers ; révisée seulement là où le texte change.
+- Celle de Willems (1919), reprise pour l'essentiel et retouchée par l'auteur (il le dit dans ses Annexes de 2023 ; les liminaires le rappellent), alignée vers à vers ; révisée seulement là où le texte change.
 - Didascalies sobres, en italique, limitées à ce que le texte implique ou que la
   critique a établi (entrées, sorties, accessoires, machines), sans invention.
 
