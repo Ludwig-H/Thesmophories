@@ -4,6 +4,22 @@
 
 **Règle d'arbitrage appliquée** : seules les corrections **100 % factuelles, mécaniques et indiscutables** (sans atteinte à la voix, aux conjectures ni aux choix éditoriaux de l'auteur) ont été appliquées. **Tout point comportant le moindre doute** — ou intriqué avec l'argumentation, le style ou un choix d'édition de l'auteur — a été **laissé intact dans l'édition de travail** et consigné ci-dessous pour décision ultérieure.
 
+## Points nés de l'audit (23 décembre 2026)
+
+À trancher par l'auteur ; rien n'a été changé dans le texte. Pièces vues à la source.
+
+| v. | Texte imprimé | Difficulté | Issues possibles |
+|---|---|---|---|
+| 282 | περικαλλεῖ | La seule citation ancienne du vers a περικαλλῆ, comme R : Élien Denys α 113 (Photius α 1386), qui l'allègue pour enseigner le duel attique en -ῆ | garder et justifier, ou revenir à R |
+| 288 | εἰ δὲ μή, ἀλλὰ νῦν | une syllabe de trop, sauf synizèse | μἀλλά (Hall–Geldart), ou signaler la synizèse |
+| 289 | Χοιρίλ᾽ ἀνδρός μοι | Χοιρίλην ne s'élide pas | Χοιρίλην ἀνδρὸς τυχεῖν, sans μοι, scande |
+| 291 | καὶ πρὸς θυλάκιον νοῦν | θῡλάκιον : dactyle au 2ᵉ pied, exclu du trimètre. Hésychius a d'autre part πόσθων, dit d'un petit garçon (π 3097), ce que la critique nie | autre conjecture, ou retour à R entre croix |
+| 562 | κατώρυξέν ποτε— ἐξόλοιο | hiatus au changement d'interlocuteur | ποτ᾽— (Hall–Geldart) |
+| 772 | γένοιτ᾽ ἄν μοι πλάται | singulier de R avec un sujet pluriel, sans un mot de justification | γένοιντ᾽ (Grynaeus), ou une note |
+| 781 | τουτὶ τορῶ μοχθηρόν | le mètre s'y oppose : το- est bref, et la brève isolée est impossible en anapestes, alors que τὸ ῥῶ donne un parémiaque identique au v. 779 (`donnees/metrique/s11_776-784.md`, § 6.2). En sa faveur : le copiste paraît accentuer τ᾽ὁρῶ, probable (deux lecteurs) | défendre un colon non anapestique, ou revenir à τὸ ῥῶ |
+| 940 | commentaire : δῆσαι πρὸς σανίδι, « interroger dans la prison » (Hésychius δ 926) | le lemme est une correction de Schmidt, faite d'après notre vers (H : προσάνοδ(ον)) : l'argument est circulaire. Photius (σ 68) et la scholie joignent « lier » à la planche du supplice | reprendre l'article sans cette preuve |
+| 1041 | ψεφαυγοῦς | la glose alléguée (Hésychius ψ 135) est, d'après le lexique de Cyrille, une variante du *Troïlos* de Sophocle, fr. 624a Radt (Naoumides 1968) | garder comme conjecture, en le disant |
+
 ## Bilan synthétique
 
 - **Total des dossiers / sous-dossiers arbitrés** : **74**
