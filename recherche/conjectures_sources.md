@@ -587,8 +587,8 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
   d'Aristophane », *Dodone* 19.2 (1990), p. 9-29 (Drive, copie locale :
   `.sources/drive/fichiers/Grec/Aristophane/1. Observations critiques sur les Thesmophories d’ Aristophane.pdf`) ;
   compte rendu de Sommerstein 1994, *CR* 45 (1995), p. 431-432 ; « Seven cruces in Aristophanes (*Acharnians*
-  and *Thesmophoriazusae*) », *QUCC* n. s. 72 (2002), p. 73-76 ; Austin–Olson 2004 (E52) ; « A baker's dozen :
-  *Thesm.* 12, *Clouds* 1 », *Hyperboreus* 16-17 (2010-2011), p. 264-270.
+  and *Thesmophoriazusae*) », *QUCC* n. s. 72 (2002), p. 73-76 ; Austin–Olson 2004 (E52) ; « A Baker's Dozen :
+  *Thesm.* × 12, *Clouds* × 1 », *Hyperboreus* 16-17 (2010-2011), p. 264-270 (douze notes sur la pièce).
 - Austin 1987 est la source des leçons inédites des humanistes (Biset, Ellebodius, Casaubon, Faber,
   Bentley, Daubuz) : voir § 2-3. Apparat de l'auteur : 14 mentions (« Austin ») + 2 (« Olson »).
 

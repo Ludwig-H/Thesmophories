@@ -110,10 +110,10 @@ Oxford, 2007 ; Coulon = V. Coulon, H. van Daele, *Aristophane*, t. IV, Paris, CU
   début du fascicule inutilisable, article lisible) ; libre : DOI 10.26268/heal.uoi.5411. [lu]
 - **Austin 2002** — C. Austin, « Seven *cruces* in Aristophanes (*Acharnians* and *Thesmophoriazusae*) »,
   *QUCC* n.s. 72.3 (2002), p. 73-76. *Vers* : [à relever]. *Accès* : DOI 10.2307/20546745. [méta] [A]
-- **Austin 2011** — C. Austin, « A baker's dozen: *Thesm.* 12, *Clouds* 1 », dans N. Almazova, O. Budaragina,
+- **Austin 2011** — C. Austin, « A Baker's Dozen: *Thesm.* × 12, *Clouds* × 1 », dans N. Almazova, O. Budaragina,
   S. Egorova *et al.* (éd.), *Variante loquella. Alexandro Gavrilov septuagenario*, Saint-Pétersbourg, 2011
-  (= *Hyperboreus* 16-17, 2010-2011), p. 264-270. Note sur le v. 12, que Wilson supprime après van Herwerden.
-  *Vers* : 12. *Accès* : — [A]
+  (= *Hyperboreus* 16-17, 2010-2011), p. 264-270. Douze notes sur la pièce, qui répondent à Kassel 2005 et reviennent sur plusieurs choix d'AO.
+  *Vers* : 2, 182, 217, 305-309, 325, 326, 354, 398, 812, 981-982, 1004, 1088. *Accès* : libre (bop.unibe.ch/Hyperboreus) [A]
 - **Gannon 1982-1988** — J. F. Gannon, *Thesmophoriazusae restitutae. An Essay in Annotation and
   Interpretation*, thèse, Yale University, 1982 [P] ; *Aristophanes' Thesmophoriazusae. Commentary* et
   *Text*, Bryn Mawr, 1987-1988 (Bryn Mawr Greek Commentaries) [P] [lu : cités par Austin 1990, p. 9 n. 3] ;
@@ -352,7 +352,7 @@ sont déjà téléchargés par d'autres chantiers.
   10.1017/S0009838800009563. [méta] [S]
 - **Medaglia 1982-1996** — S. M. Medaglia, « Note sui testi comici », *Bollettino dei Classici* s. III, 3
   (1982), p. 154-164 (S. : p. 154-159) ; « Postilla », *ibid.* 4 (1983), p. 137 ; « Nuova postilla », *ibid.*
-  17 (1996), p. 96-100. Lecture de PSI 1194 qui résout la crux du v. 242 (« definitively solved », S.) ;
+  17 (1996), p. 96-100, avec L. Russo. Lecture de PSI 1194 qui résout la crux du v. 242 (« definitively solved », S.) ;
   approuvée par Austin 1984. *Vers* : 242. [P] [S] — avec M. Manfredi, *ibid.* 4 (1983), p. 137 [P].
 - **Seager 1983** — R. Seager, « Aristophanes *Thes.* 493-496 and the Comic Possibilities of Garlic »,
   *Philologus* 127 (1983), p. 139-142. *Vers* : 493-496. [P]
@@ -380,7 +380,7 @@ sont déjà téléchargés par d'autres chantiers.
 - **Ciriello–Imperio 1991** — S. Ciriello, O. Imperio, « Nota ad Aristofane, *Tesmoforiazuse* 57b-62 », *AFLB*
   34 (1991), p. 89-93. *Vers* : 57-62. [P]
 - **Mureddu 1992** — P. Mureddu, « La "incomunicabilità" gorgiana in una parodia di Aristofane ? Nota a
-  *Thesm.* 5, 21 », *Lexis* 9-10 (1992), p. 1-6. *Vers* : 5, 21. [P]
+  *Thesm.* 5, 21 », *Lexis* 9-10 (1992), p. 1-6 (P.) ou 115-120 (Holzberg 2024) [à trancher sur la revue]. *Vers* : 5, 21. [P]
 - **Prato 1993-1999** — C. Prato, « Note al testo delle *Tesmoforiazuse* », dans R. Pretagostini (éd.),
   *Tradizione e innovazione nella cultura greca da Omero all'età ellenistica. Scritti in onore di B. Gentili*,
   t. II, Rome, 1993, p. 695-701 [P] ; « La cosiddetta "versione lirica" dell'ἀρά nelle *Tesmoforiazuse*
@@ -388,7 +388,7 @@ sont déjà téléchargés par d'autres chantiers.
   G. Comotti*, Pise-Rome, 1995, p. 277-285 [P] ; « Annotazioni linguistiche e filologiche al testo delle
   *Tesmoforiazuse* », *Rudiae* 9 (1997), p. 223-227 (221-228 selon OpenAlex) [P] [méta] ; « Note critiche ed
   esegetiche al testo delle *Tesmoforiazuse* », *QUCC* n.s. 58 (1998), p. 69-74, DOI 10.2307/20546529 [méta] ;
-  « Note esegetico-testuali alle *Tesmoforiazuse* di Aristofane », *RCCM* 39 (1998), p. 269-273 [P] ;
+  « Note esegetico-testuali alle *Tesmoforiazuse* di Aristofane », *RCCM* 40 (1998), p. 269-273 [P] ;
   « Osservazioni linguistiche e filologiche sul testo delle *Tesmoforiazuse* », dans *Per Carlo Corbato.
   Scritti di filologia greca e latina*, Pise, 1999, p. 73-79 [P]. Notes préparatoires à l'édition de 2001.
   *Vers* : 352-371 [autres à relever].
@@ -432,9 +432,8 @@ sont déjà téléchargés par d'autres chantiers.
   Aristofane », *RFIC* 138 (2010), p. 34-62 ; *Scene finali di Aristofane. Cavalieri, Nuvole, Tesmoforiazuse*
   (Prosopa 7), Lecce, 2013 (c. r. F. Montana, *RFIC* 143, 2015, p. 500-504 ; E. Solimando, *Maia* 67, 2015,
   p. 205-209). *Vers* : 1160-1231. [méta]
-- **Boccaccini 2012** — C. Boccaccini, « Il training attoriale del parente. A proposito di Ar. *Thesm.* 624s. »,
-  *Annali online di Lettere* (Università di Ferrara) 4 [année et pagination à vérifier ; p. 155 sqq. selon
-  OpenAlex], 8 p. : partage des
+- **Boccaccini 2009** — C. Boccaccini, « Il training attoriale del parente. A proposito di Ar. *Thesm.* 624s. »,
+  *Annali online di Lettere* (Università di Ferrara) 4, 2 (2009), p. 155-162 : partage des
   répliques des vv. 624-625 selon Wilson ; le Parent prend conscience de son rôle d'acteur. *Vers* : 624-625.
   *Accès* : `W/Boccaccini_2012_Thesm_624.pdf` ; DOI 10.15160/1826-803X/199. [lu]
 - **Capra 2013** — A. Capra, « La bimba senza bambola e l'enigma bizantino dell'otre (Aristofane,
@@ -534,7 +533,7 @@ sont déjà téléchargés par d'autres chantiers.
   *BICS* 9 (1962), p. 27-42, DOI 10.1111/j.2041-5370.1962.tb00694.x [méta] ; « Some Questions of Attribution in
   Aristophanes », *Hermes* 95 (1967), p. 53-71 (« XLV » chez P., sans doute pour XCV) [P] [tomaison à vérifier].
 - **Austin 1971-1974** (rôle de la coryphée), **Notsu 1995** (vv. 295-382), **Melandri 2004** (vv. 276-279),
-  **Boccaccini 2012** (vv. 624-625) : voir § 1.1 et 1.3.
+  **Boccaccini 2009** (vv. 624-625) : voir § 1.1 et 1.3.
 - **Thiercy 1992** — P. Thiercy, « Problèmes de distribution et d'attribution des répliques chez Aristophane »,
   *Pallas* 38 (1992), p. 289-300 : méthode (paragraphoi, sigles, logique dramatique). *Accès* : `AR/Problèmes de distribution et d'attribution des répliques chez Aristophane.pdf`. [lu, d'après `recherche/drive_ressources.md`]
 - **Wilson 2007** — l'apparat exclut volontairement les attributions des manuscrits : « Ratio et res ipsa » doivent
@@ -834,7 +833,7 @@ sont déjà téléchargés par d'autres chantiers.
 
 - **Scodel 1980** — R. Scodel, *The Trojan Trilogy of Euripides* (Hypomnemata 60), Göttingen, 1980 : reconstruction
   du *Palamède* (415), dont la scène des rames s'inspire. [AO]
-- Pas d'étude propre à la scène repérée ; voir Rau 1967 et les commentaires (AO, S., P.).
+- Bianchi 1987 et Egea Sánchez 2022 (`bibliographie_recente.md`, § 4 bis) ; voir aussi Rau 1967 et les commentaires (AO, S., P.).
 
 *Mélanippe, Phèdre, Sthénébée : le procès d'Euripide (vv. 383-432, 466-519, 545-548) et la parabase*
 
@@ -942,8 +941,8 @@ sont déjà téléchargés par d'autres chantiers.
   la mise d'Agathon (vv. 136-145, 159-163) imite l'iconographie d'Anacréon. [AO] [P ; vers à vérifier]
 - **West 1992** — M. L. West, article de *ZPE* 92 (1992), p. 47-50 [titre à vérifier] : parallèles hymniques
   d'époque impériale (Mésomède) à la prière du serviteur d'Agathon (vv. 43-50), d'après S. *Vers* : 43-50. [S]
-- **Pretagostini 1977** — R. Pretagostini, « L'omosessualità di Agatone nelle *Tesmoforiazuse* di Aristofane e la
-  figura del κελητίζειν (v. 153) », dans *ΜΟΥΣΑ. Scritti in onore di G. Morelli*, Bologne, 1977, p. 117-122. *Vers* :
+- **Pretagostini 1997** — R. Pretagostini, « L'omosessualità di Agatone nelle *Tesmoforiazuse* di Aristofane e la
+  figura del κελητίζειν (v. 153) », dans *ΜΟΥΣΑ. Scritti in onore di G. Morelli*, Bologne, 1997, p. 117-122. *Vers* :
   153. [P]
 - **Muecke 1982a** — F. Muecke, « A Portrait of the Artist as a Young Woman », *CQ* n.s. 32 (1982), p. 41-55 :
   la théorie de la mimèsis d'Agathon (vv. 146-172) et son costume. DOI 10.1017/S0009838800022783. [méta] [AO] [S]
@@ -1004,7 +1003,7 @@ sont déjà téléchargés par d'autres chantiers.
 
 *Clisthène (vv. 571-654)*
 
-- Pas d'étude spécifique repérée : voir Olson 1992 (noms, p. 316-318, cité par S. au v. 574) et Kanavou 2010
+- Cuniberti 2014 (`bibliographie_recente.md`, § 4 quater) ; voir aussi Olson 1992 (noms, p. 316-318, cité par S. au v. 574) et Kanavou 2010
   (§ 1.4), Taaffe 1993 (§ 2.1), Kilmer 1982 (ci-dessous) ; pour le v. 605 (Kléonymos), **Storey 1989** —
   I. C. Storey, « The "Blameless Shield" of Kleonymos », *RhM* 132 (1989), p. 247-261 : contre l'interprétation
   littérale des plaisanteries sur le bouclier jeté. *Accès* : `.sources/drive/fichiers/thesm v 605 Cleonyme Storey.pdf` ; libre (RhM, Cologne). [lu, début]
@@ -1122,7 +1121,7 @@ sont déjà téléchargés par d'autres chantiers.
   2008). [P]
 - **Hansen 1976**, **Russo 1962/1994** : § 2.1 ; **Residori 1979** (notes scéniques), **Seager 1981**
   (vv. 754-757) : § 1.3.
-- **Dane 1984**, **AO** p. lxviii-lxx, **Storey 2006**, **Olson 2006** (nombre d'acteurs), **Boccaccini 2012**
+- **Dane 1984**, **AO** p. lxviii-lxx, **Storey 2006**, **Olson 2006** (nombre d'acteurs), **Boccaccini 2009**
   (vv. 624-625) : § 1.1, 1.3, 1.4.
 - **Newiger 1989** — H.-J. Newiger, « Ekkyklema e mechané nella messa in scena del dramma greco », *Dioniso* 59
   (1989), p. 173-185 (l'eccyclème d'Agathon, vv. 95-96, 265 ; cf. Germain 2023, annexe III). [P]
@@ -1322,12 +1321,12 @@ de ces conjectures est à chercher parmi les notices ci-dessus (Austin 1987, 199
 - **vv. 1-2** : *interprétation* : Clements 2009, χελιδών, étoile du petit matin
 - **vv. 1-24** : *interprétation* : Mauduit–Saetta Cottone 2014
 - **vv. 1-294** : Gordziejew 1937 — *interprétation* : Clements 2014
-- **v. 2** : Austin 1987, p. 69 ; Austin 1990, ἀλοῶν, p. 11 ; Maas 1913, ἀλύων
+- **v. 2** : Austin 2011 ; Austin 1987, p. 69 ; Austin 1990, ἀλοῶν, p. 11 ; Maas 1913, ἀλύων
 - **v. 5** : Mauduit–Saetta Cottone 2014, ὅσ' de M contre ὅς de R ; Mureddu 1992 — *apparat de Wilson* : Sommerstein, ὅς γ'
 - **vv. 8-10** : Ritschl 1862
 - **v. 11** : Austin 1987, p. 70
 - **vv. 11-18** : Dover 1977, variantes d'auteur
-- **v. 12** : Austin 2011 ; Liberman 2008, suppression d'après van Herwerden, adoptée par Wilson
+- **v. 12** : Liberman 2008, suppression d'après van Herwerden, adoptée par Wilson
 - **vv. 16-18** : Willems 1908
 - **v. 18** : Anonyme 1863 ; Austin 1987, p. 70 ; Kamerbeek 1967 ; Ritschl 1862
 - **v. 21** : Mureddu 1992 ; Willems 1908
@@ -1390,7 +1389,7 @@ de ces conjectures est à chercher parmi les notices ci-dessus (Austin 1987, 199
 - **v. 148** : Austin 1974 ; Austin 1987, p. 74 ; Sansone 1987 ; Viketos 1989
 - **vv. 149-150** : *interprétation* : Muecke 1982a, théorie de la mimèsis
 - **v. 149** : Coulon 1934a, ἃ χρῇς ποεῖν
-- **v. 153** : *interprétation* : Pretagostini 1977, κελητίζειν
+- **v. 153** : *interprétation* : Pretagostini 1997, κελητίζειν
 - **vv. 154-155** : Stepantsov 2022
 - **v. 158** : Austin 1990
 - **v. 159** : Austin 1987, p. 75
@@ -1402,7 +1401,7 @@ de ces conjectures est à chercher parmi les notices ci-dessus (Austin 1987, 199
 - **v. 200** : *interprétation* : Milne–von Bothmer 1953, καταπύγων
 - **v. 204** : Austin 1987, p. 75
 - **vv. 209-210** : Austin 1990
-- **v. 217** : Austin 1987, p. 75 ; Coulon 1953 ; Willems 1908
+- **v. 217** : Austin 2011 ; Austin 1987, p. 75 ; Coulon 1953 ; Willems 1908
 - **v. 219** : Austin 1987, p. 75
 - **v. 223** : Austin 1987, p. 75
 - **v. 230** : Austin 1987, p. 76 ; Willems 1908
@@ -1437,9 +1436,9 @@ de ces conjectures est à chercher parmi les notices ci-dessus (Austin 1987, 199
 - **v. 307** : Austin 1987, p. 76
 - **v. 314** : Olson 1995, R défendu
 - **v. 324** : *apparat de Wilson* : Wilamowitz, ἰχθυόεντα
-- **v. 325** : Austin 1987, p. 77
+- **v. 325** : Austin 2011 ; Austin 1987, p. 77
 - **vv. 325-326** : Austin 1990
-- **v. 326** : *apparat de Wilson* : Austin, ὀρίπλαγκτοι
+- **v. 326** : Austin 2011 ; *apparat de Wilson* : Austin, ὀρίπλαγκτοι
 - **v. 337** : Austin 1987, p. 77
 - **vv. 339-340** : *interprétation* : Gardner 1989, enfants supposés
 - **v. 344** : Austin 1987, p. 77
@@ -1448,7 +1447,7 @@ de ces conjectures est à chercher parmi les notices ci-dessus (Austin 1987, 199
 - **v. 352** : Austin 1987, p. 77
 - **vv. 352-354** : Willems 1908
 - **vv. 352-371** : Prato 1993-1999
-- **v. 354** : *apparat de Wilson* : Willems, ἀποτελεῖσθαι
+- **v. 354** : Austin 2011 ; *apparat de Wilson* : Willems, ἀποτελεῖσθαι
 - **vv. 356-367** : *interprétation* : Macía Aparicio 2002, date
 - **v. 357** : Austin 1987, p. 77
 - **v. 365** : Austin 1987, p. 77
@@ -1508,7 +1507,7 @@ de ces conjectures est à chercher parmi les notices ci-dessus (Austin 1987, 199
 - **vv. 601-605** : Maas 1913, transposition du v. 604 avant 603
 - **v. 604** : *apparat de Wilson* : Maas, ζητητέον τἄρ' ἐστί; transposition ; Wilson, transposition
 - **v. 605** : *interprétation* : Storey 1989, Kléonymos
-- **vv. 624-625** : Boccaccini 2012
+- **vv. 624-625** : Boccaccini 2009
 - **v. 632** : Austin 1987, p. 80 — *apparat de Wilson* : Austin, τρίτον δὲ τί;
 - **v. 638** : Degani 1996 — *apparat de Wilson* : Degani, attribution
 - **v. 642** : *apparat de Wilson* : van Leeuwen, νυνδὴ δὲ
@@ -1633,7 +1632,7 @@ de ces conjectures est à chercher parmi les notices ci-dessus (Austin 1987, 199
 - **v. 1070** : Austin 1987, p. 85
 - **v. 1085** : *apparat de Wilson* : Coulon, τί bis
 - **v. 1086** : Austin 1987, p. 85
-- **v. 1088** : *apparat de Wilson* : Austin, κλαῦσ' ἔτι ; Rogers, κλαύσαι
+- **v. 1088** : Austin 2011 ; *apparat de Wilson* : Austin, κλαῦσ' ἔτι ; Rogers, κλαύσαι
 - **v. 1101** : Austin 1987, p. 85
 - **v. 1109** : *apparat de Wilson* : Kaibel, λαλῆς
 - **v. 1114** : Austin 1987, p. 86 ; Olson 1995 — *apparat de Wilson* : Sommerstein, σῦκο
@@ -1682,7 +1681,7 @@ anciennes (`ED/`, `ME/`) sont décrites dans `recherche/drive_ressources.md` et 
 | `Lech_2024_Aigis_cr_Austin-Olson.pdf` | Lech 2005 (c. r. AO, mis en ligne en 2024) | 112 Kio | tidsskrift.dk |
 | `Stepantsov_2022_StudLitt7_vv134-140.pdf` | Stepantsov 2022 | 239 Kio | doi.org |
 | `Stepantsov_2024_Izvestija83_proverbe_debut.pdf` | Stepantsov 2024 | 151 Kio | journals.rcsi.science |
-| `Boccaccini_2012_Thesm_624.pdf` | Boccaccini 2012 | 1316 Kio | annali.unife.it |
+| `Boccaccini_2012_Thesm_624.pdf` | Boccaccini 2009 | 1316 Kio | annali.unife.it |
 | `Abramovich_2026_IELCP30_schol_v80.pdf` | Abramovich 2026 | 630 Kio | doi.org |
 | `DiVirgilio_2026_docmio_Thesm.pdf` | Di Virgilio 2026 (volume entier) | 1999 Kio | press.uniurb.it |
 | `Scharffenberger_2025_didaskalia_846-1159.html` | Scharffenberger 2024 (page HTML) | 45 Kio | doi.org |
@@ -1774,7 +1773,7 @@ Accès libres toujours non récupérés :
   de S., *JHS* 116, 1996) n'a été repérée dans les bibliographies d'AO, de S. et de P., dans OpenAlex ni dans
   Crossref ; leurs conjectures éventuelles sont à chercher dans l'apparat de Wilson (aucune occurrence de leurs noms
   dans le répertoire critique du dépôt) et dans *Aristophanea*. J. Gibert a relu l'introduction et le commentaire
-  d'AO (AO, p. x) ; aucune étude de lui sur la pièce n'a été trouvée. P. Sfyroeras : seulement l'article sur
+  d'AO (AO, p. x) ; il a étudié la parodie de l'*Andromède* dans *ICS* 24-25 (1999-2000), p. 75-91 (`bibliographie_recente.md`, § 4 bis). P. Sfyroeras : seulement l'article sur
   l'*Andromède* dans les *Grenouilles* (§ 2.4).
 
 *Travaux de l'auteur de la présente édition*
