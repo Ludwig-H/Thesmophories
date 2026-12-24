@@ -1,50 +1,50 @@
 [
  {
-  "v": "554",
-  "lemme": "ᾔδησθ᾽",
-  "categorie": "testimonium",
-  "ref": "Et. Gen. (A) s.v. ᾔδεισθα (= Orus fr. B 77 Alpers)",
-  "signale_par": "testimonia de l'auteur (554) ; Austin–Olson 2004 (testimonia)",
-  "raison": "Etymologicum Genuinum et édition d'Orus (Alpers) absents du corpus local ; seul l'abrégé de l'EM (420.9) a été contrôlé sur l'image"
- },
- {
-  "v": "554",
-  "lemme": "ᾔδησθ᾽",
-  "categorie": "comiques",
-  "ref": "Eup. fr. 454 K.-A.",
-  "signale_par": "Austin–Olson 2004 (n. 554) ; Hansen, Moeris (testimonia de η 1)",
-  "raison": "fragment sans texte propre (simple attestation de la forme ᾔδησθα chez Eupolis, d'après EM 420.9 et Hdn.) ; PCG V non contrôlé"
- },
- {
-  "v": "554",
-  "lemme": "ἐξέχεας",
-  "categorie": "aristophane",
-  "ref": "Ar. Thesm. 1041 (« with n. » chez Austin–Olson)",
-  "signale_par": "Austin–Olson 2004 (n. 554)",
-  "raison": "le v. 1041 du texte local (γόον †φεύγουσαν†) ne contient pas l'image ; renvoi à une leçon ou conjecture non identifiée"
- },
- {
-  "v": "558",
-  "lemme": "ταῖς μαστροποῖς",
-  "categorie": "poetes",
-  "ref": "Herod. 1 (titre : Προκυκλὶς ἢ μαστροπός)",
-  "signale_par": "Austin–Olson 2004 (n. 558) ; van Leeuwen 1904, p. 73 n. 4 (Herod. Mimiamb. I tit.)",
-  "raison": "texte d'Hérondas non disponible dans le corpus local sous une forme fiable (titre non contrôlé)"
- },
- {
-  "v": "558",
-  "lemme": "ταῖς μαστροποῖς",
-  "categorie": "comiques",
-  "ref": "Theophil. fr. 11.4 K.-A.",
-  "signale_par": "Austin–Olson 2004 (n. 558) ; van Leeuwen 1904, p. 73 n. 4 (Theophil. 11,4)",
-  "raison": "fragment non retrouvé dans le corpus local (PCG VII non contrôlé)"
- },
- {
   "v": "560",
   "lemme": "κατεσπόδησεν",
   "categorie": "poetes",
   "ref": "[Archil.] fr. 328.6 W.",
   "signale_par": "Austin–Olson 2004 (n. 560)",
   "raison": "fragment non retrouvé dans le corpus local (IEG non disponible)"
+ },
+ {
+  "v": "557",
+  "lemme": "ἐπιτριβείης",
+  "categorie": "comiques",
+  "ref": "Com. adesp. fr. 1112.51 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 556-7 : ἐπιτριβ[είης)",
+  "raison": "PCG VIII (Adespota) absent du corpus et du Drive"
+ },
+ {
+  "v": "559",
+  "lemme": "τάλαιν᾽ ἐγώ",
+  "categorie": "comiques",
+  "ref": "Men. Dysc. 189",
+  "signale_par": "Austin–Olson 2004 (n. 559)",
+  "raison": "texte du Dyscolos absent du corpus local (papyrus publié en 1958, postérieur à l'édition d'Allinson)"
+ },
+ {
+  "v": "561",
+  "lemme": "φαρμάκοις … ἔμηνεν",
+  "categorie": "scholies",
+  "ref": "Σ D. 19.281",
+  "signale_par": "Sommerstein 1994 (n. 561)",
+  "raison": "scholies de Démosthène absentes du corpus ; exemplaires d'archive.org à l'OCR grec illisible, passage non retrouvé sur l'image"
+ },
+ {
+  "v": "561",
+  "lemme": "φαρμάκοις … ἔμηνεν",
+  "categorie": "scholies",
+  "ref": "Σ Theoc. 2.70 (p. 270 Wendel, d'après Prato)",
+  "signale_par": "Prato 2001, p. 257",
+  "raison": "passage non retrouvé dans l'OCR de Wendel"
+ },
+ {
+  "v": "565",
+  "lemme": "θυγάτριον",
+  "categorie": "comiques",
+  "ref": "Men. Dysc. 19 ; com. adesp. fr. 1008.19 K.-A.",
+  "signale_par": "Austin–Olson 2004 (n. 564-5)",
+  "raison": "texte du Dyscolos et PCG VIII absents du corpus et du Drive"
  }
 ]

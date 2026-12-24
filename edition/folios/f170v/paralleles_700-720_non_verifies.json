@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "v": "702",
+  "lemme": "ὡς ἅπαντ᾽ ἄρ᾽ ἐστὶ τόλμης †πλέα† κἀναισχυντίας",
+  "categorie": "prose",
+  "ref": "Synes. Prov. 2 (p. 116 A Petau) : πάντα πανταχοῦ πάντων κακῶν ἔμπλεα ἦν",
+  "signale_par": "Blaydes 1880 (p. 205)",
+  "raison": "Synésios absent du corpus, du Drive et des scans ; citation connue par Blaydes seul"
+ },
+ {
+  "v": "704",
+  "lemme": "ἐξαρήξω (ἐξαράξω Bentley)",
+  "categorie": "prose",
+  "ref": "Dion. Hal. Ant. Rom., « p. 38. 44 »",
+  "signale_par": "Reiske, ap. Blaydes 1880 (p. 205)",
+  "raison": "renvoi à la page d'une édition ancienne, sans livre ni chapitre : passage non identifié"
+ },
+ {
+  "v": "715–716",
+  "lemme": "θεῶν / ἀθανάτων",
+  "categorie": "poetes",
+  "ref": "Tyrt. fr. 19.10 West",
+  "signale_par": "Austin–Olson 2004 (n. 715–16)",
+  "raison": "fragment de papyrus postérieur à Bergk ; édition de West absente du corpus et du Drive"
+ }
+]

@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "v": "620",
+  "ref": "Men. Mis. 54",
+  "citation": "τὸν δεῖνα",
+  "raison": "Misoumenos : pas d'édition disponible (Perseus, Drive, Wikisource).",
+  "signale_par": "Austin–Olson 2004"
+ },
+ {
+  "v": "622",
+  "ref": "Jo. Chrys. Hom. 4 in 1 Cor. (30c)",
+  "citation": "ὁ δεῖνα καὶ ὁ δεῖνα τὴν δεῖνα γαμείτωσαν",
+  "raison": "Cité par Rogers 1904, ad 620 ; texte de Chrysostome absent du corpus.",
+  "signale_par": "Rogers 1904"
+ },
+ {
+  "v": "624",
+  "ref": "Them. Or. 13, 174b",
+  "citation": "ὅσαι ἡμέραι καὶ ὅσαι ὧραι",
+  "raison": "Discours de Thémistius absents du corpus (seules les paraphrases d'Aristote y sont).",
+  "signale_par": "Blaydes 1880"
+ },
+ {
+  "v": "624",
+  "ref": "Ach. Tat. Isag. p. 96",
+  "citation": "ὁσημέραι καὶ ὧραι",
+  "raison": "Commentaire d'Achille à Aratos absent du corpus ; édition à laquelle renvoie Blaydes à identifier.",
+  "signale_par": "Blaydes 1880"
+ },
+ {
+  "v": "626",
+  "ref": "Posidipp. 16.4 A.-B.",
+  "citation": "τὸν λίθον εἰς χρυσέας οὐκ ἄγομεν βασάνους",
+  "raison": "Texte donné par Austin–Olson 2004, ad 626 ; édition Austin–Bastianini non disponible.",
+  "signale_par": "Austin–Olson 2004"
+ },
+ {
+  "v": "628",
+  "ref": "Men. Dysk. 821",
+  "citation": "ἐπακούω « entendre par surprise »",
+  "raison": "Le texte grec de Wikisource (édition de base inconnue) ne porte pas ce verbe ; édition critique non disponible.",
+  "signale_par": "Austin–Olson 2004"
+ },
+ {
+  "v": "633",
+  "ref": "Adesp. com. fr. 1088.3 et *133 K.-A.",
+  "citation": "ἀμίς",
+  "raison": "PCG VIII non disponible dans les sources.",
+  "signale_par": "Austin–Olson 2004 ; PCG III 2 (ad Ar. fr. 280, d'après CGFP 231.3)"
+ },
+ {
+  "v": "633",
+  "ref": "SEG XII 212",
+  "citation": "Ξένυλλα (inscription attique du IVe s. av. J.-C.)",
+  "raison": "SEG non disponible ; seule attestation du nom en Attique selon Austin–Olson.",
+  "signale_par": "Austin–Olson 2004"
+ }
+]

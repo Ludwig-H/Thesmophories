@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "v": "594",
+  "lemme": "ὦ πολυτιμήτω θεώ (exclamation d'homme)",
+  "ref": "Men. Asp. 408 (ὦ πολυτίμητοι θεοί)",
+  "signale_par": "Austin–Olson 2004 (ad 594)",
+  "raison": "texte de l'Aspis absent du corpus local (P. Bodm. 26 et PSI 2.126 figurent dans DCLP sans leur texte), du Drive et du Loeb d'Allinson (1921) ; à contrôler dans Arnott ou Sandbach"
+ },
+ {
+  "v": "605",
+  "lemme": "Κλεωνύμου γυνή (Cléonyme)",
+  "ref": "Com. adesp. fr. 1151.5 K.-A.",
+  "signale_par": "Sommerstein 1994 (ad 605)",
+  "raison": "PCG VIII (adespota) absent du Drive ; aucun papyrus correspondant dans les données DCLP locales"
+ }
+]

@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "v": "672",
+  "lemme": "φανερῶς",
+  "categorie": "comiques",
+  "ref": "Men. Heros 69",
+  "signale_par": "Austin–Olson 2004 (n. 672)",
+  "raison": "édition de Sandbach absente ; le Loeb d'Allinson (1921, p. 300) ne donne φανερῶς νὴ Δί᾽, ὦ γύναι que dans l'apparat (conjecture) et numérote autrement"
+ },
+ {
+  "v": "672",
+  "lemme": "φανερῶς",
+  "categorie": "comiques",
+  "ref": "Men. Mis. 572",
+  "signale_par": "Austin–Olson 2004 (n. 672)",
+  "raison": "Misoumenos : pas d'édition disponible (Perseus, Drive, Wikisource)"
+ },
+ {
+  "v": "675",
+  "lemme": "†δικαίως τ᾽ ἐφέποντας†",
+  "categorie": "poetes",
+  "ref": "Aristonous 1.47 (péan à Apollon)",
+  "citation": "σῴζων ἐφέποις ἡμᾶς",
+  "signale_par": "LSJ s.v. ἐφέπω (« Aristonous 1.47 »)",
+  "raison": "texte absent du corpus local ; lu seulement dans LSJ"
+ }
+]

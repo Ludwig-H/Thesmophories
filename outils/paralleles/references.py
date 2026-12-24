@@ -45,7 +45,12 @@ ORDRE_AUTEURS['comiques'] += ['Susar.', '[Epich.]', 'Henioch.', 'Nicopho', 'Amph
 ORDRE_AUTEURS['tragiques'] += ['Achae.', 'Dicaeog.', 'Ion Trag.', 'Chaerem.', 'Theodect.', 'Moschio', 'Sosith.', 'Lycophr. Trag.', 'Neophr.', 'Aristarch. Trag.', 'Astyd.']
 ORDRE_AUTEURS['poetes'] += ['Demod.', 'Praxill.', 'Corinn.', '[Opp.]', 'Opp.', 'Arat.', 'D.P.', 'Man.', 'Musae.', 'Coluth.', 'Tryph.', 'Lucr.', 'Phaedr.', 'Stat.', 'Sil.', 'V.Fl.', 'Auson.', 'Claud.', 'Phocyl.', '[Phoc.]', 'Mimn.', 'Callin.', 'Stesich.', 'Telest.', 'Melanipp.', 'Orph.', 'Emp.']
 ORDRE_AUTEURS['prose'] += ['Alcim.', 'Satyr.', 'App.', 'Plin.', 'Val. Max.', 'Numen.', 'Iamb.', 'Plot.', 'Petron.', 'Vit.', 'Acta Thom.', 'Athenag.', 'Act.Ap.', 'Ep.Philem.', 'Aen. Tact.', 'Aen.Tact.', 'Hermipp. Hist.', 'Varro', 'Colum.', 'Apul.', 'Macr.', 'Serv.', 'Suet.', 'Vitr.', 'Diocl.', 'Dsc.', 'Aret.', 'Sor.', 'Ruf.', 'Aët.', 'Paul.Aeg.', 'Polyaen.', 'Onos.', 'Just. Epit.', 'Nep.', 'Curt.', 'Hyg.', 'Ant. Lib.', 'Conon', 'Parth.', 'Charito', 'X.Eph.', 'P.Oxy.', 'P.Cair.', 'Phld.', 'Demetr. Eloc.', 'Them.', 'Him.', 'Chor.', 'Aen.Gaz.', 'Procl.', 'Hierocl.', 'Simp.', 'Olymp.', 'Hecat.', 'Hellanic.', 'Pherecyd.', 'Philoch.', 'Ctes.', 'Critias']
-ORDRE_AUTEURS['testimonium'] += ['Hdn.', 'St.Byz.', 'Harp.', 'Ath.', 'Stob.', 'Plu.', 'Clem.Al.', 'Et. Gen.', 'Et. Gud.', 'Antiatt.', 'Ammon.', 'Priscian.']
+ORDRE_AUTEURS['comiques'] += ['Dioxipp.', 'Canthar.', 'Epig.', '[Alex.]', '[Philem.]', '[Diph.]', 'Pompon.']
+ORDRE_AUTEURS['poetes'] += ['Timocr.', 'Aristeas,', 'Aristeas', 'Bacchyl.', 'PMG', 'Lycophronid.', '[Theoc.]', '[Mosch.]', 'Antip. Thess.', 'Marc. Arg.', 'Anth. Pl.', 'Paul. Sil.', '[Men.]', 'Pamphil. Sic.', '[Pythag.]', 'Priap.']
+ORDRE_AUTEURS['tragiques'] += ['Agathon,', 'Agathon', '[Greg. Naz.]']
+ORDRE_AUTEURS['prose'] += ['[Andoc.]', '[Xen.]', '[Aeschin.]', 'Demad.', '[Sosiad.]', 'Aesop.', 'Teles', 'Chrysipp.', 'Philo,', 'J.', 'NT', 'Muson.', 'Theon Sm.', '[Alex.Aphr.]', '[Aristid.]', 'Callistr.', 'Plotin.', 'Firm. Mat.']
+ORDRE_AUTEURS['lexicographes'] += ['Anecd. Bekk.', 'An.Par.']
+ORDRE_AUTEURS['testimonium'] += ['Epim. Hom.', 'Hdn.', 'St.Byz.', 'Harp.', 'Ath.', 'Stob.', 'Plu.', 'Clem.Al.', 'Et. Gen.', 'Et. Gud.', 'Antiatt.', 'Ammon.', 'Priscian.', 'Laur.', 'Com. adesp.']
 ORDRE_AUTEURS['lexicographes'] += ['St.Byz.', 'Et. Gen.', 'Et. Gud.', 'Tim.', 'Ptol. Ascal.', 'Greg. Cor.', 'Thom. Mag.', 'Philem. Lex.', 'Apollon. Lex.', 'Erot.', 'Gal. Lex.', 'Choerob.', 'Theognost.', 'Jo.Alex.', 'Lex. Vind.', 'Lex. Patm.', 'Lex. Cantabr.', 'AB', 'Festus', 'Isid.', 'Gloss.']
 ORDRE_AUTEURS['proverbes'] += ['Ar.', 'Prov. Vat.', 'Prov. Ath.', 'Zen. Ath.', 'Otto', 'Greg. Cypr. M.', 'Greg. Cypr. L.', 'Rupprecht']
 
@@ -135,6 +140,7 @@ REMPL = [
     (r'^Plutarch\. ', 'Plu. '), (r'(?<=[(; ])(?<!Ar\. )Plut\. ', 'Plu. '), (r'^\[Plut\.\] ', '[Plu.] '), (r'^\[Dem\.\] ', '[D.] '), (r'^\[Luc\.\] Dem\. Enc\.', '[Luc.] Dem.Enc.'), (r'^Luc\. Vit\. [Aa]uct\.', 'Luc. Vit.Auct.'),
     (r'^Luc\. D ?Meretr\. ', 'Luc. DMeretr. '), (r'^Luc\. Dial\. [Mm]eretr\. ', 'Luc. DMeretr. '), (r'^Mac\. ', 'Macar. '), (r'^Diogen\. ', 'Diogenian. '), (r'^Greg\. Cypr\. ', 'Greg. Cypr. '), (r'^St\. Byz\. ', 'St.Byz. '), (r'^Opp\. Hal\. ', 'Opp. H. '),
     (r'^Phot\. ([α-ω]{1,2}) (\d+) Theodoridis', r'Phot. \1 \2'), (r'^Gell\. NA ', 'Gell. '), (r'^Plin\. NH ', 'Plin. HN '), (r'^NT Luc\. ', 'Ev.Luc. '), (r'^Ev\. Luc\. ', 'Ev.Luc. '),
+    (r'^\[Hippoc\.\] ', '[Hp.] '), (r'^Origen\. ', 'Orig. '), (r'^Long\. ', 'Longus '), (r'^Philo ', 'Ph. '), (r'^Ion TrGF ', 'Ion Trag. TrGF '), (r'^An\. Par\. ', 'An.Par. '), (r'^fr\. com\. adesp\. ', 'Com. adesp. fr. '),
     (r' \((?:Dübner|Duebner|Stallbaum|Schwartz|CPG|Gaisford|Perseus)[^()]*\)', ''), (r' \(Adler [^()]*\)', ''),
     (r' K\.-A\. \((?=\d)', ' K.-A. (= '), (r'\bN²', 'N.²'), (r'(\d)-(\d)', r'\1–\2'), (r'(\d[a-e])-([a-e])\b', r'\1–\2'), (r'(\d[a-e])-(\d)', r'\1–\2'),
 ] + REMPL

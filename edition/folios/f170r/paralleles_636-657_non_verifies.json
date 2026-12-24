@@ -2,8 +2,36 @@
  {
   "v": "638",
   "lemme": "τὸ στρόφιον",
-  "ref": "Catull. 64.65 (non tereti strophio lactentis vincta papillas)",
-  "signale_par": "Blaydes 1880, p. 198 (« strophio luctantes vincta papillas ») ; Austin–Olson 2004 (139 n. : Quinn ad Catull. 64.65) ; Rogers (Lys.)",
-  "raison": "texte latin absent du corpus local ; leçon (lactentis / luctantes) non contrôlée sur une édition"
+  "ref": "Anacreont. 22.13 (ταινίη, le bandeau des seins)",
+  "signale_par": "LSJ s.v. ταινία",
+  "raison": "Anacreontea absentes du corpus et du Drive ; lu seulement dans LSJ"
+ },
+ {
+  "v": "638",
+  "lemme": "τὸ στρόφιον",
+  "ref": "IG II² 1388.19",
+  "signale_par": "LSJ s.v. στρόφιον",
+  "raison": "inscription absente des sources locales ; lu seulement dans LSJ"
+ },
+ {
+  "v": "649",
+  "lemme": "ὤ μιαρὸς οὗτος",
+  "ref": "Men. Asp. 313",
+  "signale_par": "Austin–Olson 2004 (n. 649)",
+  "raison": "Aspis : aucune édition disponible (Perseus, Drive, Wikisource)"
+ },
+ {
+  "v": "651",
+  "lemme": "εἰς οἷ᾽ ἐμαυτὸν εἰσεκύλισα πράγματα",
+  "ref": "Aspas. in EN p. 127 (ἐκ σπουδῆς εἰς φαυλότητα ἐκκυλισθέντα)",
+  "signale_par": "Blaydes 1880, p. 199",
+  "raison": "mots absents du texte d'Aspasius de First1K (recherche sur κυλι- et φαυλοτητ-) ; page de l'ancienne édition, non retrouvée"
+ },
+ {
+  "v": "651",
+  "lemme": "εἰς οἷ᾽ ἐμαυτὸν εἰσεκύλισα πράγματα",
+  "ref": "Xen. An. 7.1",
+  "signale_par": "Blaydes 1880, p. 199",
+  "raison": "renvoi sans paragraphe ; aucun composé de κυλίω trouvé dans ce chapitre"
  }
 ]

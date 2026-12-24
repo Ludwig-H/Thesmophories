@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "v": "691",
+  "lemme": "φροῦδος",
+  "categorie": "comiques",
+  "ref": "Men. Dis Ex. 18",
+  "signale_par": "Austin–Olson 2004 (n. 690–1, avec renvoi à la note de Sandbach)",
+  "raison": "texte du Dis exapaton (papyrus) absent du corpus, du Drive et de Wikisource ; Men. Dysc. 776, signalé au même endroit, est vérifié"
+ },
+ {
+  "v": "686",
+  "lemme": "θεὸς παραχρῆμ᾽ ἀποτίνεται",
+  "categorie": "prose",
+  "ref": "De Imitatione Christi",
+  "signale_par": "Rogers 1904 (n. 684–686)",
+  "raison": "texte tardif, sans rapport avec la tradition grecque ; non recherché"
+ }
+]

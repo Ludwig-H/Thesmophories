@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "v": "587",
+  "lemme": "ἅττα",
+  "categorie": "prose",
+  "ref": "Hp. Mul. C 4.9 (p. 98.6 Grensemann) ; 9.5 (p. 106.28 Grensemann)",
+  "signale_par": "Austin–Olson 2004, p. 222",
+  "raison": "édition de Grensemann absente ; le texte de Littré du corpus (De muliebribus) ne donne aucun ἅττα, et la concordance des numéros n'a pu être établie"
+ },
+ {
+  "v": "575",
+  "lemme": "ἐπίδηλος",
+  "categorie": "poetes",
+  "ref": "Thgn. 1162b",
+  "signale_par": "Austin–Olson 2004, p. 220",
+  "raison": "reprise de Thgn. 442, omise par Bergk (PLG⁴ II, p. 218, image lue) ; Young et West absents du corpus. Le v. 442 est, lui, dans la liste"
+ },
+ {
+  "v": "575",
+  "lemme": "Clisthène",
+  "categorie": "prose",
+  "ref": "IG I³ 965, 1",
+  "signale_par": "Mastromarco–Totaro 2006, p. 489",
+  "raison": "dédicace chorégique de Clisthène fils d'Autocratès (430-405) : seule la traduction anglaise a été lue (Attic Inscriptions Online) ; texte grec non consulté, identification avec le personnage incertaine"
+ },
+ {
+  "v": "588",
+  "lemme": "ἐκεῖνος εἴη τῶν λόγων κατάσκοπος",
+  "categorie": "prose",
+  "ref": "Phryn. ap. Phot. Bibl. cod. 158, 101b18–19",
+  "signale_par": "Pfeiffer, Callimachus I, p. 170 ; Theodoridis, Photius II, p. 475",
+  "raison": "οὐδ᾽ εἴ τις δαίμων ὁ μυθολογούμενος Κωρυκαῖος, connu ici par la seule citation de Pfeiffer ; Bibliothèque de Photius absente du corpus"
+ },
+ {
+  "v": "588",
+  "lemme": "ἐκεῖνος εἴη τῶν λόγων κατάσκοπος",
+  "categorie": "lexicographes",
+  "ref": "Steph. Byz. s.v. Κώρυκος (p. 402.2–6 Meineke)",
+  "signale_par": "Theodoridis, Photius II, p. 475",
+  "raison": "Étienne de Byzance absent du corpus"
+ },
+ {
+  "v": "580",
+  "lemme": "μὴ καὶ",
+  "categorie": "prose",
+  "ref": "Plat. p. 365 B ; 453 A et B (renvoi de Blaydes, sans titre)",
+  "signale_par": "Blaydes 1880, p. 194",
+  "raison": "« 365 B » semble être Resp. 365b (ἐὰν μὴ καὶ δοκῶ, lu : tour conditionnel, sans rapport avec la crainte) ; « 453 A et B » n'a pas été identifié. D'autres exemples platoniciens de μὴ καί ont été relevés et vérifiés"
+ }
+]
