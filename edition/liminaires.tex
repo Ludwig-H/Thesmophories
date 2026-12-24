@@ -1,4 +1,4 @@
-%% Pages liminaires : titre, principes de l'édition, légende de la transcription, sigles, personnages.
+%% Pages liminaires : titre, principes de l'édition, deux chapitres (chapitres.tex), légende de la transcription, sigles, personnages.
 %% Provisoires sur deux points : la liste des mains (après l'étude graphologique) et les sigles des
 %% papyri et des éditeurs (après l'établissement de l'apparat).
 \thispagestyle{empty}
@@ -16,8 +16,8 @@ texte établi, traduit et commenté}\par
 \null
 \clearpage
 
-\newcommand\rubriqueLim[1]{\par\vspace{6mm}{\centering\addfontfeature{LetterSpace=12}\MakeUppercase{#1}\par}\vspace{4mm}}
-\newcommand\sousRubriqueLim[1]{\par\vspace{3mm}{\itshape #1}\par\vspace{1.5mm}}
+\newcommand\rubriqueLim[1]{\par\vspace{6mm}{\centering\addfontfeature{LetterSpace=12}\MakeUppercase{#1}\par}\vspace{4mm}\noindent\ignorespaces}
+\newcommand\sousRubriqueLim[1]{\par\vspace{3mm}{\noindent\itshape #1}\par\vspace{1.5mm}\noindent\ignorespaces}
 
 \entetes{\petcap{principes de l'édition}}{}
 \begingroup\fontsize{10.5}{14}\selectfont
@@ -48,8 +48,15 @@ mètres et la scansion des parties chantées ; à droite, la traduction, avec le
 au bas des deux pages, le commentaire, qui se lit d'une colonne à l'autre à travers la double
 page. Selon l'abondance du commentaire, plusieurs doubles pages suivent la double page du
 manuscrit.
+
+\sousRubriqueLim{Hésychius, les proverbes, les images}
+Deux choses distinguent ce commentaire : Hésychius y est dépouillé à chaque difficulté, et la langue
+proverbiale et imagée des Grecs y est mise partout à contribution. Les deux chapitres qui suivent disent ce
+que l'on peut en attendre ; trois index, en fin de volume, recensent les gloses, les proverbes et les images.\par
 \endgroup
 \clearpage
+
+\input{chapitres}
 
 \entetes{\petcap{transcription diplomatique}}{}
 \begingroup\fontsize{10}{13.5}\selectfont

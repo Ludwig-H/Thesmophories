@@ -1,0 +1,57 @@
+%% Index de l'édition : gloses d'Hésychius, proverbes et sentences, images.
+%% Le contenu (index/*.tex) est composé par outils/index/composer_index.py à partir de donnees/index_*.tsv ;
+%% ne se modifie à la main que ce fichier-ci (titres, notices, mise en forme).
+\makeatletter
+\newlength\Ind@num \setlength\Ind@num{10.5mm}
+\newcommand\Ind@item[1]{\par\addvspace{1.3pt}\noindent\hangindent=\Ind@num\hangafter=1 #1}
+\newcommand\IndO[1]{\,{\color{gris}\petcap{\MakeLowercase{#1}}}}
+\newcommand\IndRang[1]{\ifcase#1\relax\or{\color{gris}·}\or{\small ○}\or{\small ●}\fi}
+%% vers, mot, rang, glose, tome et page, extrait, apport, où c'est traité, origine, réserve
+\newcommand\IndHsch[9]{\Ind@item{\makebox[\Ind@num][l]{\ifblank{#1}{}{\textbf{#1}}}\IndRang{#3}~#2 : #4\ \ifblank{#5}{}{{\color{gris}(#5)}}\ifblank{#6}{}{ «~#6~»}\ifblank{#7}{}{ — #7}\ifblank{#8}{}{ {\color{gris}[#8]}}#9\Ind@res}}
+\newcommand\Ind@res[1]{\ifblank{#1}{.}{. {\small #1.}}}
+\newcommand\IndLettre[1]{\par\addvspace{4pt}\noindent{\petcap{\grecL{#1}}}\par\nopagebreak}
+\newcommand\grecL[1]{\foreignlanguage{ancientgreek}{#1}}
+\newcommand\IndGlose[3]{\par\noindent\hangindent=1.2em\hangafter=1#1 #2 \ifblank{#3}{}{{\color{gris}\dotfill}\ \textbf{#3}}}
+\newcommand\IndV[1]{\textbf{#1}}
+\newcommand\IndSep{\par\addvspace{8pt}{\centering\color{filet}\rule{18mm}{0.35pt}\par}\addvspace{6pt}}
+%% vedette, sens, références, occurrences, circulaire, réserve
+\newcommand\IndProv[6]{\par\addvspace{2.6pt}\noindent\hangindent=1.2em\hangafter=1 #1\ifblank{#5}{}{\,\textsuperscript{⟲}}\ifblank{#2}{}{ : \textit{#2}}.\ifblank{#3}{}{ {\color{gris}#3.}} → #4\ifblank{#6}{.}{. {\small #6.}}}
+\newcommand\IndDom[1]{\par\addvspace{9pt}\noindent{\petcap{#1}}\par\nopagebreak\addvspace{2pt}}
+%% image, occurrences, références, nature, réserve
+\newcommand\IndImg[5]{\par\addvspace{2pt}\noindent\hangindent=1.2em\hangafter=1\textit{#1} : #2\ifblank{#3}{}{ {\color{gris}— #3}}\ifblank{#4}{}{ {\color{gris}· #4}}\ifblank{#5}{.}{. {\small #5.}}}
+\newcommand\IndTitre[2]{\clearpage\entetes{\petcap{#1}}{}\rubriqueLim{#2}}
+\newcommand\IndNotice[1]{{\fontsize{10}{13.5}\selectfont #1\par}\vspace{4mm}}
+\newenvironment{IndCorps}[1][2]{\begin{multicols}{#1}\fontsize{9}{11.6}\selectfont\raggedright\hyphenpenalty=50\relax}{\end{multicols}}
+\makeatother
+\setlength\columnsep{7mm}
+
+\IndTitre{index des gloses d'hésychius}{Index des gloses d'Hésychius}
+\IndNotice{Ne sont recensées ici que les gloses qui servent à établir le texte ou à comprendre un passage encore mal
+expliqué, et celles que les éditeurs d'Hésychius rapportent à la pièce ; toutes les autres sont aux \textit{loci
+paralleli}. ● : la glose appuie ou fonde une leçon ; ○ : elle éclaire un sens, une chose, un nom ;
+{\color{gris}·} : elle atteste le mot. Entre parenthèses, le tome et la page de l'édition de Latte, Hansen et Cunningham (LHC).
+Origine du rapprochement : \petcap{c}, index du tome V (Cunningham) ; \petcap{l}, texte ou apparat de l'édition ; \petcap{s},
+index de Schmidt ; sans lettre, il est de cette édition ou de ses devanciers. H désigne le manuscrit du lexique
+(\textit{Marcianus gr.}~622). Entre crochets, l'article où le lieu est discuté : \textit{crit.}, commentaire critique ; \textit{comm.}, commentaire ;
+\textit{app.}, apparat.}
+\begin{IndCorps}\input{index/hesychius}\end{IndCorps}
+
+\par\vspace{7mm}\sousRubriqueLim{Les mêmes, dans l'ordre du lexique}
+\begin{IndCorps}[4]\fontsize{8.4}{10.6}\selectfont\input{index/hesychius_gloses}\end{IndCorps}
+
+\par\vspace{7mm}\sousRubriqueLim{Gloses des secondes \textup{Thesmophories} et de la fête}
+\begin{IndCorps}\input{index/hesychius_annexe}\end{IndCorps}
+
+\IndTitre{index des proverbes et des sentences}{Index des proverbes et des sentences}
+\IndNotice{Les proverbes sont rangés sous la forme que leur donnent les recueils. Le poète les cite, les détourne ou n'y fait qu'une
+allusion ; une \textit{sentence} n'est pas dans les recueils ; un \textit{tour} est une locution figée ; un \textit{équivalent}
+n'est connu qu'en latin ou dans une langue moderne. ⟲ : le proverbe des recueils vient sans doute du vers lui-même, et ne
+prouve donc rien.}
+\begin{IndCorps}\input{index/proverbes}\end{IndCorps}
+
+\IndTitre{index des images}{Index des images}
+\IndNotice{Les images sont rangées par domaines, à la manière de Jean Taillardat, \textit{Les Images d'Aristophane}
+(2\textsuperscript{e}~tirage, 1965), dont les paragraphes et les pages sont indiqués, avec les pages de Jeffrey Henderson,
+\textit{The Maculate Muse} (2\textsuperscript{e}~éd., 1991).}
+\begin{IndCorps}\input{index/images}\end{IndCorps}
+\clearpage

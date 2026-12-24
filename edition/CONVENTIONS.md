@@ -159,3 +159,14 @@ sources (répertoire critique) — les erreurs d'attribution de Coulon sont conn
 - « je » pour l'auteur ; jamais son nom.
 - Ses deux axes : la langue proverbiale (grecque et latine) et le dépouillement
   d'Hésychius.
+
+## 8. Les index et les deux chapitres liminaires (demande de l'auteur, 23 déc. 2026)
+
+- **Trois index**, en fin de volume (`edition/index.tex`) : gloses d'Hésychius, proverbes et sentences, images. Ils reprennent et complètent ceux de 2023 (`latex/Aristophane-Thesmo Index.tex`).
+- **Le contenu ne s'écrit pas à la main** : il est composé dans `edition/index/*.tex` par `python3 outils/index/composer_index.py`, à partir de `edition/donnees/index_hesychius.tsv`, `index_hesychius_annexe.tsv`, `index_proverbes.tsv` et `index_images.tsv` (une ligne par vers et par entrée ; listes séparées par « | »). Pour corriger une entrée : modifier le `.tsv`, composer, contrôler.
+- **Contrôle** : `python3 outils/index/controler_index.py` vérifie que chaque glose existe, que son extrait est mot pour mot dans le lexique, que le mot grec est dans le vers imprimé et que l'article auquel on renvoie existe. À relancer après tout changement du texte établi ou du commentaire.
+- **Renvois au vers**, jamais à la page ; « crit. », « comm. », « app. », « par. » = commentaire critique, commentaire, apparat, *loci paralleli*.
+- **Hésychius** : seules y entrent les gloses qui servent à établir ou à comprendre le texte, et celles que les éditeurs rapportent à la pièce ; toutes les autres restent aux *loci paralleli*. Rang : 3 (●) appuie ou fonde une leçon ; 2 (○) éclaire un sens, une chose, un nom ; 1 (·) atteste le mot. Origine : C (index de Cunningham, t. V), L (texte ou apparat de Latte–Hansen–Cunningham), S (index de Schmidt), rien sinon. La colonne `reserve` dit ce que porte le manuscrit H quand l'éditeur le corrige, et quand la glose vise un autre auteur.
+- **Proverbes** : statut *cité*, *détourné*, *allusion*, *sentence*, *tour*, *équivalent* (latin ou moderne seulement) ; `circulaire` quand le proverbe des recueils vient sans doute du vers lui-même (702, 928).
+- **Images** : par domaines, à la manière de Taillardat ; nature *propre à la pièce*, *usuelle*, *parodie tragique*, *indécidable*.
+- **Deux chapitres liminaires** (`edition/chapitres.tex`) présentent ces nouveautés ; ils partent de l'introduction de 2023 et restent à la main de l'auteur.

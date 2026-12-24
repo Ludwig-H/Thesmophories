@@ -48,6 +48,8 @@
 %% ------------------------------------------------------------------ Couleurs
 \RequirePackage{xcolor}
 \RequirePackage{graphicx}
+\RequirePackage{multicol}
+\RequirePackage{etoolbox}
 \definecolor{encre}{HTML}{161616}
 \definecolor{gris}{HTML}{6E6E6E}
 \definecolor{filet}{HTML}{9A9A9A}
