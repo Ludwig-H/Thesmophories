@@ -154,6 +154,7 @@
         \linewidth = \hsize
         \tex_marks:D \g_thesmo_item_marks { \int_use:N \g_thesmo_items_int }
         \l_thesmo_commsize_tl
+        \emergencystretch = 1.5em
         \parfillskip = 0pt plus 1fil
         \cs_set_eq:NN \\ \thesmo_safebreak
         #2
@@ -1155,7 +1156,7 @@
 \NewDocumentEnvironment{paralleles}{ +b }
   { \thesmo_registre:Nnnn \g_thesmo_par_box { loci~paralleli } { \raggedright } {#1} } {}
 \NewDocumentEnvironment{critique}{ +b }
-  { \thesmo_registre:Nnnn \g_thesmo_crit_box { commentaire~critique } { } {#1} } {}
+  { \thesmo_registre:Nnnn \g_thesmo_crit_box { commentaire~critique } { \emergencystretch = 1.5em } {#1} } {}
 \NewDocumentCommand \lp { m +m } { \noindent \textbf{#1}\nobreakspace #2 \par \vspace{1.5pt} }
 %% \cc : les notes \nc de l'article sont composées à sa fin, comme pour \comm
 \NewDocumentCommand \cc { m m +m }

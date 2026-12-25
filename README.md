@@ -8,8 +8,8 @@ ms. 429, milieu du Xᵉ siècle, ff. 162v–177r) : transcription diplomatique, 
 > **État du chantier** (25 décembre 2026) : un **audit général est en cours** (transcription relue sur
 > l'image, texte, références, lieux parallèles, lexiques et proverbes).
 >
-> - **Transcription diplomatique** : les 30 pages (1 283 lignes, 461 scholies et gloses, après suppression de 5 décalques en miroir sur `f170v` et `f174v`) et leurs `diplo.tex` sont faits ; 9 folios de la campagne de relecture aveugle sont entièrement contre-vérifiés et portés (`f170r`, `f170v`, `f171r`, `f171v`, `f172r`, `f174r`, `f174v`, `f175r`, `f176r`), plus corrections ponctuelles sur `f164v`, `f165r`, `f166r`, `f169r`, `f175v`, `f176v` (`f175v`, `f176v`, `f177r` restent à contre-vérifier).
->   Études : [mains et graphie](ravennas/ETUDE_GRAPHOLOGIQUE.md), [couches d'écriture](ravennas/STRATIGRAPHIE_COUCHES.md),
+> - **Transcription diplomatique** : les 30 pages (1 283 lignes, 461 scholies et gloses, après suppression de 5 décalques en miroir sur `f170v` et `f174v`) et leurs `diplo.tex` sont faits ; 10 folios de la campagne de relecture aveugle sont entièrement contre-vérifiés et portés (`f170r`, `f170v`, `f171r`, `f171v`, `f172r`, `f174r`, `f174v`, `f175r`, `f176r`, `f177r`), plus corrections ponctuelles sur `f164v`, `f165r`, `f166r`, `f169r`, `f175v`, `f176v` (`f175v`, `f176v` restent à contre-vérifier).
+>   Études : [mains et graphie](ravennas/ETUDE_GRAPHOLOGIQUE.md), [couches d'écriture](ravennas/STRATIGRAPHIE_COUCHES.md) (911 interventions synchronisées),
 >   [119 cas philologiques](ravennas/CAS_PHILOLOGIQUES.md) (les 50 derniers restent à contrôler).
 > - ***Loci paralleli*** : rédigés pour 17 pages (`f162v`–`f170v`), chaque lieu contrôlé sur sa source ;
 >   collecte partielle vérifiée sur `f171r`–`f171v` (570 nouveaux lieux) et collecte en cours pour la suite.
