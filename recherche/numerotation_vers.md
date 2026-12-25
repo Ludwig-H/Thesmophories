@@ -53,7 +53,7 @@ Austin–Olson 2004 (« 372-82 ») confirment ces repères.
 
 **Notation des cellules.** `N` : ligne ou compte de l'édition. `N–M` : le vers couvre deux lignes, ou la ligne vaut deux numéros.
 `(N)` : le vers commence à l'intérieur de la ligne N. `~N` : valeur conventionnelle ou approchée. `N*` : un autre numéro est imprimé en
-regard (colonne `notes`). `—` : pas de ligne propre pour ce numéro (297-299, 303-304, 308-309, 723, 1138).
+regard (colonne `notes`). `—` : pas de ligne propre pour ce numéro (723, 1138 ; dans la prière en prose, 297–299, 302–304 et 308–309 ont bien chacun leur ligne chez Brunck 1783, p. 92, comme dans R f. 166r l. 4–16, seul 298 étant la glose supprimée par Blaydes).
 
 | Édition | Fichier local | Pages PDF | Pages imprimées | Numéros lus |
 |---|---|---:|---:|---:|
