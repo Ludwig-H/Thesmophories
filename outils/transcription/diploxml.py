@@ -178,7 +178,7 @@ def convertir_nu(el):
             s += convertir(c) + esc(souscrire(c.tail or ''))
         return s
     if tag == 'gap':
-        return r'\Dgap{%s}' % el.get('n', '1')
+        return r'\Dgap{%s}' % el.get('n', '?')
     if tag == 'abbr':   # le signe du manuscrit est imprimé ; le développement, en gris, l'explique
         dev = el.get('dev', '')
         if (el.text or len(el)) and dev == 'σ':

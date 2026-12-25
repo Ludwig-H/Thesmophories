@@ -112,25 +112,25 @@ Les notices sont rangées par page, dans `ravennas/cas/fXXX.md` ; la première, 
 | v. 860 | f172v | f. 172v, l. 26 : σί τ᾽ R^a.c. → σύ τ᾽ R^p.c. ; σοί γ᾽ Zanetti, Gelenius | [`cas/f172v.md`](cas/f172v.md) |
 | v. 870 | f172v | f. 172v, l. 36 : ἐλπίδος R Su. ~ ἡμέρας chez les grammairiens ; la scholie et le *Pélée* de Sophocle | [`cas/f172v.md`](cas/f172v.md) |
 | v. 871 | f172v | f. 172v, l. 37–39 : εὐρι^π (S2) et ὡς περσεύς (main de 1516) ; Εὐρ· ὡς περσεύς Juntine | [`cas/f172v.md`](cas/f172v.md) |
-| vv. 1047–1048 | f175r | f. 175r, l. 3 : ἰ ώ μοι μοί ρασ αν ἔτι κτεδαίμων R ; [ι]ω̣ μοιρ̣[ας P.Oxy. 4935 ; ἀνέτικτε / ἄτεγκτε / ἃν ἔτικτε | [`cas/f175r.md`](cas/f175r.md) |
-| v. 1049 | f175r | f. 175r, l. 4–5 : οὐκεπόψεται (couche R3 confirmée sur επόψετ, ΔB/R −0,42) ; τίσἐμὸν R → τὶ σεμνὸν M ; παρουσι R (sans α) | [`cas/f175r.md`](cas/f175r.md) |
-| v. 1051 | f175r | f. 175r, l. 7 et marge gauche (sch. 2) : τὸν βάρ βαρον R et P.Oxy. 4935 ; la variante διχῶς τ(ὴν) ἄθλιαν (mal lue τὸν ἄθλιον) | [`cas/f175r.md`](cas/f175r.md) |
-| v. 1054 | f175r | f. 175r, l. 10 : λαι μότ(᾽)μήτἀχη δαιμόνων αἰολαν R ; ἀχηδαιμόνων Juntine ; les scholies (σκοτεινήν et λ̸ ἔσχον) | [`cas/f175r.md`](cas/f175r.md) |
-| v. 1056 | f175r | f. 175r, l. 12 : sigle ευρι^π ηχω (S2), trait prolongeant ω et trait sous κηφέα ; Εὐ. Juntine | [`cas/f175r.md`](cas/f175r.md) |
-| v. 1057 | f175r | f. 175r, l. 13 : οἱ θοι· inédit dans R (au lieu de θεοί) et le trait supérieur (x 856–888) : faute d'omission ou contraction θ̄οι ? | [`cas/f175r.md`](cas/f175r.md) |
+| vv. 1047–1048 | f175r | f. 175r, l. 3 : ἰ ώ μοι μοί ρασ ἀνέτικτεδαίμων R ; [ι]ω̣ μοιρ̣[ας P.Oxy. 4935 ; ἀνέτικτε / ἄτεγκτε / ἃν ἔτικτε | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1049 | f175r | f. 175r, l. 4–5 : οὐκεπόψετ(αι) (couche R3 confirmée sur πόψετ(αι), compendium -αι) ; τίσἐμὸν R → τὶ σεμνὸν M ; παρουσι^α R | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1051 | f175r | f. 175r, l. 7 et marge gauche (sch. 2) : τὸν βάρ βαρον R et P.Oxy. 4935 ; la variante διχῶς τ(ὸν)/τ(ὴν) ἄθλι[ο→α]ν | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1054 | f175r | f. 175r, l. 10 : λαι μότ᾽μήτ᾽αχη δαιμόνων αἰολαν R ; ἀχηδαιμόνων Juntine ; les scholies (σκοτεινήν et λ̸ ἔσχον) | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1056 | f175r | f. 175r, l. 12 : sigle ευρι^π ηχω (S2), trait prolongeant ω ; Εὐ. Juntine | [`cas/f175r.md`](cas/f175r.md) |
+| v. 1057 | f175r | f. 175r, l. 13 : οἱ θ̅ο̅ι̅· (contraction de type *nomen sacrum* θ(ε)οί, comme θ̅ω̅ν̅ vv. 172 et 228) | [`cas/f175r.md`](cas/f175r.md) |
 | v. 1059 | f175r | f. 175r, l. 15 : ἐπικοκκάστρ⟦ε⟧ϊα· (R^a.c. = M → R^p.c. = Junt.) ; le point dans ἀντω· δὸσ et la Souda (αὐτῷ δὸς) ; lexiques | [`cas/f175r.md`](cas/f175r.md) |
 | vv. 1062–1063 | f175r | f. 175r, l. 18–19 : το σαύτησ R M (τοσαῦτα Junt.) ; ἐλει νῶ σ R (contre Enger) ; dicolon de T, μνη(οσ) orangé de 1516 et [ὑ→ὕ]στερον | [`cas/f175r.md`](cas/f175r.md) |
 | vv. 1065–1069 | f175r | f. 175r, l. 21–26 : le prologue d'Andromède (Eur. fr. 114) ; ἀστερ[ό→ο]… διφρε<ύ>ου (l. 23) ; ἱερᾶς ; sigle ηχω (l. 26) | [`cas/f175r.md`](cas/f175r.md) |
 | v. 1071 | f175r | f. 175r, l. 28–29 : μέροσ ἐξ⟦ελέγχων⟧έλαχον· (autocorrection R1c) ; réfutation d'un fantôme d'OCR de Velsen 1883 | [`cas/f175r.md`](cas/f175r.md) |
 | vv. 1073–1074 | f175r | f. 175r, l. 32–33 : γρ αῦ<σ> (R1c) et στωμυ⟦λ⟧λωμένη· (l. 32) / στωμυλωμένη· (l. 33) ; Brubachiana 1544 contre Grynaeus 1532 | [`cas/f175r.md`](cas/f175r.md) |
-| vv. 1076–1081 | f175r | f. 175r, l. 35–43 : paragraphoi barrées (l. 35 et 39), πα[υ→ῦ]σαι (l. 39), βάλλἐσκόρακασ· (l. 40), τί τὸ κακόν· (l. 41) et la mise en pages de la scène d'Écho | [`cas/f175r.md`](cas/f175r.md) |
+| vv. 1076–1081 | f175r | f. 175r, l. 35–43 : paragraphoi barrées (l. 35 et 39, Rrec), πα[υ→ῦ]σαι (l. 39), βάλλ᾽εσκόρακασ· (l. 40), τί τὸ κακόν· (l. 41) et la mise en pages de la scène d'Écho | [`cas/f175r.md`](cas/f175r.md) |
 | vv. 1083 et 1087 | f175v | f. 175v, l. 2 et 6 : λαλεῖσ R^a.c. → λαλ[ε]ίσ R^p.c. (sch. 1) ; « ex λαλῖς R² » de Prato au v. 1087 | [`cas/f175v.md`](cas/f175v.md) |
 | v. 1086 | f175v | f. 175v, l. 5 : π⟦ρ⟧ωτετο πωνη· R (ρ gratté, bis) ; πωτε M, Πωτετοπωνή Juntine | [`cas/f175v.md`](cas/f175v.md) |
 | vv. 1088–1089 | f175v | f. 175v, l. 7–8 : κλαύσαιμι (bis) R M Iunt. ; κακ^κ^ασκι / κακκάσκι R (contre Velsen) et sch. 4 | [`cas/f175v.md`](cas/f175v.md) |
 | vv. 1090–1095 | f175v | f. 175v, l. 9–14 : paragraphoi biffées par la main de 1516 (« + »), attribution du v. 1090 (sch. 5) et οὐ κ᾽αἰρήσεισ· (v. 1094, sch. 6) | [`cas/f175v.md`](cas/f175v.md) |
 | v. 1097 | f175v | f. 175v, l. 16 : λαλο κα[ί→ὶ] καταρατο γύναικο· (grave orangé de 1516 sur καὶ ; « sine accentibus » de Velsen 1883 ; Juntine en un mot) | [`cas/f175v.md`](cas/f175v.md) |
 | vv. 1098, 1107 et 1108 | f175v | f. 175v, l. 17, 24 et 25 : notes de personnage de S2 à l'encre orangée (εὐρι^π ὡς περσεύς, κη^δ ὡς ανδρομε^δ, σκυ^θ), repassage de 1516 et mélectures de la Juntine | [`cas/f175v.md`](cas/f175v.md) |
-| v. 1099 | f175v | f. 175v, l. 18 : δι αμεσο (sans υ), faute inédite de R (normalisée par M et la Juntine) | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1099 | f175v | f. 175v, l. 18 : notice réfutée (R porte bien `δι αμεσου γὰρ`, ligature `υγ`) | [`cas/f175v.md`](cas/f175v.md) |
 | vv. 1101–1103 | f175v | f. 175v, l. 20 et marge inférieure : supplément marginal de S2, signe gratté sous —+:— (Allen 1896), omission dans M et texte de la Juntine | [`cas/f175v.md`](cas/f175v.md) |
 | v. 1114 | f175v | f. 175v, l. 31 et sch. 15 : τὸ σκυτο μῆ τι· μι κτὸν παίνεται· R (σηντο μήτϊ M) ; κύστο Scaliger / σῦκο Sommerstein ; μικκὸν Bentley / μικρὸ edd. | [`cas/f175v.md`](cas/f175v.md) |
 | v. 1115 | f175v | f. 175v, l. 32 : δεῦρο· δεῦρό R M Iunt. et la suspension κόρ(ησ) (ςς), source de κόρεις dans la Juntine | [`cas/f175v.md`](cas/f175v.md) |

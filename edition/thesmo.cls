@@ -1297,7 +1297,7 @@
 \newcommand\Dsubst[3][R2]{\Dcol{#1}{#3}\ifblank{#2}{}{\textsuperscript{\Dpetit\color{gris}(#2)}}}
 \newcommand\Dras[2][R1]{\highLight[fondras]{\Dcol{#1}{#2}}}
 \newcommand\Dgap[1]{{\color{gris}[\,\foreach@dots{#1}\,]}}
-\def\foreach@dots#1{\@tempcnta=#1\relax\loop\ifnum\@tempcnta>0 ·\advance\@tempcnta-1 \repeat}
+\def\foreach@dots#1{\ifstrequal{#1}{?}{…}{\@tempcnta=#1\relax\loop\ifnum\@tempcnta>0 ·\advance\@tempcnta-1 \repeat}}
 %% abréviation : [signe du manuscrit]{lettres écrites}{développement} ; ce qui est en gris est de l'éditeur
 \newcommand\Dabbr[3][]{#2#1{\color{gris}(#3)}}
 \newcommand\Dgl[3][R1]{\setbox0\hbox{#2}\makebox[0pt][r]{\makebox[\wd0][c]{\raisebox{1.42ex}[0pt][0pt]{\Dpetit\Dcol{#1}{#3}}}}}
