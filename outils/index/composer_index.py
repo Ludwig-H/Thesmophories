@@ -25,7 +25,10 @@ def lis(nom):
 def t(s):
     """texte → LaTeX"""
     s = unicodedata.normalize('NFC', s)
+    # Préserver les guillemets simples ‘…’ avant de convertir les apostrophes d'élision en coronis ᾽
+    s = re.sub(r'‘([^‘’]+)’', lambda m: '‘' + re.sub(r"(?<=[α-ωά-ώἀ-ῼ])['’ʼ]", '᾽', m.group(1)) + '\x00', s)
     s = re.sub(r"(?<=[α-ωά-ώἀ-ῼ])['’ʼ]", '᾽', s)
+    s = s.replace('\x00', '’')
     s = re.sub(r'([&%#_$])', r'\\\1', s)
     s = re.sub(r'\*([^*]+)\*', r'\\textit{\1}', s)
     s = s.replace('« ', '«~').replace(' »', '~»')

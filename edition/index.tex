@@ -2,12 +2,13 @@
 %% Le contenu (index/*.tex) est composé par outils/index/composer_index.py à partir de donnees/index_*.tsv ;
 %% ne se modifie à la main que ce fichier-ci (titres, notices, mise en forme).
 \makeatletter
-\newlength\Ind@num \setlength\Ind@num{10.5mm}
+\newlength\Ind@num \setlength\Ind@num{11.5mm}
+\newcommand\Ind@vers[1]{\ifblank{#1}{\hspace*{\Ind@num}}{\sbox\z@{\textbf{#1}}\ifdim\wd\z@>\dimexpr\Ind@num-1.5mm\relax\box\z@\hspace{1.5mm}\else\makebox[\Ind@num][l]{\box\z@}\fi}}
 \newcommand\Ind@item[1]{\par\addvspace{1.3pt}\noindent\hangindent=\Ind@num\hangafter=1 #1}
 \newcommand\IndO[1]{\,{\color{gris}\petcap{\MakeLowercase{#1}}}}
 \newcommand\IndRang[1]{\ifcase#1\relax\or{\color{gris}·}\or{\small ○}\or{\small ●}\fi}
 %% vers, mot, rang, glose, tome et page, extrait, apport, où c'est traité, origine, réserve
-\newcommand\IndHsch[9]{\Ind@item{\makebox[\Ind@num][l]{\ifblank{#1}{}{\textbf{#1}}}\IndRang{#3}~#2 : #4\ \ifblank{#5}{}{{\color{gris}(#5)}}\ifblank{#6}{}{ «~#6~»}\ifblank{#7}{}{ — #7}\ifblank{#8}{}{ {\color{gris}[#8]}}#9\Ind@res}}
+\newcommand\IndHsch[9]{\Ind@item{\Ind@vers{#1}\IndRang{#3}~#2 : #4\ \ifblank{#5}{}{{\color{gris}(#5)}}\ifblank{#6}{}{ «~#6~»}\ifblank{#7}{}{ — #7}\ifblank{#8}{}{ {\color{gris}[#8]}}#9\Ind@res}}
 \newcommand\Ind@res[1]{\ifblank{#1}{.}{. {\small #1.}}}
 \newcommand\IndLettre[1]{\par\addvspace{4pt}\noindent{\petcap{\grecL{#1}}}\par\nopagebreak}
 \newcommand\grecL[1]{\foreignlanguage{ancientgreek}{#1}}
@@ -16,9 +17,9 @@
 \newcommand\IndSep{\par\addvspace{8pt}{\centering\color{filet}\rule{18mm}{0.35pt}\par}\addvspace{6pt}}
 %% vedette, sens, références, occurrences, circulaire, réserve
 \newcommand\IndProv[6]{\par\addvspace{2.6pt}\noindent\hangindent=1.2em\hangafter=1 #1\ifblank{#5}{}{\,\textsuperscript{⟲}}\ifblank{#2}{}{ : \textit{#2}}.\ifblank{#3}{}{ {\color{gris}#3.}} → #4\ifblank{#6}{.}{. {\small #6.}}}
-\newcommand\IndDom[1]{\par\addvspace{9pt}\noindent{\petcap{#1}}\par\nopagebreak\addvspace{2pt}}
+\newcommand\IndDom[1]{\par\addvspace{7.5pt}\noindent{\petcap{#1}}\par\nopagebreak\addvspace{1.8pt}}
 %% image, occurrences, références, nature, réserve
-\newcommand\IndImg[5]{\par\addvspace{2pt}\noindent\hangindent=1.2em\hangafter=1\textit{#1} : #2\ifblank{#3}{}{ {\color{gris}— #3}}\ifblank{#4}{}{ {\color{gris}· #4}}\ifblank{#5}{.}{. {\small #5.}}}
+\newcommand\IndImg[5]{\par\addvspace{1.8pt}\noindent\hangindent=1.2em\hangafter=1\textit{#1} : #2\ifblank{#3}{}{ {\color{gris}— #3}}\ifblank{#4}{}{ {\color{gris}· #4}}\ifblank{#5}{.}{. {\small #5.}}}
 \newcommand\IndTitre[2]{\clearpage\entetes{\petcap{#1}}{}\rubriqueLim{#2}}
 \newcommand\IndNotice[1]{{\fontsize{10}{13.5}\selectfont #1\par}\vspace{4mm}}
 \newenvironment{IndCorps}[1][2]{\begin{multicols}{#1}\fontsize{9}{11.6}\selectfont\raggedright\hyphenpenalty=50\relax}{\end{multicols}}
