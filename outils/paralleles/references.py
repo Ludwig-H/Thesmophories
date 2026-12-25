@@ -45,10 +45,10 @@ ORDRE_AUTEURS['comiques'] += ['Susar.', '[Epich.]', 'Henioch.', 'Nicopho', 'Amph
 ORDRE_AUTEURS['tragiques'] += ['Achae.', 'Dicaeog.', 'Ion Trag.', 'Chaerem.', 'Theodect.', 'Moschio', 'Sosith.', 'Lycophr. Trag.', 'Neophr.', 'Aristarch. Trag.', 'Astyd.']
 ORDRE_AUTEURS['poetes'] += ['Demod.', 'Praxill.', 'Corinn.', '[Opp.]', 'Opp.', 'Arat.', 'D.P.', 'Man.', 'Musae.', 'Coluth.', 'Tryph.', 'Lucr.', 'Phaedr.', 'Stat.', 'Sil.', 'V.Fl.', 'Auson.', 'Claud.', 'Phocyl.', '[Phoc.]', 'Mimn.', 'Callin.', 'Stesich.', 'Telest.', 'Melanipp.', 'Orph.', 'Emp.']
 ORDRE_AUTEURS['prose'] += ['Alcim.', 'Satyr.', 'App.', 'Plin.', 'Val. Max.', 'Numen.', 'Iamb.', 'Plot.', 'Petron.', 'Vit.', 'Acta Thom.', 'Athenag.', 'Act.Ap.', 'Ep.Philem.', 'Aen. Tact.', 'Aen.Tact.', 'Hermipp. Hist.', 'Varro', 'Colum.', 'Apul.', 'Macr.', 'Serv.', 'Suet.', 'Vitr.', 'Diocl.', 'Dsc.', 'Aret.', 'Sor.', 'Ruf.', 'Aët.', 'Paul.Aeg.', 'Polyaen.', 'Onos.', 'Just. Epit.', 'Nep.', 'Curt.', 'Hyg.', 'Ant. Lib.', 'Conon', 'Parth.', 'Charito', 'X.Eph.', 'P.Oxy.', 'P.Cair.', 'Phld.', 'Demetr. Eloc.', 'Them.', 'Him.', 'Chor.', 'Aen.Gaz.', 'Procl.', 'Hierocl.', 'Simp.', 'Olymp.', 'Hecat.', 'Hellanic.', 'Pherecyd.', 'Philoch.', 'Ctes.', 'Critias']
-ORDRE_AUTEURS['comiques'] += ['Dioxipp.', 'Canthar.', 'Epig.', '[Alex.]', '[Philem.]', '[Diph.]', 'Pompon.']
-ORDRE_AUTEURS['poetes'] += ['Timocr.', 'Aristeas,', 'Aristeas', 'Bacchyl.', 'PMG', 'Lycophronid.', '[Theoc.]', '[Mosch.]', 'Antip. Thess.', 'Marc. Arg.', 'Anth. Pl.', 'Paul. Sil.', '[Men.]', 'Pamphil. Sic.', '[Pythag.]', 'Priap.']
-ORDRE_AUTEURS['tragiques'] += ['Agathon,', 'Agathon', '[Greg. Naz.]']
-ORDRE_AUTEURS['prose'] += ['[Andoc.]', '[Xen.]', '[Aeschin.]', 'Demad.', '[Sosiad.]', 'Aesop.', 'Teles', 'Chrysipp.', 'Philo,', 'J.', 'NT', 'Muson.', 'Theon Sm.', '[Alex.Aphr.]', '[Aristid.]', 'Callistr.', 'Plotin.', 'Firm. Mat.']
+ORDRE_AUTEURS['comiques'] += ['Dioxipp.', 'Canthar.', 'Epig.', '[Alex.]', '[Philem.]', '[Diph.]', 'Pompon.', 'Autocr.']
+ORDRE_AUTEURS['poetes'] += ['Timocr.', 'Aristeas,', 'Aristeas', 'Bacchyl.', 'PMG', 'Lycophronid.', '[Theoc.]', '[Mosch.]', 'Antip. Thess.', 'Marc. Arg.', 'Anth. Pl.', 'Paul. Sil.', '[Men.]', 'Pamphil. Sic.', '[Pythag.]', 'Priap.', 'Hedyl.']
+ORDRE_AUTEURS['tragiques'] += ['Agathon,', 'Agathon', '[Greg. Naz.]', 'Aristarch. Teg.']
+ORDRE_AUTEURS['prose'] += ['[Andoc.]', '[Xen.]', '[Aeschin.]', 'Demad.', '[Sosiad.]', 'Aesop.', 'Teles', 'Chrysipp.', 'Philo,', 'J.', 'NT', 'Muson.', 'Theon Sm.', '[Alex.Aphr.]', '[Aristid.]', 'Callistr.', 'Plotin.', 'Firm. Mat.', 'Phanodem.', 'Theodor. Hieropol.', 'Tiberius,', 'Tiberius']
 ORDRE_AUTEURS['lexicographes'] += ['Anecd. Bekk.', 'An.Par.']
 ORDRE_AUTEURS['testimonium'] += ['Epim. Hom.', 'Hdn.', 'St.Byz.', 'Harp.', 'Ath.', 'Stob.', 'Plu.', 'Clem.Al.', 'Et. Gen.', 'Et. Gud.', 'Antiatt.', 'Ammon.', 'Priscian.', 'Laur.', 'Com. adesp.']
 ORDRE_AUTEURS['lexicographes'] += ['St.Byz.', 'Et. Gen.', 'Et. Gud.', 'Tim.', 'Ptol. Ascal.', 'Greg. Cor.', 'Thom. Mag.', 'Philem. Lex.', 'Apollon. Lex.', 'Erot.', 'Gal. Lex.', 'Choerob.', 'Theognost.', 'Jo.Alex.', 'Lex. Vind.', 'Lex. Patm.', 'Lex. Cantabr.', 'AB', 'Festus', 'Isid.', 'Gloss.']
@@ -131,7 +131,7 @@ REMPL = [
     (r'^(?:\[Eur\.\]|Eur\.) Rhes?\. ', '[Eur.] Rh. '), (r'^Soph\. Ph\. ', 'Soph. Phil. '), (r'^Soph\. Tr\. ', 'Soph. Trach. '), (r' Kn\.', ' Kannicht'), (r'(?<=\d) R\.(?=$|[ ,;)])', ' Radt'),
     (r'(?<=Eur\. fr\. )([\d.–, a-z]+) K\.(?=$| \()', r'\1 Kannicht'),
     (r'^Anth\. Pal\.', 'AP'), (r'^Ap\. Rhod\.', 'A.R.'), (r'^Alexis(?= fr\.)', 'Alex.'), (r'^Diphil\. ', 'Diph. '), (r'^Arar(?:us|os) fr\.', 'Arar. fr.'), (r'^Alc\. [Cc]om\. fr\.', 'Alc. Com. fr.'),
-    (r'^Crates [Cc]om\. fr\.', 'Crates fr.'), (r'^Plat\. [Cc]om\. fr\.', 'Pl. Com. fr.'), (r'^Eubul\. ', 'Eub. '), (r'^Antiphon ', 'Antipho '), (r'^Agath(?:on|\.) fr\.', 'Agathon fr.'),
+    (r'^Crates [Cc]om\. fr\.', 'Crates fr.'), (r'^Plat\. [Cc]om\. fr\.', 'Pl. Com. fr.'), (r'^Strattis ', 'Stratt. '), (r'^Eubul\. ', 'Eub. '), (r'^Antiphon ', 'Antipho '), (r'^Agath(?:on|\.) fr\.', 'Agathon fr.'),
     (r'^Bacchyl\. (?:Epin\. )?(?=\d)', 'B. '), (r'^Bacch\. (?=\d)', 'B. '), (r'^Callim\. Hymn\. ', 'Call. Hymn. '), (r'^Call\. Hymn\. 1\.', 'Call. Jov. '), (r'^Call\. Hymn\. 2\.', 'Call. Ap. '), (r'^Call\. Hymn\. 3\.', 'Call. Dian. '),
     (r'^Call\. Hymn\. 4\.', 'Call. Del. '), (r'^Call\. Hymn\. 5\.', 'Call. Lav.Pall. '), (r'^Call\. Hymn\. 6\.', 'Call. Cer. '), (r'^Callim\. ', 'Call. '), (r'^Pind\. ', 'Pi. '), (r'^Σ Pind\. ', 'Σ Pi. '), (r'^Solon ', 'Sol. '),
     (r'^h\.Hom\. 2\.', 'h.Cer. '), (r'^h\.Hom\. 3\.', 'h.Ap. '), (r'^h\.Hom\. 4\.', 'h.Merc. '), (r'^h\.Hom\. 5\.', 'h.Ven. '), (r'^Hes\. Sc\.', '[Hes.] Sc.'), (r'^Theophr\. ', 'Thphr. '), (r'^Emped\. ', 'Emp. '),
@@ -208,7 +208,7 @@ def tex_ref(r):
     r = re.sub(r'\((?:ap\. )?([^()]+)\)', lambda m: '(' + ('ap. ' if m.group(0).startswith('(ap. ') else '') + italiques(m.group(1)) + ')', r)
     r = re.sub(r'(N\.²|Kannicht|Radt|Nauck) \(((?!ap\.|\\textit|Σ|Ath|Stob|Plu|Poll|Clem)[A-Z][^)\d]+)\)', r'\1 (\\textit{\2})', r)
     r = re.sub(r'^([^\s~]+\.) (?=fr\.)', r'\1~', r)
-    r = re.sub(r' (?=\d)', '~', r)
+    r = re.sub(r' (?=(?:\*\*|\[)?\d)', '~', r)
     r = re.sub(r'(?<=\.) (?=\\textit)', '~', r)
     r = re.sub(r'\] (?=\\textit)', ']~', r)
     r = re.sub(r'^(Hsch\.|Suid\.|Phot\.|Synag\.(?: Σᵇ)?)~?([α-ω]{1,2}) ', r'\1~\2~', r)
