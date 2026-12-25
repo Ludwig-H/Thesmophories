@@ -696,7 +696,7 @@
       {
         \noindent
         \textbf{#1}\nobreakspace
-        \tl_if_blank:nF {#2} { #2\,]\nobreakspace }
+        \tl_if_blank:nF {#2} { #2\,]\penalty 100\relax\c_space_tl }
         #3
         \thesmo_flush_cnotes:
         \par \vspace{2.2pt}
@@ -1160,7 +1160,7 @@
 \NewDocumentCommand \lp { m +m } { \noindent \textbf{#1}\nobreakspace #2 \par \vspace{1.5pt} }
 %% \cc : les notes \nc de l'article sont composées à sa fin, comme pour \comm
 \NewDocumentCommand \cc { m m +m }
-  { \noindent \textbf{#1}\nobreakspace \tl_if_blank:nF {#2} { #2\,]\nobreakspace } #3 \thesmo_flush_cnotes: \par \vspace{2pt} }
+  { \noindent \textbf{#1}\nobreakspace \tl_if_blank:nF {#2} { #2\,]\penalty 100\relax\c_space_tl } #3 \thesmo_flush_cnotes: \par \vspace{2pt} }
 
 %% composition et sortie de la double page diplomatique + fac-similé
 \dim_new:N \l_thesmo_dtop_dim
