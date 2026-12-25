@@ -164,7 +164,8 @@ FIXES = [('Luc. Trag. ', 'Luc. \\textit{Trag.} '),
          ('(Quaest. conv.', '(\\textit{Quaest.\\,conv.}'), ('AP~', '\\textit{AP}~'), ('Bion, Epith. Achill. et Deid.', '[Bion] \\textit{Epith.\\,Achill.}'),
          ('\\textit{\\textit{AP}}', '\\textit{AP}'), ('Ar. Byz. Epit.', 'Ar.\\,Byz. \\textit{Epit.}'),
          ('Hyp. \\textit{Soph.\\,OT}', 'Hyp. Soph. \\textit{OT}'), ('Hyp. \\textit{Ar.\\,Eccl.}', 'Hyp. Ar. \\textit{Eccl.}'),
-         ('(Quaest. Gr.', '(\\textit{Quaest.\\,Gr.}'), ('(Mor. ', '(\\textit{Mor.} '), ('(Simonide)', '(Simon.)')]
+         ('(Quaest. Gr.', '(\\textit{Quaest.\\,Gr.}'), ('(Mor. ', '(\\textit{Mor.} '), ('(Simonide)', '(Simon.)'),
+         ('R post Ar. Thesm.', 'R post Ar.~\\textit{Thesm.}')]
 
 
 def norm_ref(ref):
@@ -221,7 +222,7 @@ def tex_ref(r):
 
 def cle_auteur(r, cat):
     if cat == 'aristophane':
-        m = re.match(r'Ar\. (\S+)', r)
+        m = re.search(r'\bAr\. (\S+)', r)
         p = m.group(1) if m else 'fr.'
         return ORDRE_PIECES.index(p) if p in ORDRE_PIECES else 99
     best = None

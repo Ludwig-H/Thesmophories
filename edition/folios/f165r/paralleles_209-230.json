@@ -6787,7 +6787,7 @@
   "verification": "chercher.py '\"ποῖ θεῖς\"' --sans-ocr",
   "signale_par": "recherche dans le corpus",
   "pertinence": 2,
-  "remarque": "au féminin ; cf. Eccl. 703, Thesm. 1223a"
+  "remarque": "au féminin ; cf. Eccl. 703, Thesm. 1223"
  },
  {
   "v": "224",
@@ -7213,7 +7213,7 @@
   "v": "224",
   "lemme": "οὗτος σὺ ποῖ θεῖς;",
   "categorie": "aristophane",
-  "ref": "Ar. Thesm. 1223a",
+  "ref": "Ar. Thesm. 1223",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:1223a",
   "citation": "ὀρθὴν ἄνω δίωκε. ποῖ θεῖς; οὐ πάλιν",
   "traduction": "",
@@ -9159,7 +9159,7 @@
   "v": "230",
   "lemme": "κἀνάκυπτε",
   "categorie": "aristophane",
-  "ref": "Ar. Thesm. 1187a",
+  "ref": "R post Ar. Thesm. 1187 (didascalie)",
   "urn": "urn:cts:greekLit:tlg0019.tlg008.perseus-grc2:1187a",
   "citation": "ἀνακύπτι καὶ παρακύπτι",
   "traduction": "« il se dresse et se penche »",

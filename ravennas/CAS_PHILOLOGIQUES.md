@@ -130,7 +130,7 @@ Les notices sont rangées par page, dans `ravennas/cas/fXXX.md` ; la première, 
 | vv. 1090–1095 | f175v | f. 175v, l. 9–14 : paragraphoi biffées par la main de 1516 (« + »), attribution du v. 1090 (sch. 5) et οὐ κ᾽αἰρήσεισ· (v. 1094, sch. 6) | [`cas/f175v.md`](cas/f175v.md) |
 | v. 1097 | f175v | f. 175v, l. 16 : λαλο κα[ί→ὶ] καταρατο γύναικο· (grave orangé de 1516 sur καὶ ; « sine accentibus » de Velsen 1883 ; Juntine en un mot) | [`cas/f175v.md`](cas/f175v.md) |
 | vv. 1098, 1107 et 1108 | f175v | f. 175v, l. 17, 24 et 25 : notes de personnage de S2 à l'encre orangée (εὐρι^π ὡς περσεύς, κη^δ ὡς ανδρομε^δ, σκυ^θ), repassage de 1516 et mélectures de la Juntine | [`cas/f175v.md`](cas/f175v.md) |
-| v. 1099 | f175v | f. 175v, l. 18 : notice réfutée (R porte bien `δι αμεσου γὰρ`, ligature `υγ`) | [`cas/f175v.md`](cas/f175v.md) |
+| v. 1099 | f175v | f. 175v, l. 18 : NOTICE RÉFUTÉE (R porte `δι αμεσου γὰρ`, avec ligature `υγ`) | [`cas/f175v.md`](cas/f175v.md) |
 | vv. 1101–1103 | f175v | f. 175v, l. 20 et marge inférieure : supplément marginal de S2, signe gratté sous —+:— (Allen 1896), omission dans M et texte de la Juntine | [`cas/f175v.md`](cas/f175v.md) |
 | v. 1114 | f175v | f. 175v, l. 31 et sch. 15 : τὸ σκυτο μῆ τι· μι κτὸν παίνεται· R (σηντο μήτϊ M) ; κύστο Scaliger / σῦκο Sommerstein ; μικκὸν Bentley / μικρὸ edd. | [`cas/f175v.md`](cas/f175v.md) |
 | v. 1115 | f175v | f. 175v, l. 32 : δεῦρο· δεῦρό R M Iunt. et la suspension κόρ(ησ) (ςς), source de κόρεις dans la Juntine | [`cas/f175v.md`](cas/f175v.md) |
