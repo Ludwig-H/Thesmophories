@@ -107,9 +107,9 @@ Tous dans l'article **910**, passé au commentaire critique :
 - **895** (critique) : la phrase « Or le proverbe grec « jeter une pierre à une herbe » (Apostolius, XIV, 72) : »
   n'a pas de verbe principal (l'ancienne rédaction désactivée, source l. 2601, portait « Or il nous est justement
   parvenu un proverbe grec : ») ; non modifié.
-- **895**, **910** : les leçons de R sur lesquelles reposent les deux conjectures de l'auteur (βαϋζα ; ἀφύων, avec
-  ἰφύων dans la scholie marginale) sont à contrôler sur l'image lors de la transcription diplomatique de f173r (pas
-  encore faite).
+- **895**, **910**. La [transcription](../../../ravennas/transcription/f173r.xml) donne βαϋζα, l. 19.
+  Au v. 910, l. 34, revu sur les deux clichés, R porte **ἀφύων**, comme M, f. 14v. Dans la marge droite de R,
+  l. 2 de la scholie 7, on lit **ϊφύων ϊφύον**. La première ligne de celle-ci est en regard du v. 909.
 - **898** : « un fragment de la comédie perdue d'Aristophane des Δαιταλεῖς, *Convives*, **transmise** par Pollux » :
   c'est le fragment que transmet Pollux (« transmis ») ; plus loin, « la locution grecque […] conservée par Isocrate
   et **auquel** Aristophane fait vraisemblablement allusion » (« à laquelle »), dans une phrase interrogative
@@ -127,14 +127,18 @@ Tous dans l'article **910**, passé au commentaire critique :
   deux côtés, à harmoniser au gré de l'auteur.
 - **910**, note sur la chute des lettres initiales : « ainsi au **vers 555** du manuscrit de Ravenne : « ὡς τλεγγίδας
   λαβοῦσαι » » : ὡς στλεγγίδας λαβοῦσαι est au **v. 556** (Hall–Geldart ; article **556–7** de l'auteur,
-  `f169r/commentaire.tex`). Non modifié. (Le v. 834, Στηνίοισι, est exact.)
-- **910** : la conjecture τιφύων n'est pas référencée : son auteur n'est désigné que par « Gag*** » (nom
-  volontairement altéré, note 6) et les « plusieurs articles récents » qui l'ont reprise ne sont pas cités ; pour
-  l'apparat, la référence serait à compléter [à vérifier]. Le ton des notes sur « Gag*** » et sur Olson est celui de
-  l'auteur : conservé mot pour mot.
-- **910** : la glose d'Hésychius λαίφια· ῥάκη (« λ 171 ») est marquée « (Boeot. Cret.) » par M. Schmidt (éd. min.,
-  col. 956, lue sur l'OCR) et reprise dans sa liste des mots béotiens (col. 1597) : le mot serait dialectal, point
-  que l'argument ne relève pas [à vérifier sur Latte] ; le numéro λ 171 n'a pu être contrôlé.
+  `f169r/commentaire.tex`). Numéro rectifié depuis dans `critique.tex`. Les deux exemples (556 et 834) ont été revus sur les photos.
+- **910**. Pour le renvoi de « Gag*** » (note 6), voir J. F. Gannon, thèse de Yale, 1982, p. 125, d'après
+  Hartwig, *Philologus* 152 (2008), p. 49, n. 4 et Méndez Dosuna, *Philologus* 160 (2016), p. 166, n. 17
+  (*non vidi*). Austin 1990, p. 27, cite τιφύων. Ces deux articles reprennent la discussion de l'image
+  sexuelle mais lisent ἰφύων. Le ton des notes sur « Gag*** » et sur Olson est celui de l'auteur, conservé
+  mot pour mot.
+- **910**. Contrôle du 26 décembre sur les éditions, [dossier du vers](../../../recherche/thesm_910.md).
+  Hésychius λ 171, Latte–Cunningham IIb, p. 717, porte effectivement λαίφια· ῥάκη (H ῥάκκη).
+  Schmidt, III, p. 7, propose λαίφεα, puis classe λαίφια dans **deux** listes, béotienne et crétoise,
+  IV.2, p. 157, 159 et éd. min. de 1867, col. 956, 1597 et 1602. Voir surtout la scholie à *Od.* XX, 206.
+  **Tammaro** a publié avec réserve **λαιφίων** en 2006, p. 493. L'explication paléographique de l'auteur
+  demeure distincte. L'apparat et l'index mentionnent les deux propositions.
 <!-- fin signalés -->
 
 ### Passages marqués en orange (`\eff`) dans la source
