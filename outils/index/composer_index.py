@@ -56,7 +56,7 @@ def vers(v):
 
 
 def glose(g):
-    return re.sub(r'^([α-ω]) (\d+)$', r'\1~\2', g)
+    return re.sub(r'^([α-ω]{1,2}) (\d[^\s]*)$', r'\1~\2', g)
 
 
 def liste(s):

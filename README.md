@@ -5,22 +5,23 @@ seul témoin médiéval de la pièce, le *Ravennas* (Ravenne, Biblioteca Classen
 ms. 429, milieu du Xᵉ siècle, ff. 162v–177r) : transcription diplomatique, apparat,
 *loci paralleli*, commentaire critique, texte établi, traduction et commentaire.
 
-> **État du chantier** (25 décembre 2026) : un **audit général est en cours** (transcription relue sur
+> **État du chantier** (26 décembre 2026) : un **audit général est en cours** (transcription relue sur
 > l'image, texte, références, lieux parallèles, lexiques et proverbes).
 >
 > - **Transcription diplomatique** : les 30 pages (1 283 lignes, 461 scholies et gloses, après suppression de 5 décalques en miroir sur `f170v` et `f174v`) et leurs `diplo.tex` sont faits ; 10 folios de la campagne de relecture aveugle sont entièrement contre-vérifiés et portés (`f170r`, `f170v`, `f171r`, `f171v`, `f172r`, `f174r`, `f174v`, `f175r`, `f176r`, `f177r`), plus corrections ponctuelles sur `f164v`, `f165r`, `f166r`, `f169r`, `f175v`, `f176v` (`f175v`, `f176v` restent à contre-vérifier).
->   Études : [mains et graphie](ravennas/ETUDE_GRAPHOLOGIQUE.md), [couches d'écriture](ravennas/STRATIGRAPHIE_COUCHES.md) (911 interventions synchronisées),
+>   Études : [mains et graphie](ravennas/ETUDE_GRAPHOLOGIQUE.md), [couches d'écriture](ravennas/STRATIGRAPHIE_COUCHES.md) (921 interventions synchronisées),
 >   [119 cas philologiques](ravennas/CAS_PHILOLOGIQUES.md) (les 50 derniers restent à contrôler).
-> - ***Loci paralleli*** : rédigés pour 17 pages (`f162v`–`f170v`), chaque lieu contrôlé sur sa source ;
->   collecte partielle vérifiée sur `f171r`–`f171v` (570 nouveaux lieux) et collecte en cours pour la suite.
-> - **Apparat critique** : rédigé pour 4 pages (`f162v`, `f163r`, `f163v`, `f164v`), à contrôler ; dossiers
->   critiques prêts pour les 30 (`edition/donnees/dossiers/`).
+> - ***Loci paralleli*** : rédigés pour les 30 pages (`f162v`–`f177r`, vv. 1–1231), chaque lieu contrôlé sur sa source primaire.
+> - **Apparat critique** : rédigé pour les 30 pages (`f162v`–`f177r`, vv. 1–1231) ; l'ensemble des 30 pages
+>   est aligné sur le texte établi et contre-vérifié sur les sources primaires (R, Juntine 1516, Bâle 1532,
+>   Zanetti 1538, Brubach 1544, papyrus, Souda) ; dossiers critiques dans `edition/donnees/dossiers/`.
 > - **Texte, traduction, commentaires et liminaires** : en place pour les 30 pages ; constats de fait de l'audit
->   portés sur `f162v`–`f166r` et coquilles de références corrigées sur `f167v`–`f176v` (points ouverts consignés
->   dans [`edition/ARBITRAGES_OUVERTS.md`](edition/ARBITRAGES_OUVERTS.md)). Deux chapitres liminaires
->   (`edition/chapitres.tex`) et trois index contrôlés (`edition/index/` : 344 + 32 gloses d'Hésychius,
->   79 proverbes, 97 images) sont intégrés au volume ; l'introduction générale et les annexes de 2023 (`latex/`)
->   restent à reprendre.
+>   portés sur `f162v`–`f166r`, coquilles de références corrigées sur `f167v`–`f176v` et 313 avis critiques
+>   (`190` en commentaire critique, `123` en commentaire de la pièce) intégrés sur les 30 folios (points ouverts
+>   consignés dans [`edition/ARBITRAGES_OUVERTS.md`](edition/ARBITRAGES_OUVERTS.md)). Deux chapitres liminaires
+>   (`edition/chapitres.tex`) et trois index contrôlés (`edition/index/` : 451 + 38 gloses d'Hésychius,
+>   97 proverbes en 113 entrées, 149 images en 174 entrées) sont intégrés au volume ; l'introduction générale
+>   et les annexes de 2023 (`latex/`) restent à reprendre.
 >
 > Le volume se compile (voir plus bas) ; le PDF sera déposé ici avec la première version.
 
