@@ -90,12 +90,12 @@ Wilson ne connaît ni P.Oxy. 4935 (publié en 2009) ni 5132 (2012). Codex : « R
 | 757 | ].ολοι· | — | le papyrus est endommagé au-dessus du point en haut : pas de trace possible d'apostrophe |
 | 758-759 | ]ερματηϲιερειαϲγιγ[ ; ].γιγνεται τουτ[ | ἱερείας R : ἱερέας Austin–Olson | paragraphos dans R au début de 759 |
 | 760 | ]ημικα·τιϲεξεκορηϲ[ | Μίκα R : Μίκκα Lobeck | Μίκα attesté par une inscription attique du Vᵉ s. (*SEG* 21, 97, 15) ; pas de signe sûr de changement d'interlocuteur |
-| 761 | ]απητηνπ.ι.α..υξ[ | σοὐξῃρήσατο R : σοὐξηράσατο Fritzsche | le vers, supprimé par Lobeck et par Hall–Geldart, figure dans le papyrus ; pour le verbe, « there is no way of finding what the papyrus had » |
+| 761 | ]απητηνπ.ι.α..υξ[ | σοὐξηιρήσατο R, σου ᾽ξηράσατο Fritzsche, σου ᾽ξηρύσατο Ellebodius | Le papyrus atteste le vers, crochets chez Blaydes, Velsen (761–764), Hall et Geldart. [Lobeck](lobeck.md) avait suspendu son jugement. Le [cliché](ellebodius.md) ne permet pas de trancher entre les verbes. |
 | 947-948 | — | R coupe après ἐνθάδε et ἀνέχω- | colométrie |
 | 950 | ]ιν..των[ | — | Cockle lit ]ιν et préfère ce texte à τ]ων ωρων[ |
 | 955-956 | ]ονχο[ ; ]...πο[ | — | Cockle approuve la colométrie de Rogers (χειρὶ σύναπτε χεῖρα, ῥυθ- / μὸν χορείας ὕπαγε πᾶσα· / βαῖνε καρπαλίμοιν ποδοῖν) |
 
-Correction : l'apparat de l'auteur range la ligne ]απητηνπ.ι.α..υξ[ au v. 760 (plage d'apparat) ; c'est le v. 761. Austin (1990, p. 10 n. 4) : 3839 et 3840 confirment « les corrections de Brunck aux v. 745 et 746, de Fritzsche au v. 745, de Lobeck au v. 754 et d'Enger au v. 1185 ».
+Le groupe ]απητηνπ.ι.α..υξ[ figurait sous le v. 760 dans l'ancien apparat de l'auteur. Il est maintenant rangé sous le [v. 761](../edition/folios/f171r/apparat.tex). Austin (1990, p. 10 n. 4) : 3839 et 3840 confirment « les corrections de Brunck aux v. 745 et 746, de Fritzsche au v. 745, de Lobeck au v. 754 et d'Enger au v. 1185 ».
 
 ### 3.3 P.Oxy. LVI 3840 + LXXIII 4935 + LXXVIII 5132 (MP³ 154.001)
 

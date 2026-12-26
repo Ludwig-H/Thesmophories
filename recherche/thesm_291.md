@@ -45,6 +45,19 @@ est incertain. À qui voudrait tirer un argument du blanc avant σθ, il faut
 demander ce qu'il fait du blanc avant κον. L'espacement ne décide ni de
 l'analyse de πρός ni de l'histoire du modèle.
 
+### Un désaccord à Padoue
+
+Le 24 janvier 1575, Ellebodius ajoute à sa liste d'embarras deux mots
+de la [p. 518 du Froben](https://archive.org/details/bub_gb_NVBJxJmhIW8C/page/n551/mode/1up).
+Il dit ne pas savoir ce qu'est θάληκος. Pour χοῖρον il rapporte, en
+la rejetant, la leçon de Michel Sophianos. *In luogo di χοῖρος legeva
+χῆρος*. « Au lieu de “porc”, il lisait “veuf”. » Il s'agit, dans la
+lettre, de deux **nominatifs**. Comment faire de l'un d'eux une
+épithète de la fille ou du mari dans le vers transmis ? Il faudrait
+en savoir davantage sur le reste de la phrase de Sophianos.
+[Lettre 154, p. 412](https://real-eod.mtak.hu/19316/1/Ellebodius_vn.pdf#page=412),
+[autographe de Milan, f. 83r et rapprochements](ellebodius.md).
+
 ## Le point de départ de Willems
 
 Les pages 547–550 de la [note 8 de Willems](sources_willems_taillardat.md)
@@ -213,7 +226,7 @@ Dans Hésychius, θ 50, **θάλλικα** est expliqué par σάκκου εἶ�
 λ de θαλλικὰ dans H ferme la première syllabe. Le mot qui suit, θαλλίς
 (θ 51), est expliqué par μάρσιππος μακρός. Le voisinage est intéressant.
 En revanche, la forme θαλλικοποιοί au θ 48, d'où l'on tire le cuir des
-coffrets, repose sur l'intervention de Latte (II, p. 386, vue 398), H
+coffrets, repose sur l'intervention de Latte (2ᵉ éd. par Cunningham, IIa, p. 386, vue 398), H
 ayant θαλιοποιοί. On ne peut faire à la fois garantir la matière, la forme,
 le nom et l'usage de l'objet par ces trois entrées.
 
