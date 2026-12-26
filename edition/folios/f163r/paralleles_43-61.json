@@ -3097,15 +3097,15 @@
   "v": "46",
   "lemme": "κατακοιμάσθω",
   "categorie": "lexicographes",
-  "ref": "Moer. p. 192 Bekker",
+  "ref": "Moer. β 26 Hansen (p. 88)",
   "urn": "",
-  "citation": "βαυκαλᾶν Ἀττικοί, κατακοιμίζειν Ἕλληνες.",
+  "citation": "βαυκαλᾶν Ἀττικοί· κατακοιμίζειν Ἕλληνες.",
   "traduction": "« baukalân chez les Attiques, katakoimízein chez les Grecs (de la langue commune) »",
   "verifie": "scan",
-  "verification": "Moeris, éd. I. Bekker (Berlin, 1833), p. 192, l. 37 (.sources/web/lexiques/moeris_ocr/n200.jpg, image lue) ; note : « 37. βαυκαλῶν P. »",
+  "verification": "D. U. Hansen, Das attizistische Lexikon des Moeris (SGLG 9, 1998), β 26, p. 88 (PDF p. 265, image lue ; Bekker p. 192, 37)",
   "signale_par": "dépouillement des lexiques locaux (κατακοιμ*)",
   "pertinence": 1,
-  "remarque": "Pour l'atticiste, « endormir » (κατακοιμίζειν) n'est pas attique : l'attique dit βαυκαλᾶν, « bercer en chantant » (Sud. β 193 Βαυκαλᾶν· τιθηνεῖσθαι μετ᾽ ᾠδῆς τὰ παιδία, First1K). Le chant du serviteur, qui « endort » les oiseaux, a quelque chose d'une berceuse. Numéro de Hansen non contrôlé."
+  "remarque": "Pour l'atticiste, « endormir » (κατακοιμίζειν) n'est pas attique : l'attique dit βαυκαλᾶν, « bercer en chantant » (Sud. β 193 Βαυκαλᾶν· τιθηνεῖσθαι μετ᾽ ᾠδῆς τὰ παιδία, First1K). Le chant du serviteur, qui « endort » les oiseaux, a quelque chose d'une berceuse. Numéro β 26 Hansen contrôlé sur scan PDF."
  },
  {
   "v": "46",
@@ -8935,15 +8935,15 @@
   "v": "57",
   "lemme": "καὶ χοανεύει",
   "categorie": "lexicographes",
-  "ref": "Moer. p. 213 Bekker",
+  "ref": "Moer. χ 21 Hansen (p. 152)",
   "urn": "",
-  "citation": "χοανεῦσαι Ἀττικοί, χωνεῦσαι Ἕλληνες.",
+  "citation": "χοανεῦσαι Ἀττικοί· χωνεῦσαι Ἕλληνες.",
   "traduction": "« khoaneûsai chez les Attiques, khôneûsai chez les Grecs »",
   "verifie": "scan",
-  "verification": "Moeris, éd. I. Bekker (Berlin, 1833), p. 213, l. 11 (.sources/web/lexiques/moeris_ocr/n221.jpg, image lue)",
+  "verification": "D. U. Hansen, Das attizistische Lexikon des Moeris (SGLG 9, 1998), χ 21, p. 152 (PDF p. 329, image lue ; Bekker p. 213, 11 ; app. Ar. Thesm. 57. 62)",
   "signale_par": "recherche/testimonia.md (Moeris, au v. 62)",
   "pertinence": 2,
-  "remarque": "χοανεύω est la forme attique (χωνεύω celle de la langue commune) : Aristophane l'emploie au v. 57 et, par Mnésiloque, au v. 62 (τουτὶ τὸ πέος χοανεῦσαι). Cf. Hsch. χ 575 χοανεῦσαι· χωνεῦσαι (testimonium déjà cité). Numéro de Hansen (χ 21) non contrôlé."
+  "remarque": "χοανεύω est la forme attique (χωνεύω celle de la langue commune) : Aristophane l'emploie au v. 57 et, par Mnésiloque, au v. 62 (τουτὶ τὸ πέος χοανεῦσαι). Cf. Hsch. χ 575 χοανεῦσαι· χωνεῦσαι (testimonium déjà cité). Numéro χ 21 Hansen contrôlé sur scan PDF."
  },
  {
   "v": "57",

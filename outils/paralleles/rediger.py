@@ -26,7 +26,7 @@ def nettoyer(c):
     c = re.sub(r'‘([^‘’]*)’', r'«\1»', c)
     c = re.sub(r"[᾿’ʼ']", '᾽', c)
     c = re.sub(r'(?<=[A-Za-zÀ-ÿ])᾽(?=[A-Za-zÀ-ÿ])', "'", c)
-    c = re.sub(r'σ(?=[^\w᾽⟨⟩\[\]†-]|$)', 'ς', c)
+    c = re.sub(r'(?<=[\u0370-\u03ff\u1f00-\u1fff])σ(?=[^\w᾽⟨⟩\[\]†-]|$)', 'ς', c)
     c = re.sub(r'\s+', ' ', c).replace(' | ', ' — ').replace('« ', '«').replace(' »', '»').strip()
     return c.rstrip(' .,;:·')
 

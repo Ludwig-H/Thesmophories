@@ -7608,12 +7608,12 @@
   "ref": "Hsch. χ 657",
   "urn": "drive:hsch:IV#pdf259",
   "citation": "χοῦς· ἄνθρωπος (Gen. 2, 7). καὶ τὸ ἐπιβαλλόμενον τῷ ὀρόφῳ χῶμα (Thuc. 2, 76, 2 . .). καὶ μέτρον ⟨ηʹ⟩ κοτυλῶν (Ar. Equ. 95 . .). καὶ ἐρ⟨ε⟩ίπιον",
-  "traduction": "",
-  "verifie": "corpus",
-  "verification": "hsch.py --ref χ 657 (Hansen–Cunningham IV, p. 227)",
+  "traduction": "Homme. Aussi la terre rapportée sur un toit, une mesure de ⟨huit⟩ cotyles et une ruine.",
+  "verifie": "scan",
+  "verification": "Hansen–Cunningham IV, p. 227, χ 657, texte et apparats, vue 259. Comparer Hultsch, Metrol., I, p. 328, l. 13–14 (vue 356).",
   "signale_par": "recherche dans le corpus",
   "pertinence": 3,
-  "remarque": "test. de l’éditeur : Σᵇ χ 147 = Ael. Dion. χ 16 ; χοῦς et κοτύλη, les deux mesures de notre clause"
+  "remarque": "Le manuscrit ne précise pas le nombre de cotyles. Les huit de R. Tosi (1973/74, p. 259) viennent des scholies. Gronovius avait suppléé douze. Voir au v. 746 la table métrologique 29.8, Σ Ach. 961 et Σ Eq. 95. Pour la source de la glose, les éditeurs indiquent Σᵇ χ 147 = Ael. Dion. χ 16 et les scholies."
  },
  {
   "v": "348",

@@ -1,12 +1,12 @@
 # Travaux de 2004 à 2026 utiles à l'édition des *Thesmophories* et absents de la recension
 
-> Relevé du 23 décembre 2026 : titres parus de 2004 à 2026 qui manquaient à la recension ([études](etudes_thesmophories.md),
+> Relevé du 23 décembre 2026 (complété et vérifié sur copies locales / OCR les 25 et 26 décembre 2026, voir `.travail/audit_20261223/biblio/articles_verifies.md` et `recherche/traces_hesychius_paremiographie_images.md`) : titres parus de 2004 à 2026 qui manquaient à la recension ([études](etudes_thesmophories.md),
 > [éditions](bibliographie_editions.md)). **Principe** : aucune référence de mémoire. Chaque fiche donne l'adresse consultée et ce qui y a
 > été lu ; « [à vérifier] » signale ce qui n'a pas pu être contrôlé. Repérage : OpenAlex et Crossref (titres sur Aristophane, 2004-2026,
 > parcourus un à un), Dialnet, Zenon (DAI), Persée, BMCR, HAL, dépôts d'universités, sites d'éditeurs.
 > Les numéros de ligne donnés sous « Usage » renvoient à l'état des fichiers à cette date.
 
-*113 fiches.*
+*125 fiches.*
 
 
 ## 1. Texte et critique des *Thesmophories* : éditions, études d'ensemble, articles par vers
@@ -18,7 +18,7 @@
 - *Vers ou sujet* : v. 419 (nouvelle conjecture : ταμιεύεσθ' ἢ προαιρούσαις λαθεῖν).
 - *Usage* : dernière proposition en date sur un vers que l'édition discute (f167r/critique.tex, l. 6), et qui reprend le λαθεῖν de Scaliger, traité là de « déplorable conjecture » d'après Willems : à porter à l'apparat et à discuter. À vérifier en même temps : le lemme de cette note porte ταμιεύεσθαι προαιρούσαις, le texte imprimé (texte.tex, l. 43) ταμιεῦσαι καὶ προαιρούσαις.
 - *Preuve* : https://www.patroneditore.com/articoli/8978/tre-passi-di-aristofane (page de l'éditeur, résumé lu : « *Th.* 419 (read ταμιεύεσθ' ἢ πρ. λαθεῖν ?) ») ; Torrossa, notice 5913131.
-- *Accès* : libre chez l'éditeur, après inscription gratuite (PDF non ouvert).
+- *Accès* : verrouillé chez l'éditeur (inscription/panier requis le 25/12/2026 ; PDF non ouvert dans les archives libres de Bologne).
 
 **2.** R. Kassel, « Aus der Arbeit an den Poetae Comici Graeci (14-16) », *ZPE* 154 (2005), p. 59-68, avec « Nachtrag », *ZPE* 155 (2006), p. 22, et corrigendum, *ZPE* 158 (2006), p. 88.
 - *Vers ou sujet* : long examen d'Austin–Olson 2004 ; vers connus par la réponse d'Austin : 2, 135, 182, 217, 305-309, 325, 326, 354, 398, 812, 981-982, 1004, 1088, 1187, 1194.
@@ -26,17 +26,17 @@
 - *Preuve* : https://www.logeion.upatras.gr/sites/logeion.upatras.gr/files/pdffiles/001-010_Kassel_afieroma_Logeion%206%202016.pdf (bibliographie de Kassel, n° 123, PDF lu) ; Austin–Olson, addenda de 2008, p. 351 ; C. Austin, « A Baker's Dozen », *Hyperboreus* 16-17 (2011), PDF lu, qui répond à Kassel vers par vers.
 - *Accès* : payant (JSTOR, Habelt) [contenu lu seulement à travers Austin 2011].
 
-**3.** C. Austin, « A Baker's Dozen : *Thesm.* × 12, *Clouds* × 1 », *Hyperboreus* 16-17 (2010-2011) ; et C. Austin, S. D. Olson, « Addenda and Corrigenda to the paperback edition (2008) », dans la réédition brochée d'*Aristophanes. Thesmophoriazusae*, Oxford, 2009, p. 351-352, **jamais exploités**.
+**3.** C. Austin, « A Baker's Dozen : *Thesm.* × 12, *Clouds* × 1 », *Hyperboreus* 16-17 (2010-2011), p. 264-270 ; et C. Austin, S. D. Olson, « Addenda and Corrigenda to the paperback edition (2008) », dans la réédition brochée d'*Aristophanes. Thesmophoriazusae*, Oxford, 2009, p. 351-352, **jamais exploités**.
 - *Vers ou sujet* : Austin 2011 : v. 2, 182, 217, 305-309, 325, 326, 354, 398, 812, 981-982, 1004, 1088, et priorités aux v. 135, 325, 357, 364, 644, 1194. Addenda : v. 19 ou environ (Antiphane, fr. 194, 12), 99, 662, 890, 928, 1029-1030, 1051.
 - *Usage* : douze notes sur la pièce, qui reviennent sur plusieurs choix de l'édition de 2004 : citer « Austin 2011 » quand il se corrige.
 - *Preuve* : https://bop.unibe.ch/Hyperboreus/article/download/13253/16126 (PDF lu) ; `.sources/drive/ThesmoBiblio/texte/Thesmophoriazusae (Aristophanes, Austin, Colin etc.).txt`, l. 22341 et suiv. (copie locale de la réédition, lue).
-- *Accès* : Austin 2011 libre ; addenda dans la copie locale.
+- *Accès* : Austin 2011 libre ; copie locale OCRisée et contrôlée visuellement (`.sources/web/articles_recents/Austin_2011_Hyperboreus_Bakers_Dozen_ocr.{pdf,txt}`) ; addenda dans la copie locale.
 
 **4.** N. Holzberg, « Aristophanes. Eine Bibliographie », *Logeion* 14 (2024), p. 219-469, DOI 10.26225/7v6g-t516.
 - *Vers ou sujet* : toute la pièce.
 - *Usage* : instrument à dépouiller en premier : il donne une cinquantaine de titres absents de la recension et règle une bonne part des points « à vérifier » de `etudes_thesmophories.md` § 6 (voir plus bas, « Points de la recension réglés au passage »).
 - *Preuve* : https://logeion.upatras.gr/sites/logeion.upatras.gr/files/pdffiles/226_logeion_14_2024_LOGEION%2014.1%20(2024).pdf (PDF de 251 p. lu : partie A, titres 1990-2024 avec leurs comptes rendus ; partie B, index systématique, avec un relevé **par vers** des études sur les *Thesmophories*, p. 458-460).
-- *Accès* : libre.
+- *Accès* : libre ; copie locale vérifiée (`.sources/web/articles_recents/Holzberg_2024_Logeion14_Bibliographie.{pdf,txt}`, index p. 458-460 contrôlé visuellement).
 
 **5.** F. Cannatà, « Contributi ad Aristofane, *Tesmoforiazuse* », *RCCM* 48.1 (2006), p. 159-174, DOI 10.1400/53442.
 - *Vers ou sujet* : discussions de lieux de la pièce à propos d'Austin–Olson 2004 [vers à relever].
@@ -48,37 +48,36 @@
 - *Vers ou sujet* : v. 471 : défense de la leçon de R, la « faute » de genre étant voulue.
 - *Usage* : à citer à l'apparat et au commentaire du v. 471.
 - *Preuve* : API Crossref (DOI, titre, revue, année) ; https://livrepository.liverpool.ac.uk/id/eprint/3164175 (notice du dépôt vue dans le moteur de recherche : pages 157-165, mots clés « textual criticism », « gender ») ; Holzberg 2024.
-- *Accès* : version éditée déposée à Liverpool (libre d'après la notice ; serveur injoignable le 23/12/2026).
+- *Accès* : version éditée déposée à Liverpool (`.../3164175/1/Hermes_2021_2_157-165_Cartlidge.pdf`, libre d'après la notice ; serveur injoignable / expiration de délai le 23 et le 25/12/2026).
 
 **7.** J. M. [M.] Labiano Ilundain, « Ar. *Th.* 61. συγγογγύλας καὶ συστρέψας. Artesanía, sexo y crítica literaria en la Comedia Aristofánica », *Exemplaria Classica* 28 (2024), p. 83-105, DOI 10.33776/ec.v28.7799.
 - *Vers ou sujet* : v. 61 (et *Lys.* 975) : les deux verbes diraient la concision du style, contre la prolixité d'Agathon.
 - *Usage* : seul article sur ce vers, où l'édition adopte la conjecture d'Enger contre γογγυλίσας de R ; à discuter au commentaire.
 - *Preuve* : https://ariasmontano.uhu.es/entities/publication/a5c2549f-6840-4b58-831a-c20a5fa5f15b (notice et résumé lus, licence CC BY-NC-SA 4.0) ; Holzberg 2024 (pages).
-- *Accès* : libre.
+- *Accès* : libre (licence CC BY-NC-SA 4.0) ; téléchargé et vérifié visuellement (`.sources/web/articles_recents/LabianoIlundain_2024_EC28_Thesm61.{pdf,txt}`).
 
 **8.** A. M. Belardinelli, « Aristofane, *Tesmoforiazuse*, 5-22. Una rilettura », *RCCM* 63.1 (2021), p. 35-51, DOI 10.19272/202106501003.
 - *Vers ou sujet* : v. 5-22 : dialogue sur la vue et l'ouïe, eccyclème, mise en scène d'Euripide.
 - *Usage* : complète Mauduit–Saetta Cottone 2014, déjà recensé, pour le prologue.
 - *Preuve* : https://iris.uniroma1.it/handle/11573/1549254 (notice et résumé vus dans le moteur de recherche : revue, tome, pages, DOI ; page elle-même fermée aux requêtes automatiques).
-- *Accès* : PDF déposé à la Sapienza, « tous droits réservés » (usage personnel).
+- *Accès* : PDF déposé à la Sapienza (`.../11573/1549254/1/Belardinelli_Aristofane_2021.pdf`), « tous droits réservés » (HTTP 403 anti-robot le 25/12/2026).
 
 **9.** A. Tessier, « Una antilabe aristofanea davvero singolare (*Thesm.* 916) », dans A. Mastrocinque, A. Tessier (éd.), *Paignion. Piccola Festschrift per Francesco Donadi* (Graeca Tergestina, Praelectiones Philologae Tergestinae 9), Trieste, EUT, 2016, p. 115-127.
 - *Vers ou sujet* : v. 916 (partage du vers entre deux locuteurs dans la parodie d'*Hélène*).
 - *Usage* : attribution des répliques et colométrie de R (*Hélène*, v. 913-916).
 - *Preuve* : Holzberg 2024, s. v. Tessier (volume, éditeurs, collection, pages) ; OpenAlex, notice du dépôt de Trieste hdl 11368/2884037 (accès « green »).
-- *Accès* : libre (dépôt de l'Université de Trieste ; fermé aux requêtes automatiques).
+- *Accès* : libre sur le dépôt de l'Université de Trieste (`.../10077/13023/7/GT9_Praelectiones.pdf` ; renvoie 0 octet aux requêtes automatiques le 25/12/2026).
 
 **10.** P. J. Finglass, « Unpublished Conjectures at Leiden on the Greek Dramatists », *GRBS* 49 (2009), p. 187-221.
 - *Vers ou sujet* : v. 74 (ἐμέ) et 99 (γάρ).
-- *Usage* : corrige l'apparat : au v. 99, γάρ est de Valckenaer (1757) avant Burges (1820) et Bergk ; `apparat.tex` (f. 163v, entrée 99) et `conjectures_sources.md` l'ignorent. Voir aussi, du même, « Unpublished Emendations by Peter Elmsley on Euripides and Aristophanes », *CQ* 57 (2007), p. 742-746, DOI 10.1017/S0009838807000663 [contenu pour les *Thesm.* non vérifié ; copie libre signalée à Bristol].
+- *Usage* : corrige l'apparat : au v. 99, γάρ est de Valckenaer (1757) avant Burges (1820) et Bergk ; `apparat.tex` (f. 163v, entrée 99) et `conjectures_sources.md` l'ignorent. Voir aussi, du même, « Unpublished Emendations by Peter Elmsley on Euripides and Aristophanes », *CQ* 57 (2007), p. 742-746, DOI 10.1017/S0009838807000663 [contenu pour les *Thesm.* non vérifié ; copie déposée à Bristol `Elmsley_and_Euripides_CQ_.pdf`, HTTP 403 le 25/12/2026 ; le PDF de *GRBS* 47, 2007 présent localement ne traite que de Sophocle].
 - *Preuve* : https://grbs.library.duke.edu/index.php/grbs/article/download/1131/1211/4571 (PDF lu : p. 201-202, conjectures de L. C. Valckenaer dans le ms. de Leyde BPL 493, datées de 1757 ; « *Thesm.* 99 γάρ (Burges 1820 tacite) » ; n. 26 : la conjecture de *Thesm.* 74, connue par Dobree, est dans le même manuscrit).
-- *Accès* : libre (GRBS).
+- *Accès* : libre (GRBS) ; copie locale vérifiée visuellement pour 2009 (`.sources/web/articles_recents/Finglass_2009_GRBS49_Leiden_Conjectures.{pdf,txt}`).
 
 **11.** S. Amigues, « Glanes naturalistes dans la collection des Universités de France », *REG* 118.2 (2005), p. 382-390, DOI 10.3406/reg.2005.4632.
-- *Vers ou sujet* : v. 909-910 (ἰφύων).
-- *Usage* : l'édition s'appuie deux fois sur l'article de 1988 du même auteur (*JS*, p. 157-171) pour voir dans l'ἴφυον la nielle des blés (f167v et f173r) : il faut vérifier si l'auteur y revient en 2005.
-- *Preuve* : API Crossref (DOI déposé par Persée : titre, tome, pages) ; Holzberg 2024, index par vers : « 909 f. Amigues 2005 ».
-- *Accès* : libre sur Persée (contenu non lu : Persée exclut les robots).
+- Les p. 386–387 concernent les v. 909–910 (ἰφύων). Amigues y maintient l'identification de 1988 avec la nielle des blés, espèce sauvage opposée à la coquelourde cultivée. Elle en tire un argument sur la pauvreté de la famille que les comiques prêtent à Euripide. Voir [le dossier du v. 910](thesm_910.md) et les v. 455–456.
+- Les « Glanes » sur la *Paix* 1184, p. 386, rapprochent le suc de silphium et le cresson des *Guêpes* 455. Comparer aussi Hsch. κ 789, κάρδαμα βλέπειν, aux parallèles du v. 616. Dans la pièce, le prétexte est la strangurie.
+- [Article lu sur les neuf pages de Persée](https://www.persee.fr/doc/reg_0035-2039_2005_num_118_2_4632). Copie locale dans `.sources/web/articles_recents/Amigues_2005_REG118_Glanes.pdf`.
 
 
 ### Utile
@@ -93,7 +92,7 @@
 - *Vers ou sujet* : v. 570 (forme transmise ἔχεσον).
 - *Usage* : forme discutée par tous les éditeurs ; à citer pour la morphologie.
 - *Preuve* : https://produccioncientifica.usal.es/documentos/5e4fc3b029995245c6b2d000?lang=fr (notice de Salamanque : revue, tome, pages) ; Holzberg 2024, index par vers : « 570 ».
-- *Accès* : *Faventia* est en accès libre (RACO) ; PDF non ouvert.
+- *Accès* : *Faventia* est en accès libre sur RACO, mais bloqué par Cloudflare (HTTP 403 le 25/12/2026).
 
 **14.** V. Tammaro, « Noterella aristofanea (*Ra.* 15, *Th.* 218) », *Eikasmos* 30 (2019), p. 95-96.
 - *Vers ou sujet* : v. 218.
@@ -117,7 +116,7 @@
 - *Vers ou sujet* : v. 846-928.
 - *Usage* : style du trimètre dans la parodie d'*Hélène* (résolutions, fins de vers).
 - *Preuve* : API Crossref (DOI, titre, revue, pages) ; Holzberg 2024.
-- *Accès* : libre (*Myrtia*).
+- *Accès* : libre (*Myrtia*) ; téléchargé et vérifié visuellement (`.sources/web/articles_recents/Borea_2020_Myrtia35_Clausule_Thesm.{pdf,txt}`).
 
 **18.** L. Maggi, « Un'allusione orfica : Sofocle, *Aiace*, 1063, in Aristofane, *Tesmoforiazuse*, 885-886 », *Philologia philosophica* 3 (2024), DOI 10.19272/202415901002 [pages à vérifier].
 - *Vers ou sujet* : v. 885-886.
@@ -146,17 +145,17 @@
 - *Preuve* : OpenAlex (titre, revue, tome, pages, DOI).
 - *Accès* : non établi.
 
-**22.** Comptes rendus d'éditions non recensés : P. Voelke, *MH* (2005), p. 226-227 ; W. Stockert, *WS* 119 (2006), p. 319-321 ; S. Byl, *AC* 75 (2006), p. 284-285 ; C. Morenilla Talens, *Gnomon* 77 (2005), p. 1-5 (sur Prato 2001), DOI 10.17104/0017-1417_2005_1_1 ; A. H. Sommerstein, *Exemplaria Classica* 12 (2008), p. 283-300, et A. Blanc, *REG* 121 (2008), p. 810-815 (sur l'OCT de Wilson) ; G. Martin, *AC* 87 (2018), p. 314-315 (sur Saetta Cottone 2016).
+**22.** Comptes rendus d'éditions non recensés : P. Voelke, *MH* (2005), p. 226-227 ; W. Stockert, *WS* 119 (2006), p. 319-321 ; S. Byl, *AC* 75 (2006), p. 284-285 ; M. L. Lech, *AIGIS* 5.1 (2005), 6 p., et J.-M. Carbon, *Scholia Reviews* n.s. 15 (2006), 8 (sur Austin–Olson 2004) ; E. Melandri, *Prometheus* 30 (2004), p. 282-285, et C. Morenilla Talens, *Gnomon* 77 (2005), p. 1-5 (sur Prato 2001), DOI 10.17104/0017-1417_2005_1_1 ; A. H. Sommerstein, *Exemplaria Classica* 12 (2008), p. 283-300, et A. Blanc, *REG* 121 (2008), p. 810-815 (sur l'OCT de Wilson) ; G. Martin, *AC* 87 (2018), p. 314-315 (sur Saetta Cottone 2016).
 - *Vers ou sujet* : toute la pièce.
-- *Usage* : Sommerstein (dix-huit pages) discute des leçons de l'OCT : à dépouiller pour l'apparat [contenu non lu].
-- *Preuve* : Holzberg 2024, s. v. Austin–Olson, Wilson, Saetta Cottone ; OpenAlex (Morenilla, DOI) ; Austin–Olson, addenda de 2008, p. 351 (Byl).
-- *Accès* : *Exemplaria Classica* libre ; les autres payants ou Persée.
+- *Usage* : Sommerstein (dix-huit pages) discute des leçons de l'OCT : à dépouiller pour l'apparat [contenu non lu] ; Melandri (v. 279b, 365-366, 1077, 1177), Carbon et Lech (souvent daté à tort 2024 d'après le nom de fichier local) complètent la réception critique.
+- *Preuve* : Holzberg 2024, s. v. Austin–Olson, Wilson, Saetta Cottone ; OpenAlex (Morenilla, DOI) ; Austin–Olson, addenda de 2008, p. 351 (Byl) ; copies locales vérifiées (`.sources/web/etudes/Lech_2024_Aigis_cr_Austin-Olson.pdf`, `Carbon_2006_cr_Austin-Olson.pdf`, `cr_Prato2001_Prometheus30_2004_ocr.{pdf,txt}`).
+- *Accès* : *Exemplaria Classica*, *AIGIS*, *Scholia Reviews* et *Prometheus* libres ; les autres payants ou Persée.
 
 **23.** R. Renehan, « Some Passages in Aristophanes », *RhM* 149 (2006), p. 31-50.
 - *Vers ou sujet* : v. 504 (seul lieu de la pièce cité).
 - *Usage* : emploi de περιέρχομαι ; note d'une demi-page.
 - *Preuve* : http://www.uni-koeln.de/phil-fak/ifa/rhm/149/Renehan.pdf (PDF lu : p. 32, sur περιήρχετο).
-- *Accès* : libre (*RhM*).
+- *Accès* : libre (*RhM*) ; copie locale OCRisée et vérifiée visuellement p. 32 (`.sources/web/articles_recents/Renehan_2006_RhM149_Passages_Aristophanes_ocr.{pdf,txt}`).
 
 **24.** A. M. Belardinelli, « Aristofane e la *Medea* di Euripide : tre postille », dans V. Mastellari, B. Zimmermann, M. Ornaghi (éd.), *Chorodidaskalia*, Göttingen, Vandenhoeck & Ruprecht, 2022, p. 17-30, DOI 10.13109/9783949189449.17.
 - *Vers ou sujet* : peut-être v. 1130-1132 (cf. *Médée* 298-299) [à vérifier].
@@ -258,7 +257,7 @@
 - *Vers ou sujet* : scholies aux v. 21, 39, 136-137, 215, 275-276, 682, 855-857, 912, 1018, 1130.
 - *Usage* : valeur des renvois des scholiastes à Euripide, Eschyle, Cratinos ; sert directement au commentaire des parodies et au v. 215.
 - *Preuve* : https://ora.ox.ac.uk/objects/uuid:895ee7ea-67fb-4d45-a31a-906790445ec8 (dépôt d'Oxford, PDF lu : plus de quinze scholies de la pièce discutées) ; API Crossref pour le volume et les pages.
-- *Accès* : libre (ORA).
+- *Accès* : libre (ORA) ; copie locale extraite et vérifiée visuellement (`.sources/web/articles_recents/Willi_2024_Contextualizing_Comedy_Scholia.{pdf,txt}`).
 
 
 ### Utile
@@ -267,13 +266,13 @@
 - *Vers ou sujet* : scholies aux v. 21, 31, 162, 276-277 (parépigraphe), 393, 572, 710, 840, 917.
 - *Usage* : Didyme, Symmaque, Séleucos dans les scholies de la pièce ; parépigraphes.
 - *Preuve* : https://ora.ox.ac.uk/objects/uuid:e3b1fe23-3c48-42fa-8d65-175d349f2e54 et https://ora.ox.ac.uk/objects/uuid:1fc1a0c0-96a8-4f63-bd79-83d5d80c7df3 (PDF lus) ; API Crossref (pages).
-- *Accès* : libres (ORA ; le volume *The Play of Language* est en accès libre chez l'éditeur et sur OAPEN).
+- *Accès* : libres (ORA ; copies locales extraites et vérifiées dans `.sources/web/articles_recents/Willi_2024_Ancient_Scholarship_Aristophanes.{pdf,txt}` et `Willi_2025_Laughable_Errors_Scholia.{pdf,txt}` ; pagination finale de *Aevum Antiquum* 25 à vérifier sur la revue, absente du tiré à part ORA).
 
 **37.** J. Bilbao Ruiz, « Observaciones sobre la composición de los *scholia* de Aristófanes », *Minerva* 38 (2025), p. 89-114, DOI 10.24197/e2bhe813.
 - *Vers ou sujet* : scholie au v. 80 (le « troisième jour » : *zétèma* et solution, texte et traduction p. 104-105) ; mentions des scholies aux v. 162, 346, 423, 458, 516, 567, 840, 917, 1175.
 - *Usage* : à recenser dans `scholies.md` ; même remarque pour les copies locales de M. Revermann, « The Competence of Theatre Audiences… » (*JHS* 126, 2006, p. 99-124) et de N. G. Wilson, « Scholiasts and Commentators » (*GRBS*, 2007).
 - *Preuve* : API Crossref (auteur, titre, pages) ; PDF lu dans la copie locale `.sources/web/articles_recents/` (fichier « Ruiz_2025_… »), présente dans le dépôt de documents mais absente des bibliographies de `recherche/`.
-- *Accès* : libre.
+- *Accès* : libre ; copie locale vérifiée visuellement p. 104-105 (`.sources/web/articles_recents/Ruiz_2025_Observaciones_sobre_la_composición_de_los__schol.{pdf,txt}`).
 
 **38.** R. Tosi, « Note ad alcuni scoli ad Aristofane (Eur. fr. 588a K.) », dans G. Avezzù, P. Scattolin (éd.), *I classici greci e i loro commentatori. Dai papiri ai marginalia rinascimentali*, Rovereto, Accademia Roveretana degli Agiati, 2006, p. 173-180.
 - *Vers ou sujet* : scholies aux v. 770-771 (les rames d'Œax) [rapport de ce fragment du *Palamède* avec la scholie à contrôler sur Kannicht].
@@ -379,9 +378,9 @@
 
 **51.** O. Tribulato (dir.), *Digital Encyclopedia of Atticism* (projet PURA), Venise, Edizioni Ca' Foscari, 2022-, e-ISSN 2974-8240 ; O. Tribulato, F. Favi, L. Prauscello, *Ancient Greek Purism*, 1, *The Roots of Atticism*, Berlin-Boston, De Gruyter, 2024, XVI-622 p., DOI 10.1515/9783111382890.
 - *Vers ou sujet* : mots de la pièce commentés par Moeris, Phrynichos, l'Antiatticiste, Pollux.
-- *Usage* : une notice par mot atticiste, avec l'état de la question : à consulter pour chaque testimonium de cette famille (χοάνη, γάργαλος, ἄσβολος, ἤνεγκον, ἦτρον…) [présence de chaque mot à vérifier].
-- *Preuve* : https://atticism.eu/ (page d'accueil lue : notices lexicographiques, manuscrits, érudits ; licence CC BY-NC-ND) ; API Crossref et https://library.oapen.org/handle/20.500.12657/98841 (le livre ; *index locorum* p. 579-606).
-- *Accès* : libres.
+- *Usage* : une notice par mot atticiste, avec l'état de la question : à consulter pour chaque testimonium de cette famille (χοάνη, γάργαλος, ἄσβολος, ἤνεγκον, ἦτρον…). Sur le livre *Ancient Greek Purism* (copie locale complète extraite et vérifiée), `γάργαλος` et `ἤνεγκον` sont discutés d'après Phrynichos et Moeris sans renvoi aux *Thesm.* ; `χοάνη`, `ἄσβολος`, `ἦτρον` sont absents ; la pièce est citée 3 fois (Agathon, transmission des 11 comédies, Austin–Olson).
+- *Preuve* : https://atticism.eu/ (page d'accueil lue : notices lexicographiques, manuscrits, érudits ; licence CC BY-NC-ND) ; API Crossref et dépôt ORA d'Oxford (`uuid:53ca58ad-df41-468a-8e7e-62f01c7da70c`, PDF 638 p. = XVI-622 p. ; *index locorum* p. 579-606).
+- *Accès* : libres ; copie locale complète extraite (`.sources/web/articles_recents/Tribulato_Favi_Prauscello_2024_Ancient_Greek_Purism.{pdf,txt}`).
 
 **52.** J. Cavarzeran, « Two Unnoticed References to Aristophanes and One to Demosthenes in Pollux : The Contribution of Ms. Matritensis 4625 to Atticist Lexicography », *Philologus* 169.1 (2025), p. 1-10, DOI 10.1515/phil-2024-0018 ; id., *The Textual Tradition of Pollux's Onomasticon. Studies Towards a New Edition*, Berlin-Boston, De Gruyter, 2025, X-228 p., DOI 10.1515/9783111581613.
 - *Vers ou sujet* : testimonia tirés de Pollux, surtout au livre II (parties du corps) [pièces nommées à vérifier].
@@ -426,7 +425,7 @@
 - *Vers ou sujet* : v. 527-530 (« sous toute pierre… un orateur »), cité et commenté.
 - *Usage* : Lelli y écrit : « To this date, there has been no proper comprehensive study of proverbs in Aristophanes » (p. 29) : phrase à citer dans l'introduction, puisque l'édition se distingue par là. Du même auteur, « Per una storia emica di παροιμία e γνώμη in Grecia antica », *Aevum Antiquum* n.s. 24 (2024), p. 107-150 environ [44 p. ; pages à vérifier], DOI 10.26350/020747_000125, pour le mot παροιμία au v. 528.
 - *Preuve* : https://continuum.fas.harvard.edu/wp-content/uploads/2023/02/Lelli-E._History-of-Graeco-Roman-Proverb.pdf (PDF de 166 p. lu : p. 28-30, le proverbe chez Aristophane ; p. 30, analyse des v. 527-530) ; C.V. de l'auteur (https://docenti.unimc.it/emanuele.lelli/info-and-bio/at_download/curriculum_accademico_it, lu : titre et lieu de l'édition imprimée).
-- *Accès* : libre (PDF) ; l'article de 2024 payant.
+- *Accès* : libre (PDF ; copie locale vérifiée `.sources/web/etudes/proverbes/Lelli_2023.pdf`, déjà cité en `edition/chapitres.tex:86`) ; l'article de 2024 payant.
 
 **58.** R. Tosi, « Proverbi in Aristofane », dans G. Mastromarco, P. Totaro, B. Zimmermann (éd.), *La commedia attica antica. Forme e contenuti* (Prosopa), Lecce-Brescia, Pensa Multimedia, 2017, p. 115-149.
 - *Vers ou sujet* : toute la pièce ; proverbes attestés d'abord chez Aristophane, proverbes détournés, image prise au pied de la lettre.
@@ -506,11 +505,11 @@
 - *Preuve* : API Crossref (les deux premiers) ; Holzberg 2024, s. v. Zimmermann 2017c.
 - *Accès* : payants.
 
-**70.** R. Tosi, *La donna è mobile e altri studi di intertestualità proverbiale*, Bologne, Pàtron, 2011, 355 p. ; F. García Romero, *Lechuzas a Atenas*, 2022 [éditeur à vérifier], et « Personajes prototipo de necedad… », *Paremia* 31 (2021) ; E. Crespo, « Γνώμη en Aristófanes », 2006, p. 197-202 [volume à vérifier].
+**70.** R. Tosi, *La donna è mobile e altri studi di intertestualità proverbiale*, Bologne, Pàtron, 2011, 355 p. ; F. García Romero, *Lechuzas a Atenas*, 2022 [éditeur à vérifier], et « Personajes prototipo de necedad en los fraseologismos del griego antiguo », *Paremia* 31 (2021), p. 59-71 ; E. Crespo, « Γνώμη en Aristófanes », 2006, p. 197-202 [volume à vérifier].
 - *Vers ou sujet* : proverbes en général ; proverbes sur les femmes (v. 530, 531-532, 786-799).
 - *Usage* : études de cas ; à consulter pour les proverbes isolés.
 - *Preuve* : https://www.unibo.it/sitoweb/renzo.tosi/pubblicazioni (liste de l'auteur) ; Dialnet et OpenAlex pour les autres (notices vues).
-- *Accès* : *Paremia* libre (Centro Virtual Cervantes) ; le reste imprimé.
+- *Accès* : *Paremia* libre (Centro Virtual Cervantes ; copie locale `.sources/web/articles_recents/GarciaRomero_2021_Paremia31_Necedad.{pdf,txt}`) ; le reste imprimé.
 
 **71.** N. L. Scott, « Women and the Language of Food in the Plays of Aristophanes », *Mnemosyne* 70.4 (2017), p. 666-675 ; V. Andò, « L'aquila di cuoio e il serpente di bronzo : metafore animali e violenza politica nella commedia aristofanea », Florence, FUP, 2012, p. 13-29 ; S. Caciagli, D. De Sanctis, M. Giovannelli, M. Regali, « Ceci, orzo e mentuccia : gli organi sessuali nella commedia greca », *Lessico del Comico* 2 (2019-2020), p. 39-54, DOI 10.54103/2532-6805/22613 ; F. García Romero, « Nomi parlanti nei proverbi greci antichi », *Eikasmos* 32 (2021), p. 343-352.
 - *Vers ou sujet* : images de nourriture et de plantes à double sens (v. 141, 254, 285, 289, 480, 486) [liste à relever].
@@ -539,11 +538,11 @@
 
 ### Utile
 
-**74.** A. B. Stallsmith, « The Name of Demeter *Thesmophoros* », *GRBS* 48 (2008), p. 115-131 ; V. Pirenne-Delforge, « Demeter as *Thesmophoros* : What Does She Bring Forth ? », dans A. Palamidis, C. Bonnet (éd.), *What's in a Divine Name ? Religious Systems and Human Agency in the Ancient Mediterranean*, Berlin-Boston, De Gruyter, 2024, DOI 10.1515/9783111326511-011 [pages à vérifier].
+**74.** A. B. Stallsmith, « The Name of Demeter *Thesmophoros* », *GRBS* 48 (2008), p. 115-131 ; V. Pirenne-Delforge, « Demeter as *Thesmophoros* : What Does She Bring Forth ? », dans A. Palamidis, C. Bonnet (éd.), *What's in a Divine Name ? Religious Systems and Human Agency in the Ancient Mediterranean*, Berlin-Boston, De Gruyter, 2024, p. 185-204, DOI 10.1515/9783111326511-011.
 - *Vers ou sujet* : v. 83, 282, 295 (le duel θεσμοφόρω), 1150 ; sens du titre de la pièce.
 - *Usage* : sens de θεσμός et de Θεσμοφόρος, pour l'introduction et la note sur le v. 295. De Stallsmith, la recension ne connaît que l'article de 2009 ; Austin–Olson (2008) jugent celui-ci sans apport neuf.
 - *Preuve* : https://grbs.library.duke.edu/article/download/921/1001 (PDF lu : cite les v. 83, 278, 282, 284, 295, 985, 1150 et les scholies aux v. 80, 376, 834) ; https://orbi.uliege.be/handle/2268/314625 (notice et PDF lus : cite les v. 286, 295, 974-975).
-- *Accès* : libres tous les deux.
+- *Accès* : libres tous les deux ; copies locales vérifiées visuellement (`.sources/web/articles_recents/Stallsmith_2008_GRBS48_Demeter_Thesmophoros.{pdf,txt}` et `PirenneDelforge_2024_Demeter_Thesmophoros.{pdf,txt}`).
 
 **75.** D. De Bartolo, « Su alcune prescrizioni del rituale tesmoforico », *AION (filol.)* 28 (2006), p. 91-96.
 - *Vers ou sujet* : v. 891-893.
@@ -557,20 +556,20 @@
 - *Preuve* : API Crossref (auteur, titre, tome, pages, DOI déposé par Persée) ; Holzberg 2024, index par vers (« 305-307 »).
 - *Accès* : libre sur Persée (contenu non lu : Persée exclut les robots).
 
-**77.** Études de sites et d'inscriptions : F. Fadda Cao, « Decreto del demo di Cholargos sull'organizzazione delle Tesmoforie (334/333 a.C.) », *Axon* 10.1 (2026), DOI 10.30687/Axon/2532-6848/2026/01/006 ; R. Nawracala, *Das Thesmophorion von Rhamnous* (Antiquitates 62), Hambourg, Kovač, 2014 ; H. R. Goette, « Zum Demos Phrearrhioi und seinem Thesmophorion », *AA* 2014/2, p. 19-36, DOI 10.34780/fb1e-a471.
+**77.** Études de sites et d'inscriptions : F. Fadda Cao, « Decreto del demo di Cholargos sull'organizzazione delle Tesmoforie (334/333 a.C.) », *Axon* 10.1 (2026), p. 81-96, DOI 10.30687/Axon/2532-6848/2026/01/006 ; R. Nawracala, *Das Thesmophorion von Rhamnous* (Antiquitates 62), Hambourg, Kovač, 2014 ; H. R. Goette, « Zum Demos Phrearrhioi und seinem Thesmophorion », *AA* 2014/2, p. 19-36, DOI 10.34780/fb1e-a471.
 - *Vers ou sujet* : *IG* II² 1184 (les deux ἄρχουσαι du dème ; cf. l'assemblée des v. 372-379) ; emplacement et forme des Thesmophorions attiques (v. 278, 585, 657-658).
 - *Usage* : l'inscription est le document principal sur les officiantes ; aucun travail trouvé ne fixe l'emplacement du Thesmophorion de la ville mieux que ceux déjà recensés (McLardy, Beck).
 - *Preuve* : https://edizionicafoscari.unive.it//it/edizioni/riviste/axon/2026/1/decreto-del-demo-di-cholargos-sullorganizzazione-d/ (page lue : publié le 10 décembre 2026) ; https://journals.ub.uni-heidelberg.de/index.php/gfa/article/view/74233/67918 (compte rendu, *GFA* 18, 2015, p. 1149-1160, vu dans le moteur de recherche) ; https://publications.dainst.org/journals/aa/article/view/1862 (notice lue).
-- *Accès* : *Axon* et *AA* libres ; le livre de Nawracala imprimé.
+- *Accès* : *Axon* (téléchargé, OCRisé et vérifié visuellement sur 16 p. : `.sources/web/articles_recents/FaddaCao_2026_Axon10_Cholargos_ocr.{pdf,txt}`) et *AA* libres ; le livre de Nawracala imprimé.
 
 
 ### À signaler
 
-**78.** R. Chlup, « The Semantics of Fertility : Levels of Meaning in the Thesmophoria », *Kernos* 20 (2007), p. 69-95, DOI 10.4000/kernos.171 ; M. Albertocchi, « "Eugenie" ebbre ? Considerazioni su alcune pratiche rituali del Thesmophorion di Bitalemi a Gela », *Kernos* 25 (2012), p. 57-74, DOI 10.4000/kernos.2106 ; M. Valdés Guía, « La risa de Deméter : *aischrologia* y Kalligeneia en las Tesmoforias de Atenas », *ARYS* 13 (2015, paru en 2017) [pages à vérifier], DOI 10.20318/arys.2017.2748.
+**78.** R. Chlup, « The Semantics of Fertility : Levels of Meaning in the Thesmophoria », *Kernos* 20 (2007), p. 69-95, DOI 10.4000/kernos.171 ; M. Albertocchi, « "Eugenie" ebbre ? Considerazioni su alcune pratiche rituali del Thesmophorion di Bitalemi a Gela », *Kernos* 25 (2012), p. 57-74, DOI 10.4000/kernos.2106 ; M. Valdés Guía, « La risa de Deméter : *aischrologia* y Kalligeneia en las Tesmoforias de Atenas », *ARYS* 13 (2015, paru en 2017), p. 9-25, DOI 10.20318/arys.2017.2748.
 - *Vers ou sujet* : v. 80 (la Nesteia), 298 (Kalligeneia), 630-632 et 733-757 (le vin des femmes : cratères de Bitalemi).
 - *Usage* : Albertocchi donne un appui archéologique au motif des buveuses ; Valdés Guía au nom de Kalligeneia. De cette dernière, la recension ne connaît que l'article de 2017 sur l'Aréopage.
 - *Preuve* : https://journals.openedition.org/kernos/171, https://journals.openedition.org/kernos/2106, https://e-revistas.uc3m.es/index.php/ARYS/es/article/view/2748 (notices lues) ; API Crossref (pages de *Kernos*).
-- *Accès* : libres.
+- *Accès* : Valdés Guía libre, téléchargé et vérifié (`.sources/web/articles_recents/ValdesGuia_2017_ARYS13_Kalligeneia.{pdf,txt}`) ; *Kernos* (OpenEdition) sous défi JS anti-robot.
 
 **79.** P. Sfyroeras, « From Sacrifice to Feast : A Ritual Pattern in Aristophanic Comedy », dans D. L. Cairns, R. A. Knox (éd.), *Law, Rhetoric and Comedy in Classical Athens*, Swansea, Classical Press of Wales, 2004, p. 251-268 ; Chr. Auffarth, « Ritual, Performanz, Theater : Die Religion der Athener in Aristophanes' Komödien », dans *Literatur und Religion*, 1,1, Berlin, De Gruyter, 2007, p. 387-414, DOI 10.1515/9783110926361.387.
 - *Vers ou sujet* : v. 689-764 (sacrifice de l'outre) [à vérifier].
@@ -627,13 +626,13 @@
 - *Vers ou sujet* : v. 846-928 ; Marshall aussi pour 1009-1135 (*Hélène* et *Andromède*, même tétralogie de 412) [place faite à la pièce à vérifier].
 - *Usage* : compléments à Nieddu 2004 et Bierl 2020.
 - *Preuve* : Holzberg 2024 (les quatre premiers) ; API Crossref (Tsakmakis, Marshall) ; Sáenz Alfonso, PDF de Dialnet lu (v. 855-863 et 898-912).
-- *Accès* : Sáenz Alfonso libre ; les autres payants.
+- *Accès* : Sáenz Alfonso libre, copie locale vérifiée (`.sources/web/articles_recents/SaenzAlfonso_2016_REC43_Esticomitia_Helena.{pdf,txt}`) ; les autres payants.
 
 **87.** Sur la scène d'Agathon : J. Given, « The Agathon Scene in Aristophanes' *Thesmophoriazusae* », *SO* 82 (2007), p. 35-51 ; I. De Filippo, « Il poeta alle prese con il lavoro di composizione : Descrizioni Aristofanee », *Tycho* 10 (2024), p. 127-140, DOI 10.7203/tycho.10.30555 ; M. Tasinato, « La *mímesis* di Agatone », dans M. De Poli (éd.), *Maschile e femminile : genere ed eros nel mondo greco*, Padoue, 2010, p. 55-65 ; D. De Sanctis, « Rappresentazione e imitazione : la consapevolezza della mimesis nella commedia di Aristofane », *Prometheus* n.s. 7 (2018), p. 29-48 ; A. Fountoulakis, « Thin Poets and Their Poetics… », dans E. Galbois, S. Rougier-Blanc (éd.), *Maigreur et minceur dans les sociétés anciennes*, Bordeaux, 2020, p. 125-142 ; J. Robson, « Aristophanes on How to Write Tragedy », dans F. McHardy, J. Robson, D. Harvey (éd.), *Lost Dramas of Classical Athens*, Exeter, 2005, p. 173-188.
 - *Vers ou sujet* : v. 39-62 (Agathon « compose » : images de la charpente, du tour, de la fonte), 101-129, 146-172.
 - *Usage* : De Filippo traite des images mêmes que l'édition commente aux v. 52-57 (accès libre) ; Given et Robson de la théorie du poète qui devient ce qu'il écrit.
 - *Preuve* : Holzberg 2024 (Given, Tasinato, De Sanctis, Fountoulakis ; index par vers : « 101-265 », « 148-174 ») ; https://turia.uv.es/index.php/tycho/es/article/view/30555 (De Filippo, notice et résumé lus) ; API Crossref (Robson, DOI 10.5949/liverpool/9780859897525.003.0010) ; https://books.openedition.org/pur/6819 (titre du volume et éditeurs).
-- *Accès* : *Tycho* et *Prometheus* libres ; les autres payants.
+- *Accès* : *Tycho* (téléchargé et vérifié visuellement : `.sources/web/articles_recents/DeFilippo_2024_Tycho10_Composizione.{pdf,txt}`) et *Prometheus* libres ; les autres payants.
 
 **88.** D. K. Roselli, « Vegetable-hawking Mom and Fortunate Son : Euripides, Tragic Style, and Reception », *Phoenix* 59 (2005), p. 1-49.
 - *Vers ou sujet* : v. 387, 455-456 (Euripide fils de la marchande de légumes).
@@ -672,7 +671,7 @@
 - *Vers ou sujet* : v. 776 et suiv. (*Palamède*) ; toutes les parodies.
 - *Usage* : Bianchi porte sur la scène du *Palamède* ; Rau, dont la recension dit qu'il faut « relever les pages », est lisible en ligne.
 - *Preuve* : https://journals.sns.it/index.php/annalilettere/article/view/3387 (notice lue : auteur, titre, pages) ; https://www.komfrag.uni-freiburg.de/dateien/buecher/rau-paratragodia.pdf (PDF téléchargé et lu ; *Thesm.*, p. 42-89, 98-114, 157-160).
-- *Accès* : libres tous les deux.
+- *Accès* : libres tous les deux ; Rau archivé localement avec tranches *Thesm.* OCRisées et vérifiées (`.sources/web/articles_recents/Rau_1967_Paratragodia.pdf`, `_Thesm_ocr.{pdf,txt}` et `_p157-160_ocr.{pdf,txt}`).
 
 **94.** D. Zuckerberg, « The Clothes Make the Man : Aristophanes and the Ragged Hero in Euripides' *Helen* », *CPh* 111.3 (2016), p. 201-223, DOI 10.1086/687244 ; N. Scott, *Defining the Comic Plot : Genre and Storytelling in Aristophanes*, thèse, University College London, 2016 (ch. 3, p. 146 et suiv. ; la pièce, p. 157 et suiv.).
 - *Vers ou sujet* : v. 871-928 (Ménélas en haillons) ; intrigue de la pièce.
@@ -690,7 +689,7 @@
 - *Vers ou sujet* : v. 923-1231, dès l'arrivée du Prytane et de l'Archer (v. 929-946 chez Pritchard).
 - *Usage* : trois mises au point historiques ; le commentaire (f174r/commentaire.tex, l. 5) ne renvoie qu'à Plassart 1913, dont Pritchard rejette l'explication générale (disparition du corps des archers), et à Couvenhes 2012. Pritchard renvoie, pour les esclaves publics, à P. Ismard, *La démocratie contre les experts*, Paris, Seuil, 2015, p. 76-79 (en français).
 - *Preuve* : https://www.cambridge.org/core/journals/greece-and-rome/article/archers-of-classical-athens/08E3062B631B5E28A392ED8806F0B43F (notice et PDF lus : p. 86, « Plassart's explanation is no longer valid » ; p. 101, sur les archers scythes, avec *Thesm.* 929-946) ; Holzberg 2024, s. v. Bäbler 2005, Tuci 2005, Angeli Bertinelli–Donati 2005 (titres, volumes, pages).
-- *Accès* : Pritchard, PDF servi librement par l'éditeur le 23/12/2026 ; les autres payants.
+- *Accès* : Pritchard, copie locale vérifiée (`.sources/web/articles_recents/Pritchard_2018_GR65_Archers_Athens.{pdf,txt}`) ; les autres payants.
 
 
 ### Utile
@@ -699,7 +698,7 @@
 - *Vers ou sujet* : v. 923-1231 ; l'exodos comparée à *Iphigénie en Tauride* et à *Hélène* (le barbare dupé).
 - *Usage* : Duarte propose un modèle euripidéen pour la ruse finale (v. 1160-1231), que le commentaire peut discuter.
 - *Preuve* : https://revistas.ufrj.br/index.php/phoinix/article/view/67558/43657 et https://www.revista.classica.org.br/classica/article/view/136 (pages lues) ; API Crossref.
-- *Accès* : libres.
+- *Accès* : libres ; copies locales téléchargées et vérifiées visuellement (`.sources/web/articles_recents/Farias_2025_Phoinix31_Cita.{pdf,txt}` et `Duarte_2007_Classica20_Barbaro.{pdf,txt}`).
 
 **97.** G. Mosconi, « Il multilinguismo e il suo significato sociopolitico secondo i Greci : alcuni topoi fra Omero e l'età ellenistica », *A&R* n.s. 14 (2020), p. 148-174 ; S. Saïd, « Les figures du barbare dans les comédies conservées d'Aristophane », dans M. Bastin-Hammou, C. Orfanos (éd.), *Carnaval et comédie*, Besançon, 2015, p. 147-158 ; B. Zimmermann, « Fremde in den Komödien des Aristophanes », dans U. Riemer, P. Riemer (éd.), *Xenophobie – Philoxenie*, Stuttgart, 2005, p. 147-156 ; M. P. Funaioli, « Voci barbare e versi di animali nelle commedie di Aristofane », dans A. M. Andrisano (éd.), *Il corpo teatrale fra testi e messinscena*, Rome, Carocci, 2006, p. 99-106.
 - *Vers ou sujet* : v. 1001-1231.
@@ -707,11 +706,11 @@
 - *Preuve* : Holzberg 2024, entrées des quatre titres et de leurs volumes ; index par vers (« 1001-1231 Mosconi 2020 »).
 - *Accès* : payants.
 
-**98.** Langue des femmes et variation sociale : V. L. Navarro Martínez, « El sociolecto femenino en la *archaia* y *nea* griega », *Boletim de Estudos Clássicos* 61 (2016), p. 85-101 ; J. Redondo, « Osservazioni sociolinguistiche sulla commedia di Aristofane », *Hermes* 144.3 (2016), p. 265-278, DOI 10.25162/hermes-2016-0020 ; P. Dardano, « How to Be Impolite in Ancient Greek : Silencers and Dismissals in Greek Comedy », *Veleia* 39 (2022), p. 65-83.
+**98.** Langue des femmes et variation sociale : V. L. Navarro Martínez, « El sociolecto femenino en la *archaia* y *nea* griega », *Boletim de Estudos Clássicos* 61 (2016), p. 85-101 ; J. Redondo, « Osservazioni sociolinguistiche sulla commedia di Aristofane », *Hermes* 144.3 (2016), p. 265-278, DOI 10.25162/hermes-2016-0020 ; P. Dardano, « How to Be Impolite in Ancient Greek : Silencers and Dismissals in Greek Comedy », *Veleia* 39 (2022), p. 65-83, DOI 10.1387/veleia.22300.
 - *Vers ou sujet* : v. 267-268 (« parle en femme »), 383-519, et les ordres de silence (v. 45, 381, 1078-1082).
 - *Usage* : compléments à Willi 2003, déjà connu, pour les notes sur les jurons et les particules des femmes.
 - *Preuve* : Holzberg 2024 (Navarro Martínez, Dardano, avec renvoi à la pièce) ; API Crossref (Redondo).
-- *Accès* : *Veleia* et le *Boletim* sont des revues en accès libre [à vérifier] ; *Hermes* payant.
+- *Accès* : *Veleia* libre, téléchargé et vérifié visuellement (`.sources/web/articles_recents/Dardano_2022_Veleia39_Impolite.{pdf,txt}`) ; le *Boletim* est en accès libre [à vérifier] ; *Hermes* payant.
 
 
 ## 4 quater. Mise en scène, costume, personnages visés, contexte de 411
@@ -767,11 +766,11 @@
 
 ### À signaler
 
-**106.** D. Cerrato, « "Far finta di essere donne" : maschere femminili in Aristofane », 2011, p. 317-328 ; L. Bertelli, « Donne aristofaniche », dans U. Bultrighini, E. Dimauro (éd.), *Donne che contano nella storia greca*, Lanciano, 2014, p. 733-758 ; S. M. Soares de Almeida, « Fiando, tramando e tecendo a paz em *Lisístrata*, *Tesmoforiantes* e *Assembleia de mulheres* », *Phoînix* 28 (2022), p. 105-121.
-- *Vers ou sujet* : rôles de femmes.
+**106.** D. Cerrato, « "Far finta di essere donne" : maschere femminili in Aristofane », 2011, p. 317-328 ; L. Bertelli, « Donne aristofaniche », dans U. Bultrighini, E. Dimauro (éd.), *Donne che contano nella storia greca*, Lanciano, 2014, p. 733-758 ; S. M. Soares de Almeida, « Fiando, tramando e tecendo a paz em *Lisístrata*, *Tesmoforiantes* e *Assembleia de mulheres* », *Phoînix* 28.1 (2022), p. 105-121.
+- *Vers ou sujet* : rôles de femmes ; citations traduites des v. 181-182, 197, 373-379, 428-432, 819-826 chez Almeida.
 - *Usage* : à signaler seulement.
 - *Preuve* : OpenAlex (Cerrato, hdl 11441/65545) ; Holzberg 2024 (Bertelli, Almeida).
-- *Accès* : Cerrato (idUS, Séville) et *Phoînix* libres.
+- *Accès* : Cerrato (idUS, Séville) et *Phoînix* libres ; Almeida téléchargé et vérifié (`.sources/web/articles_recents/Almeida_2022_Phoinix28_Fiando.{pdf,txt}`).
 
 
 ## 4 quinquies. Mètres, colométrie, musique
@@ -783,7 +782,7 @@
 - *Vers ou sujet* : v. 776-784 et 1065-1079.
 - *Usage* : scansion anapeste par anapeste de deux des passages les plus discutés, à confronter à Parker 1997 et à la colométrie de R.
 - *Preuve* : API Crossref ; PDF lu (scansion des v. 776-784 et 1065-1079).
-- *Accès* : libre.
+- *Accès* : libre ; copie locale vérifiée visuellement (`.sources/web/articles_recents/EgeaSanchez_2022_SPhV24_Anapesto_Lirico.{pdf,txt}`).
 
 
 ### Utile
@@ -798,7 +797,7 @@
 - *Vers ou sujet* : v. 95-133, notamment 100 (les sentiers de fourmi) et 120-122.
 - *Usage* : rythme du chant d'Agathon ; danse et musique nouvelle.
 - *Preuve* : API Crossref (Ercoles, Gianvittorio, Bisol–Almeida) ; https://periodicos.ufmg.br/index.php/aletria/article/view/57167 (notice lue) ; Holzberg 2024, index par vers (« 120-122 Ercoles 2019 », « 95-133 Gianvittorio 2018 ») et s. v. Pöhlmann 2011.
-- *Accès* : *Aletria* libre ; les autres payants.
+- *Accès* : *Aletria* libre, téléchargé et vérifié visuellement (`.sources/web/articles_recents/BisolAlmeida_2025_Aletria35_Agatao.{pdf,txt}`) ; les autres payants.
 
 
 ### À signaler
@@ -836,6 +835,87 @@
 - *Preuve* : API Crossref (DOI 10.1017/S0075426900000331 pour le compte rendu de Robson ; 10.1093/acprof:oso/9780199587216.001.0001 ; 10.5040/9781472555793 ; 10.1017/CBO9781107279322).
 - *Accès* : payants.
 
+**114.** J. Robson, « Beauty and Sex Appeal in Aristophanes », *EuGeStA* 3 (2013), p. 43-66.
+- *Vers ou sujet* : v. 40-41, 136-145, 249-263, 410, 538, 567, 797-799, 1160-1203 (notamment v. 1187, 1191).
+- *Usage* : étude lexicographique et culturelle sur le désir et le corps chez Aristophane (peau glabre, scène de la danseuse et du Scythe) ; absente de `etudes_thesmophories.md`.
+- *Preuve* : copie locale vérifiée (`.sources/web/articles_recents/Robson_2013_Beauty_Sex_Appeal_Aristophanes.{pdf,txt}`).
+- *Accès* : libre (*EuGeStA*).
+
+**115.** L. Fiorentini, « Per un riesame di alcune coppie di aggettivi in asindeto in Aristofane », dans V. Mastellari, M. Ornaghi, B. Zimmermann (éd.), *Chorodidaskalia. Studi di poesia e performance in onore di Angela Andrisano*, Göttingen, Vandenhoeck & Ruprecht, 2022, p. 81-112, DOI 10.13109/9783949189449.81. Voir aussi V. Tammaro, « Poeti tragici come personaggi comici in Aristofane », dans *Kōmōidotragōidia. Intersezioni del tragico e del comico nel teatro del V secolo a.C.*, Pise, Edizioni della Normale, 2007.
+- *Vers ou sujet* : paires d'adjectifs en asyndète chez Aristophane (Fiorentini) ; représentation d'Agathon et d'Euripide sur la scène comique (Tammaro 2007).
+- *Usage* : compléments stylistiques et dramaturgiques signalés dans la liste de candidats ; part exacte des *Thesm.* à contrôler sur exemplaire.
+- *Preuve* : catalogue V&R eLibrary (DOI, éditeurs, pages de Fiorentini) ; actes de Pise 2005/2007 (Tammaro).
+- *Accès* : payants / imprimés.
+
+
+## 6. Compléments vérifiés (enquêtes *Dictionnaire des images* 2025 et parémiographie)
+
+
+### Études de 2004 à 2026
+
+**116.** C. Hecht, « Konzeptionelle Ursprünge des Asianismus in klassischer Zeit: das Beispiel von Agathon », *Rhetorica* 37 (2019), p. 1-15.
+- *Vers ou sujet* : Agathon (`f163v`–`f164r`) et la genèse stylistique de l'opposition atticisme / asianisme.
+- *Usage* : cité dans le *Dictionnaire des images du poétique dans l'Antiquité* (2025), s.v. *Atticisme et asianisme* (S. Aubert-Baillot, C. Guérin), p. 202, à propos du portrait stylistique d'Agathon.
+- *Preuve* : bibliographie finale du *Dictionnaire des images* (2025), p. 2070 [PDF p. 2052] (copie locale `.sources/drive/ThesmoBiblio/0Complet_Dictionnaire_images_poetique_dans_l_Antiquite_complet.pdf`).
+- *Accès* : payant (non lu directement ; vérifié via le *Dictionnaire des images* 2025).
+
+**117.** R. Woodard, *The Textualization of the Greek Alphabet*, Cambridge, CUP, 2014.
+- *Vers ou sujet* : vv. 778-780 (tablettes de *Palamède*, tracé des lettres et matérialité de l'écriture).
+- *Usage* : cité dans le *Dictionnaire des images* (2025), p. 1178 (*Outils*) à propos de la parodie du *Palamède*.
+- *Preuve* : bibliographie finale du *Dictionnaire des images* (2025), p. 2188 [PDF p. 2170] (copie locale vérifiée).
+- *Accès* : imprimé / payant.
+
+**118.** P. Le Ven, *The Many-Headed Muse. Tradition and Innovation in Late Classical Greek Lyric Poetry*, Cambridge, CUP, 2014.
+- *Vers ou sujet* : v. 100 (`Μύρμηκος ἀτραπούς`) et les métaphores de la Nouvelle Musique chez Agathon.
+- *Usage* : cité dans le *Dictionnaire des images* (2025), p. 836 (*Insectes, arthropodes*), sur le sobriquet « Μύρμηξ » et les méandres mélodiques.
+- *Preuve* : bibliographie finale du *Dictionnaire des images* (2025), p. 2100 [PDF p. 2082] (copie locale vérifiée).
+- *Accès* : imprimé / payant.
+
+**119.** M. Möller, *Talis oratio qualis vita: Zur Theorie und Praxis mimetischer Verfahren in der griechisch-römischen Literaturkritik*, Heidelberg, Winter Verlag, 2004.
+- *Vers ou sujet* : vv. 148-158 (théorie de la *mimèsis* d'Agathon, adéquation du corps, du vêtement et du style).
+- *Usage* : cité dans le *Dictionnaire des images* (2025), p. 1665 (*Sexe, puissance sexuelle, érotisme*), en lien avec la poétique d'Agathon.
+- *Preuve* : bibliographie finale du *Dictionnaire des images* (2025), p. 2114 [PDF p. 2096] (copie locale vérifiée).
+- *Accès* : imprimé / payant.
+
+**120.** M. Mueller, *Objects as Actors: Props and the Poetics of Performance in Greek Tragedy*, Chicago, University of Chicago Press, 2016, ISBN 978-0-226-31295-8.
+- *Vers ou sujet* : dramaturgie des accessoires scéniques (tablettes, lettres et objets de la parodie tragique).
+- *Usage* : cité dans le *Dictionnaire des images* (2025), p. 603 (*Épîtres, écriture épistolaire*, PDF p. 592 : « thus Mueller, 2016, p. 187 »), mais omis par erreur de la bibliographie finale du *Dictionnaire*.
+- *Preuve* : *Dictionnaire des images* (2025), p. 603 (PDF p. 592) ; catalogue de l'éditeur University of Chicago Press (titre complet, éditeur, année, ISBN vérifiés).
+- *Accès* : imprimé / payant.
+
+**121.** F. García Romero, « paroemiographers » (p. 668) et « proverbs » (p. 785-786), dans A. H. Sommerstein (éd.), *The Encyclopedia of Greek Comedy*, 3 vol., Hoboken (NJ), John Wiley & Sons, 2019 (voir aussi Ch. Cusset, « myth, other comic exploitation of », p. 588, sur `μορμολυκεῖα` au v. 417).
+- *Vers ou sujet* : vv. 528-530 (proverbe du scorpion sous la pierre), v. 928 (`μήρινθος`), v. 417 (`μορμολυκεῖα`) ; méthode parémiographique dans la comédie ancienne.
+- *Usage* : synthèses de référence citant expressément *Thesm.* 528-530 et 928, à intégrer à l'introduction et aux commentaires concernés.
+- *Preuve* : copie locale vérifiée (`.sources/drive/fichiers/Grec/Lexiques/The Encyclopedia of Greek Comedy (Sommerstein)/sommerstein_alan_h_ed_the_encyclopedia_of_greek_comedy.pdf`, pp. 588, 668, 785-786 = PDF pp. 665, 745, 862-863).
+- *Accès* : payant (copie locale dans `.sources/`).
+
+**122.** S. A. Stepantsov, « Есть ли пословичное изречение в начале «Фесмофориазус» Аристофана? / Is There a Proverbial Expression at the Beginning of Aristophanes' *Thesmophoriazusae*? », *Izvestija RAN. Serija literatury i jazyka* 83.5 (2024), p. 96-102, DOI 10.31857/S1605788024050086.
+- *Vers ou sujet* : v. 1 (`ὦ Ζεῦ, χελιδὼν ἆρά ποτε φανήσεται;`).
+- *Usage* : réexamine les doutes de van Leeuwen sur le caractère proverbial du v. 1 : l'hirondelle associée par métaphore à la fin des tourments y apparaît pour la première fois dans la littérature classique, faisant des *Thesmophories* l'unique comédie d'Aristophane ouverte sur une exclamation parémique imagée.
+- *Preuve* : copie locale vérifiée (`.sources/web/etudes/Stepantsov_2024_Izvestija83_proverbe_debut.pdf`, 7 p., résumé russe et anglais, DOI et pages lus).
+- *Accès* : libre (copie locale dans `.sources/`).
+
+**123.** F. García Romero, « Belleza y fealdad en las paremias y fraseologismos del griego antiguo », *Paremia* 36 (2026), p. 21-34, ISSN 2172-1068.
+- *Vers ou sujet* : v. 168 (p. 23 et n. 4, sur la parémie `Κορυδέως εἰδεχθέστερος` et l'anthroponyme parlant tiré de `κορυδός`, l'alouette huppée, à propos de la laideur proverbiale de Philoclès).
+- *Usage* : complète le dossier parémiographique du v. 168 (`f164v`) et d'`index_proverbes.tsv` (vedette `Κορυδέως εἰδεχθέστερος`).
+- *Preuve* : copie locale vérifiée (`.sources/drive/ThesmoBiblio/Belleza_y_fealdad_en_la_paremiologia_gri.pdf`, pp. 21-34, p. 23 lue).
+- *Accès* : libre (*Paremia* ; copie locale dans `.sources/`).
+
+
+### Études antérieures à 2004 comblant une lacune de la recension (parémiographie et images)
+
+**124.** Parémiographie grecque et aristophanienne antérieure à 2004 (copies locales vérifiées) : O. L. Rohdewald, *De usu proverbiorum apud Aristophanem*, Programm Gymnasii Arnoldini zu Burgsteinfurt, Münster, E. C. Brunn, 1857, 38 p. ; W. L. Bauck, *De proverbiis aliisque locutionibus ex usu vitae communis petitis apud Aristophanem comicum*, Diss. Königsberg, 1880, 88 p. (+ 2 ff. n. ch.) ; L. Cohn, *Zu den Paroemiographen*, Breslau, 1887, 86 p. ; R. Mª Mariño Sánchez-Elvira, F. García Romero, *Proverbios griegos. Menandro: Sentencias* (Biblioteca Clásica Gredos 272), Madrid, Gredos, 1999.
+- *Vers ou sujet* : ensemble des proverbes de la pièce ; en particulier Rohdewald (1857, déjà cité en `edition/chapitres.tex:88`, absent des folios), Bauck (1880, 9 passages de *Thesm. I* + 1 de *Thesm. II*, p. 19 ; cité une fois en `f163v/paralleles.tex:63`), Cohn (1887, déjà cité aux vv. 702 et 773 ; utile aussi pp. 39, 43, 52) et Mariño–García Romero (1999, cite expressément *Thesm.* 413 p. 380 n. 53 et commente ~16 proverbes de Zénobios présents dans l'édition).
+- *Usage* : socle historique et critique indispensable pour l'histoire des proverbes chez Aristophane et la recension des manuscrits parémiographiques (suivant le précédent de la fiche 93 pour les études antérieures à 2004 absentes de la recension).
+- *Preuve* : copies locales vérifiées dans `.sources/drive/fichiers/Grec/Proverbes/` (`De_usu_proverbiorum_apud_Aristophanem.pdf` [datation exacte 1857, 38 p.], `De_proverbiis_aliisque_locutionibus_ex_usu Aristophanem Bauck.pdf`, `Cohn Zu den Paroemiographen ROC gImagereader.pdf`, `PROVERBIOS_GRIEGOS_MENANDRO_SENTENCIAS_I.pdf`).
+- *Accès* : domaine public (Rohdewald, Bauck, Cohn) et imprimé (Mariño–García Romero) ; tous présents localement dans `.sources/`.
+
+**125.** Études sur les images et la poétique antérieures à 2004 citées par le *Dictionnaire des images* (2025) à propos des *Thesmophories* et absentes de la recension : L. Bodson, *ἹΕΡΑ ΖΩΙΑ. Contribution à l'étude de la place de l'animal dans la religion grecque ancienne*, Bruxelles, Palais des Académies, 1978 (p. 38, abeilles des Thesmophories) ; M. Blech, *Studien zum Kranz bei den Griechen*, Berlin-New York, De Gruyter, 1982 (p. 441, Σ *Thesm.* 401) ; E. Downing, « Apatê, Agôn, and Literary Self-Reflexivity in Euripides' *Helen* », dans M. Griffith, D. Mastronarde (éd.), *Cabinet of the Muses. Essays on Classical and Comparative Literature in Honor of Thomas G. Rosenmeyer*, Berkeley, Scholars Press, 1990, p. 1-16 (p. 1422, *Protée*) ; N. O'Sullivan, *Alcidamas, Aristophanes and the Beginnings of Greek Stylistic Theory*, Stuttgart, Franz Steiner, 1992 (p. 1177, `λεπτότης` d'Euripide) ; D. Steiner, *The Tyrant's Writ. Myths and Images of Writing in Ancient Greece*, Princeton (NJ), PUP, 1994 (p. 1715, *Sphragis* v. 415).
+- *Vers ou sujet* : abeilles rituelles des Thesmophories (Bodson), tressage des couronnes aux vv. 400-401 et Σ 401 (Blech), parodie d'*Hélène* / Protée (Downing), terminologie stylistique de la `λεπτότης` (O'Sullivan), métaphore du sceau corporel au v. 415 (Steiner).
+- *Usage* : compléments bibliographiques ciblés pour l'index des images et le commentaire des scènes correspondantes.
+- *Preuve* : bibliographie finale du *Dictionnaire des images* (2025), p. 1996 [PDF p. 1978] (Bodson), p. 1995 [PDF p. 1977] (Blech), p. 2034 [PDF p. 2016] (Downing), p. 2125 [PDF p. 2107] (O'Sullivan), p. 2167 [PDF p. 2149] (Steiner) (copie locale vérifiée).
+- *Accès* : imprimés / payants.
+
 
 ## Titres de 2004 à 2026 vérifiés et **déjà connus** du dépôt
 
@@ -845,19 +925,19 @@ Cherchés parce que la commande les nommait ou parce qu'ils auraient pu manquer 
 - **Éditions** : Austin–Olson 2004, Mastromarco–Totaro 2006, Wilson 2007 et *Aristophanea*, Saetta Cottone 2016, Halliwell 2015, Holzberg 2011.
 - **Scholies** : Regtuit 2007, Germain 2023, Gavazza 2020 et 2022, Abramovich 2026 (scholie du v. 80, « lune d'Hécate »).
 - **Hésychius et lexiques** : *Hesychii Lexicon* I² (Cunningham, 2018), II² (2020), III (Hansen, 2005), IV (Hansen–Cunningham, 2009), V (*Indices*, 2023 ; date d'après Kajava, *Arctos* 59, DOI 10.71390/arctos.185301), *Synagoge* (Cunningham, 2003), Photius III (Theodoridis, 2013), Erbse 1950, Hansen 1998 (Moeris) : copies locales dans `.sources/drive/`. Aucune seconde édition des tomes III et IV n'a été trouvée.
-- **Images et proverbes** : *Dictionnaire des images du poétique dans l'Antiquité* (Classiques Garnier, 2025 ; copie locale), García Romero 2026 (copie locale), Vickers 2019 (fable), Kanellakis 2020.
-- **Études par vers** : Hartwig 2008, 2009 (deux notes) ; Clements 2009 ; Cowan 2008 ; Méndez Dosuna 2010, 2016 ×2 ; Nicolosi 2023 ; Celotto 2022 ; Stepantsov 2022, 2024 ; Totaro 2022 ; Tammaro 2022 ; Mastromarco 2008, 2016 ; Major 2013 ; Di Bari 2010, 2013 ; Boccaccini 2009.
+- **Images et proverbes** : *Dictionnaire des images du poétique dans l'Antiquité* (Classiques Garnier, 2025 ; copie locale), García Romero 2026 (copie locale, notice complète en fiche 123), Lelli 2023 (copie locale, fiche 57), Vickers 2019 (fable), Kanellakis 2020.
+- **Études par vers** : Hartwig 2008, 2009 (deux notes) ; Clements 2009 ; Cowan 2008 ; Méndez Dosuna 2010, 2016 ×2 ; Nicolosi 2023 ; Celotto 2022 ; Stepantsov 2022, 2024 (copie locale, notice complète en fiche 122) ; Totaro 2022 ; Tammaro 2022 ; Mastromarco 2008, 2016 ; Major 2013 ; Di Bari 2010, 2013 ; Boccaccini 2009.
 - **Agathon, Euripide, mise en scène** : Clements 2014, Farmer 2017, Sells 2018, Jendza 2020, Bierl 2020, Melzer 2022, Scharffenberger 2024, Volpi 2024, Compton-Engle 2015, Fletcher 2012 (serments, v. 269-276).
 - **Mètres** : Parker 1997 (aucune nouvelle édition), Di Virgilio 2018, 2019, 2021, 2023, 2025, 2026, Cerbo 2021.
 - **Fête** : Stallsmith 2009, McLardy, Beck 2023, Valdés Guía 2017 (Aréopage), Habash 1997, Tzanetou 2002.
 
 
-## Ce qui n'a pas pu être vérifié
+## Ce qui n'a pas pu être vérifié (état au 25 décembre 2026)
 
-1. **Contenus derrière un péage** (existence prouvée, texte non lu) : Kassel 2005 (lu à travers Austin 2011), Cannatà 2006, Tessier 2016, Hartwig 2009 (Écho), Mastromarco 2019, Tammaro 2019, Szymański 2011, De Bartolo 2006, Faraone 2011, Fiori 2022, Benuzzi 2023, Tosi 2017, Lelli 2021, Saetta Cottone 2005 et 2026. Les vers indiqués viennent alors du titre, de Holzberg ou d'un compte rendu.
-2. **Persée** exclut les robots génériques : Amigues 2005 (v. 909-910) et Jacquemin 2005 (v. 305-307) restent à lire à la main ; ils sont libres.
-3. **Serveurs fermés ou muets le 23/12/2026** : dépôts italiens (IRIS), Liverpool (Cartlidge), Heidelberg (*WJA*, *GFA*), Cologne (*RhM*, Kyrill-Lexikon), CHS (Bierl), Leeds (*LICS*), Classiques Garnier. Les notices ont été vues par le moteur de recherche ou par OpenAlex.
-4. **Finglass, *CQ* 57 (2007)** (conjectures d'Elmsley) : part des *Thesmophories* inconnue. **Cavarzeran 2025** : pièces d'Aristophane nommées dans le nouveau témoin de Pollux inconnues.
+1. **Contenus derrière un péage ou inscription obligatoire** (existence prouvée, texte non lu ; aucun contournement effectué) : Tammaro 2024 (`patroneditore.com`, inscription/panier requis), Kassel 2005 (lu à travers Austin 2011), Cannatà 2006, Fiorentini 2022, Tammaro 2007, Hartwig 2009 (Écho), Mastromarco 2019, Tammaro 2019, Szymański 2011, De Bartolo 2006, Faraone 2011, Fiori 2022, Benuzzi 2023, Tosi 2017, Lelli 2021, Saetta Cottone 2005 et 2026. Les vers indiqués viennent alors du titre, de Holzberg ou d'un compte rendu.
+2. **Persée et OpenEdition**. Les images des pages d'Amigues 2005 ont pu être lues dans la visionneuse (fiche 11). Jacquemin 2005 (v. 305-307), Blanc 2008, Saetta Cottone 2004, Chlup 2007, Albertocchi 2012, Milanezi 2007 et Beta 2013 restent à consulter à la main ; ils sont libres.
+3. **Dépôts ouverts bloqués ou muets le 23 et le 25/12/2026** : IRIS Sapienza (Belardinelli 2021, HTTP 403), Bristol (Finglass 2007 *CQ*, HTTP 403), OpenstarTs Trieste (Tessier 2016, 0 octet), RACO (Méndez Dosuna 2008, Cloudflare HTTP 403), Liverpool (Cartlidge 2021, expiration de délai), Heidelberg (*WJA*, *GFA*), Cologne (*RhM* Grafinger 2005, *Kyrill-Lexikon*), CHS (Bierl), Leeds (*LICS*), Classiques Garnier.
+4. **Finglass, *CQ* 57 (2007)** (conjectures d'Elmsley sur Euripide et Aristophane ; le PDF récupéré dans le lot du 23/12 est son article de *GRBS* 47 sur Sophocle) : part des *Thesmophories* à vérifier sur l'exemplaire ou via Bristol. **Cavarzeran 2025** : pièces d'Aristophane nommées dans le nouveau témoin de Pollux inconnues. **Willi 2025** (*Aevum Antiquum* 25) : pagination exacte à relever sur le volume imprimé.
 5. **Tosi** : correspondance entre les numéros de l'édition française (2010) et ceux de l'édition italienne de 2017 ; sur l'exemplaire seulement.
 6. **Photius, t. IV (χ-ω)** : annoncé par le compte rendu de *BMCR* 2013.07.50 (S. Matthaios) ; aucune trace de publication. ***Etymologicum Genuinum*** : aucun nouveau tome trouvé ; seul le *Gudianum* avance (Hambourg).
 7. **Papyrus** : aucun nouveau fragment de la pièce depuis 5132 dans les tomes LXXIX-LXXXIX d'Oxyrhynque ni sur le portail d'Oxford ; les publications isolées (*ZPE*, *APF*) n'ont été cherchées que par OpenAlex et Crossref.

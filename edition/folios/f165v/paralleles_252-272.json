@@ -4428,14 +4428,14 @@
   "lemme": "κεφαλὴ περίθετος",
   "categorie": "testimonium",
   "ref": "Poll. 2.35",
-  "urn": "",
+  "urn": "ia:pollucisonomasti01polluoft#n115",
   "citation": "ἔλεγον δὲ καὶ κεφαλὴν περίθετον, ὡς Ἀριστοφάνης, καὶ ὡς ἂν εἴποιεν οἱ νῦν περιθέτην, καὶ πάλιν τὴν περίθετον κόμην",
   "traduction": "« on disait aussi tête rapportée, comme Aristophane, et, comme on dirait aujourd’hui, péritheté, et encore chevelure rapportée »",
   "verifie": "scan",
-  "verification": "recherche/testimonia.md, l. 186 (Bethe I, p. 92, image) ; Poll. Dindorf, OCR",
+  "verification": "Bethe I, p. 92, l. 6–8 et apparat. Dindorf I, p. 82. Heidelberg, Pal. gr. 375, f. 78r, l. 6–8, vue 169. Images lues.",
   "signale_par": "testimonia de l’auteur ; recherche/testimonia.md ; Fritzsche 1838, p. 88 ; Enger 1844, p. 54 ; Rogers 1904, p. 30",
   "pertinence": 3,
-  "remarque": "au chapitre des cheveux : Pollux tient donc κεφαλὴ περίθετος pour une perruque (cf. Poll. 10.170)"
+  "remarque": "Le nom d’Aristophane manque dans BC. C porte κεφαλὴν περίθετον· οἷον περιθέτην· ὥσπερ καὶ περιθέτην κόμην. Voir recherche/thesm_218_220.md et Poll. 10.170."
  },
  {
   "v": "258",

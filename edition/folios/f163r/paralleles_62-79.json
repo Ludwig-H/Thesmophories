@@ -4391,7 +4391,7 @@
   "traduction": "« la proximité du soleil ardent amollit la cire odorante qui liait les plumes »",
   "verifie": "corpus",
   "verification": "latr.py 'mollit odoratas' (latin_perseus, phi0959.phi006, et latin/ovidius/met.xml)",
-  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (A.-M. Kolde)",
+  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (R. Glinatsis)",
   "pertinence": 2,
   "remarque": "Icare : le soleil amollit la cire. Inverse heureux chez Agathon, qui doit sortir au soleil pour assouplir la cire de ses strophes."
  },
@@ -4405,7 +4405,7 @@
   "traduction": "« Qui veut rivaliser avec Pindare, Iulus, s'appuie sur des ailes de cire, œuvre de Dédale, pour donner son nom à une mer de verre »",
   "verifie": "corpus",
   "verification": "latr.py 'ceratis ope' (latin_perseus, phi0893.phi001)",
-  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (A.-M. Kolde)",
+  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (R. Glinatsis)",
   "pertinence": 1,
   "remarque": "Le poète lyrique ambitieux et ses ailes de cire que fond le soleil : image métapoétique de la cire et du soleil."
  },
@@ -4461,7 +4461,7 @@
   "traduction": "« En somme, de même que d'une même cire l'un modèle un chien, l'autre un bœuf, l'autre un cheval, de même un même sujet … »",
   "verifie": "corpus",
   "verification": "index du corpus, Démétrios, Du style (Perseus, réf. 5.296)",
-  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (A.-M. Kolde)",
+  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (R. Glinatsis)",
   "pertinence": 2,
   "remarque": "La matière du discours comparée à la cire que chacun façonne à sa guise : l'image du serviteur appliquée aux strophes."
  },
@@ -4475,7 +4475,7 @@
   "traduction": "« prendre à dessein certaines pensées et les tourner de toutes les façons possibles, comme on tire d'une même cire des formes toujours différentes »",
   "verifie": "corpus",
   "verification": "latr.py 'eadem cera' (latin_perseus, phi1002.phi001)",
-  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (A.-M. Kolde)",
+  "signale_par": "Dictionnaire des images du poétique dans l'Antiquité (2025), s.v. Cire / Wax (R. Glinatsis)",
   "pertinence": 1,
   "remarque": ""
  },

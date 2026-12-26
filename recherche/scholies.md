@@ -171,7 +171,7 @@ Trois lieux : ὀλολύζει (après le v. 129, R ὀλολύζεις γέρ�
 
 ### 6.6 Autres usages
 
-1. **Scholies et Souda** : la Souda transmet des scholies à la pièce, souvent plus complètes que celles de R ; elles servent à corriger la scholie et parfois le texte (voir `recherche/testimonia.md`). Il ne faut pas compter deux fois un même témoignage : au v. 910, l'ἰφύων de la Souda vient de la scholie.
+1. **Scholies et Souda** : la Souda transmet des scholies à la pièce, souvent plus complètes que celles de R ; elles servent à corriger la scholie et parfois le texte (voir `recherche/testimonia.md`). Il ne faut pas compter deux fois un même témoignage : au [v. 910](thesm_910.md), la Souda ι 778 et la scholie de R paraissent remonter à la même tradition exégétique. Leur différence de formulation (nom du roi, ὅσον, féminin du lemme) interdit de parler d'une simple copie de la marge que nous lisons.
 2. **Transcription diplomatique** : Martin et le bas de page de Rutherford permettent de contrôler la lecture des scholies sur les images de R. Au v. 179, avant μεγάλῃ, restent sous la tache les lettres ..νη, peut-être un lemme perdu *[à vérifier sur l'original]*. Plusieurs marges sont aujourd'hui moins lisibles qu'au temps de Martin, à cause d'un réactif moderne (ff. 162v, 164v et autres : `ravennas/graphologie/chapitres/3_scholies_tachygraphie.md`, § 8).
 3. **Données dramatiques** : notices initiales, sigles et indications de personnages ; 16 cas sont au relevé (vv. 32, 71, 263, 295, 383, 603, 760, 868, 1056, 1063, 1090, 1172, etc.).
 4. **Scholies récentes de Dupuy** : à ne pas confondre avec R. Elles donnent ὅπου (v. 376), ἐσχάρας (v. 912), κλαύσαις ἄν (v. 1088), οὐ φιλήσεις (v. 1190).

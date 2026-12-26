@@ -11653,13 +11653,13 @@
   "categorie": "prose",
   "ref": "D.H. Dem. 43",
   "urn": "urn:cts:greekLit:tlg0081.tlg006.perseus-grc2:43",
-  "citation": "σπανίως δέ που τοὺς ὑπορχηματικούς τε καὶ Ἰωνικῶς [καὶ] διακλωμένους.",
-  "traduction": "« mais rarement les rythmes de danse, brisés à l’ionienne »",
-  "verifie": "corpus",
-  "verification": "chercher.py 'διακλώμεν*' --sans-ocr",
-  "signale_par": "Fritzsche 1838, p. 53 ; Blaydes 1880, app. p. 18 ; Prato 2001, p. 189",
+  "citation": "σπανίως δέ που τοὺς ὑπορχηματικούς τε καὶ Ἰωνικοὺς καὶ διακλωμένους (Ἰωνικῶς διακλωμένους Cobet ex Ar. Thesm. 163)",
+  "traduction": "« mais rarement les rythmes de danse, ioniens et brisés » (texte transmis). Cobet propose « brisés à l’ionienne ».",
+  "verifie": "scan",
+  "verification": "Usener–Radermacher I p. 227, l. 15–18 et apparat de la l. 17 (vue 146, droite), Cobet, Miscellanea critica, 1876, p. 224 (vue 248), Toup, Oxford 1790, I p. 166 n. et II p. 611 (vues 182 et 619). Images.",
+  "signale_par": "Fritzsche 1838, p. 53 ; Blaydes 1880, app. p. 18 ; Prato 2001, p. 189 ; Toup I, 166 et II, 611",
   "pertinence": 3,
-  "remarque": "l’appui de la conjecture de Toup ; Cobet y voit une réminiscence de notre vers (Prato) : à discuter au commentaire critique"
+  "remarque": "Les adjectifs Ἰωνικούς et διακλωμένους qualifient les rythmes. Cobet reconnaît la réminiscence des Thesmophories, substitue l’adverbe et supprime καί d’après le vers corrigé par Toup. Le voisinage des idées est indépendant, l’identité du tour résulte d’une correction circulaire. Voir recherche/toup.md."
  },
  {
   "v": "163",

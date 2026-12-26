@@ -51,7 +51,9 @@ ORDRE_AUTEURS['tragiques'] += ['Agathon,', 'Agathon', '[Greg. Naz.]', 'Aristarch
 ORDRE_AUTEURS['prose'] += ['[Andoc.]', '[Xen.]', '[Aeschin.]', 'Demad.', '[Sosiad.]', 'Aesop.', 'Teles', 'Chrysipp.', 'Philo,', 'J.', 'NT', 'Muson.', 'Theon Sm.', '[Alex.Aphr.]', '[Aristid.]', 'Callistr.', 'Plotin.', 'Firm. Mat.', 'Phanodem.', 'Theodor. Hieropol.', 'Tiberius,', 'Tiberius']
 ORDRE_AUTEURS['lexicographes'] += ['Anecd. Bekk.', 'An.Par.']
 ORDRE_AUTEURS['testimonium'] += ['Epim. Hom.', 'Hdn.', 'St.Byz.', 'Harp.', 'Ath.', 'Stob.', 'Plu.', 'Clem.Al.', 'Et. Gen.', 'Et. Gud.', 'Antiatt.', 'Ammon.', 'Priscian.', 'Laur.', 'Com. adesp.']
-ORDRE_AUTEURS['lexicographes'] += ['St.Byz.', 'Et. Gen.', 'Et. Gud.', 'Tim.', 'Ptol. Ascal.', 'Greg. Cor.', 'Thom. Mag.', 'Philem. Lex.', 'Apollon. Lex.', 'Erot.', 'Gal. Lex.', 'Choerob.', 'Theognost.', 'Jo.Alex.', 'Lex. Vind.', 'Lex. Patm.', 'Lex. Cantabr.', 'AB', 'Festus', 'Isid.', 'Gloss.']
+ORDRE_AUTEURS['lexicographes'] += ['St.Byz.', 'Et. Gen.', 'Et. Gud.', 'Et. Sym.', 'Tim.', 'Ptol. Ascal.', 'Greg. Cor.', 'Thom. Mag.', 'Philem. Lex.', 'Apollon. Lex.', 'Erot.', 'Gal. Lex.', 'Choerob.', 'Theognost.', 'Jo.Alex.', 'Lex. Vind.', 'Lex. Patm.', 'Lex. Cantabr.', 'AB', 'Festus', 'Isid.', 'Gloss.']
+ORDRE_AUTEURS['testimonium'] += ['Et. Sym.']
+ORDRE_AUTEURS['prose'] += ['Metrol.']
 ORDRE_AUTEURS['proverbes'] += ['Ar.', 'Prov. Vat.', 'Prov. Ath.', 'Zen. Ath.', 'Otto', 'Greg. Cypr. M.', 'Greg. Cypr. L.', 'Rupprecht']
 
 ORDRE_GLOBAL = (ORDRE_AUTEURS['poetes'] + ORDRE_AUTEURS['comiques'] + ORDRE_AUTEURS['tragiques'] + ORDRE_AUTEURS['prose']
@@ -208,7 +210,7 @@ def tex_ref(r):
     r = re.sub(r'\((?:ap\. )?([^()]+)\)', lambda m: '(' + ('ap. ' if m.group(0).startswith('(ap. ') else '') + italiques(m.group(1)) + ')', r)
     r = re.sub(r'(N\.²|Kannicht|Radt|Nauck) \(((?!ap\.|\\textit|Σ|Ath|Stob|Plu|Poll|Clem)[A-Z][^)\d]+)\)', r'\1 (\\textit{\2})', r)
     r = re.sub(r'^([^\s~]+\.) (?=fr\.)', r'\1~', r)
-    r = re.sub(r' (?=(?:\*\*|\[)?\d)', '~', r)
+    r = re.sub(r' (?=(?:\*\*|\*|\[)?\d)', '~', r)
     r = re.sub(r'(?<=\.) (?=\\textit)', '~', r)
     r = re.sub(r'\] (?=\\textit)', ']~', r)
     r = re.sub(r'^(Hsch\.|Suid\.|Phot\.|Synag\.(?: Σᵇ)?)~?([α-ω]{1,2}) ', r'\1~\2~', r)

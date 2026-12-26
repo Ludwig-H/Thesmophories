@@ -247,5 +247,15 @@ de la traduction.
    c'est l'homme de garde qui a besoin d'un peu de confort. Son absence
    donne le temps de faire arriver Persée.
 
-Cette explication permet d'éprouver l'idée de Toup sans multiplier les
-accessoires du supplice.
+[Brunck, *Notae*, II, 1783, p. 136–137](https://archive.org/details/aristophaniscom02arisgoog/page/n454/mode/2up),
+avait déjà fait à Toup la première de ces objections. *In ligno jam
+vinctus erat Mnesilochus*. Et d'expliquer que le Scythe, pour ne pas se
+fatiguer à rester debout, désire une natte où s'étendre. Une coquille
+rend sa réfutation difficile à suivre. Son *ad Suidam* III, 192 mène
+à Τελέας. Lire [III, **292**–293, Londres, 1766, Φορμηδόν](https://archive.org/details/emendationesins03toupgoog/page/n338/mode/2up).
+Là aussi, ΠΟΡΜΟΣ est en capitales. [Fritzsche, p. 413](https://archive.org/details/thesmophoriazusa00aris/page/n436/mode/1up),
+reprend l'objection en donnant la bonne adresse dans l'édition de 1790.
+
+Que l'archer aille chercher la natte a une conséquence. **Quand en
+revient-il ?** Là, le témoignage des traducteurs et des commentateurs
+se divise. Voir le [dossier du v. 1051](willems_thesmophories.md#quand-le-scythe-revient-il).

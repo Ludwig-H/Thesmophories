@@ -313,7 +313,10 @@ Les justifications se lisent dans le commentaire du vers indiqué (`commentaires
     πόᾳ λίθον ἐκβάλλει (Apostolius XIV 72). *(nouv. 2023.)*
 22. **910** — ἀφύων R (Σ, Souda : ἰφύων) → **λαιφίων** : Ménélas reconnu à ses haillons (Fritzsche,
     Grégoire : ἀμφίων ; C. Austin, *Dodone* 19.2, 1990) ; Hésychius λ 171 λαίφια· ῥάκη ; chute du λ
-    initial, d'où αιφιων lu ἀφύων ou ἰφύων.
+    initial, d'où αιφιων lu ἀφύων ou ἰφύων. **Complément bibliographique** ajouté lors
+    de la collation des sources. V. Tammaro, [*Eikasmos* 17, 2006, p. 493](https://www2.classics.unibo.it/eikasmos/eik_pdf/2006/Tammaro_06rec.pdf#page=4),
+    propose déjà **λαιφίων** avec réserve. Sur la rencontre, la valeur de λ 171 et
+    l'apport de l'explication paléographique, voir [le dossier du v. 910](thesm_910.md).
 23. **1031** — κημὸν ἕστηκ' ἔχουσ' R → **ἕστηκ' ἔχουσα κημόν** (cf. Σ *Vesp.* 674c) : expression
     consacrée du joueur prêt à lancer les dés (fragment d'Hermippe καὶ πρὸς κύβους ἕστηκ' ἔχων <τὸ>
     κήθιον) ; κημός = cornet (Pollux X 150), non urne de vote ; responsion avec les vers précédents ;

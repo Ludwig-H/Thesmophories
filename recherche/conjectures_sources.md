@@ -177,8 +177,15 @@
 - Éditeur de l'édition de Genève 1607 (version latine, scholies) : même fichier. Enger : vv. 83, 606, 679, 748, 768.
 
 ### Nicasius Ellebodius (Nicaise van Ellebode, † 1577)
-- *Aristophanis Thesm. et Lysistrata Latine redditae cum scholiis*, manuscrit autographe, Milan,
-  Bibliothèque Ambrosienne (Austin 1987, p. 64-65, qui ajoute des leçons lues sur microfilm).
+- [Les lettres à Pinelli](ellebodius.md), Milan, Ambrosienne, D 196 inf.
+  **Vv. 660** μᾶλλον, **704** ἐξαράξω (f. 82r), **761** ᾽ξηρύσατο, *exhausit*
+  (f. 97r), **1174** ἀνακάλπασον (ff. 91r, 92r, 93r, dès le 6 juillet 1575).
+  Pour 289, χῆρος est rapporté au nom de Michel Sophianos et rejeté (f. 83r).
+  Autographes confrontés à l'édition de Kovács, Orbán et Szabó, 2024,
+  lettres 153, 154, 168, 169, 174 et 180, et au Froben de 1547.
+- *Aristophanis Thesm. et Lysistrata Latine redditae cum scholiis*, Milan,
+  Bibliothèque Ambrosienne. Distinguer I 159 inf. des copies D 247 inf. et
+  D 478 inf. (éd. 2024, p. 47, n. 265). Austin 1987, p. 64-65, ajoute des leçons lues sur microfilm.
   Publication de ses corrections : F. Schreiber, « Unpublished Renaissance Emendations of Aristophanes »,
   *TAPhA* 105 (1975), p. 313-332 (sous droits ; non local) ; édition annoncée par Zs. Ritoók (1987)
   [parution à vérifier]. Apparat de l'auteur : 20 mentions (p. ex. v. 24 προσμάθοιμι).
@@ -262,16 +269,19 @@
   768, 772, 784, 790, 883 ; apparat de l'auteur : vv. 105 (εὐπείστως), 419, etc.
 
 ### Jonathan Toup (1713-1785)
-- *Emendationes in Suidam*, Londres, 1760-1766 ; éd. augmentée *Emendationes in Suidam et Hesychium*, Oxford,
-  1790, 4 vol. (avec des notes de Porson ; archive.org `emendationesinsu01toupuoft` à `…04toupuoft`). Enger :
-  v. 163 (I p. 166), v. 704 (I p. 141), v. 217 (« Emendd. in Hesych. III p. 50 »). Non téléchargé.
+- *Emendationes in Suidam*, Londres, 1760–1766 (`ED/1766_Londres_Toup_III/`, III, p. 50 pour 488–489).
+  Éd. augmentée, Oxford, 1790, 4 vol., avec des notes de Porson (`ED/1790_Oxford_Toup/`,
+  `emendationesinsu01toupuoft` à `…04toupuoft`). [Table et contrôle sur les pages](toup.md)
+  pour les v. 105–106, 163, 177–178 (Porson), 217, 469, 488–489, 601, 702, 704, 730, 1007.
+  Au v. 217, chercher la partie III *in Hesychium* dans le **t. IV**, p. 50.
+  Pour les v. 469 et 704, les pages d'Oxford sont I, 437 et I, 180.
 
 ### Philologues cités ponctuellement (XVIIIᵉ s.)
 | Critique | Ouvrage (lieu cité par Enger) | Vers |
 |---|---|---|
 | L. C. Valckenaer | *Euripidis Hippolytus* (Leyde 1768), ad v. 294 ; *Phoenissae* (1755) | 472 (ἐκφορά) ; 15, 413 ; Velsen 74, 906 |
-| J. Pierson | *Moeridis Atticistae lexicon* (Leyde 1759), p. 7 (v. 910) et p. 106 (v. 939, χαριοῦμαι) | 910, 939 ; Velsen 910 |
-| J. Ph. D'Orville | *Chariton* (Amsterdam 1750), p. 560 | 163, 768, 772 |
+| J. Pierson | *Moeridis Atticistae lexicon* (Leyde 1759), p. 6–7 sur Ἀγυιᾶ (rééd. Koch, 1830, n. 11, p. 5–6, vues 117–118). P. 106, n. 2, pour χαριοῦμαι. [Relevé et distinction des deux datifs au v. 910](thesm_910.md) | 488–489, 493, 910, 939. Velsen 910 |
+| J. Ph. D'Orville | *Chariton* (Amsterdam 1750), p. 560 pour le [v. 163](toup.md) (vue 564) | 163, 768, 772 |
 | J. Markland | *Euripidis Supplices* (Londres 1763), ad v. 364 | 90 (χἂν) |
 | S. Musgrave | *Euripides* (Oxford 1778), ad *Or.* 1402 | 1041 (φλέγουσαν, apparat de l'auteur) ; 830-831 |
 | G. Koen | *Gregorius Corinthius* (Leyde 1766), p. 44 | 196 |
@@ -280,8 +290,9 @@
 | J. Taylor | *Aeschines c. Ctesiph.* (éd. de Démosthène et Eschine), p. 632-633 | 861 |
 | D. Ruhnken | *Auctarium* [à préciser] | 747 |
 
-Ces ouvrages ne sont pas téléchargés ; les renvois sont ceux d'Enger 1844 (à contrôler sur les originaux
-avant toute citation dans l'apparat).
+Pierson a été lu sur les images de l'original (`ED/1759_Leyde_Pierson/`, [p. 6](https://books.google.com/books?id=s-qirUsn_DkC&pg=PA6), [p. 7](https://books.google.com/books?id=s-qirUsn_DkC&pg=PA7) et [p. 106](https://books.google.com/books?id=s-qirUsn_DkC&pg=PA106)).
+Pour la réédition de 1830, voir `ED/1830_Moeris/`. Pour D'Orville (`ED/1750_Amsterdam_Dorville_Chariton/`), seule la p. 560 a été contrôlée ici. Les autres renvois d'Enger 1844 restent à
+contrôler sur les originaux avant toute citation dans l'apparat.
 
 ### Thomas Tyrwhitt (1730-1786)
 - *Coniecturae in Aeschylum, Euripidem et Aristophanem*, Oxford, 1822 (posthume) : notes sur les *Thesm.*
@@ -309,8 +320,13 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
   « Thesmophoriazusae » p. (145) sqq. (PDF 595 : v. 133, « Porsono docente », αἰφνίδιος). C'est le
   « Porsoni Aristophanica » des apparats (« Aristophanica » : 4 mentions dans l'apparat de l'auteur).
 - *Adversaria. Notae et emendationes in poetas Graecos*, éd. J. H. Monk et C. J. Blomfield, Cambridge, 1812 :
-  renvois épars aux *Thesm.* (p. 63, 76, 109, 129, 131, 146, 226, 230, 238, 266, 280-281, 306, 315 ; index
-  p. 320 = PDF 350) (`ED/1812_Cambridge_Porson_Adversaria/adversarianotaee00pors.pdf`).
+  [index des auteurs, p. 318](https://archive.org/details/adversarianotaee00pors/page/n349/mode/1up)
+  (`ED/1812_Cambridge_Porson_Adversaria/adversarianotaee00pors.pdf`, vue 350). La ligne *Thesmophoriazusae*
+  groupe cinq renvois. Vérifiés aux p. 36–37 (vues 66–67, v. 225, Δήμητρ᾽ ἔτ᾽ et soupçon injustifié
+  contre Küster sur γε, présent dans R), 131 (161, nº 554 = v. 547, anapeste de nom propre en fin de
+  tétramètre), 242 (272, nº 292 = v. 285, τὰ πόπαν᾽), 266 (296, nº 608 = v. 601, ξυνέξευρ᾽) et
+  315 (345, nº 105 = v. 99, αὖ de Scaliger, entre crochets). Ne pas confondre avec la ligne *Fragmenta*
+  immédiatement au-dessous. Pour le v. 910, voir les [*Notae* de 1820](thesm_910.md).
 - *Tracts and Miscellaneous Criticisms*, éd. Th. Kidd, Londres, 1815 : compte rendu de l'Aristophane de
   Brunck, p. 11-37 (PDF 121-147 ; *Thesm.* p. 23-24, 30, 34-35) ; la préface de Kidd récapitule des
   corrections de Porson et de Bentley aux *Thesm.* (p. XCIV, PDF 100) (`ED/1815_Londres_Porson_Tracts/tractsmiscellane00porsuoft.pdf`).
@@ -373,6 +389,7 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
   [V. 1174](thesm_1174_1175.md), p. 307 (vue 759, autre scan vue 20).
   Hermann rapporte la glose au second impératif. Il connaît les deux adverbes
   et leur réunion chez Phavorinus. Voir aussi la mise en scène qu'il propose.
+  Pour la substitution d'α à ο, [Ellebodius](ellebodius.md) l'avait devancé dès 1575.
 - Compte rendu de G. M. Thomas, *Commentatio de Aristophanis Avibus* (Munich, 1844), dont l'appendice
   propose des corrections aux *Thesm.* : *Opuscula* VIII, p. 248 sqq. (*Thesm.* p. 252 sqq. ; PDF 700-704) ;
   autre remarque sur le v. 285, p. 270 (PDF 722).
@@ -453,6 +470,9 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
   apparat de l'auteur : 10 mentions.
 
 ### Carel Gabriel Cobet (1813-1889) et les « Verbeteringen » de la *Mnemosyne*
+- *Miscellanea critica*, Leyde, 1876, p. 224 (`ED/1876_Cobet_Miscellanea/miscellaneacriti00cobe.pdf`,
+  vue 248). Il propose Ἰωνικῶς dans Denys d'Halicarnasse, *Dem.* 43 d'après la correction de Toup
+  au [v. 163](toup.md). C'est le texte passé dans Usener–Radermacher I p. 227, l. 17–18.
 - *Novae lectiones*, Leyde, 1858 : *Thesm.* aux p. 2 (v. 742), 9 (v. 295), 15, 32, 36-37, 61, 86 (v. 881),
   101, 111 (vv. 710 sqq.), 141-142 (v. 749), 148 (v. 940), 160 (v. 21), 181, 183, 188 (v. 1197), 206 (v. 855),
   210 (v. 881), 215 (v. 554), 216 (v. 504), 252 (v. 1224), 256 (v. 509)
@@ -510,7 +530,7 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
 | Critique | Source (lieu exact quand vérifié) | Fichier local | Vers (exemples) |
 |---|---|---|---|
 | A. Wellauer | *De Thesmophoriis dissertatio*, Breslau, 1820, p. 51 (vv. 1, 18, 24) et p. 53 (colométrie des vv. 312 sqq.), d'après Enger ; extraits dans Invernizi t. VIII, p. 504 sqq. | `ED/1821_Leipzig_Invernizi_t8_commentaire_Thesm/` (extraits) ; dissertation non numérisée trouvée | Enger 1, 18, 24, 29 ; Velsen 24 |
-| C. A. Lobeck | *Phrynichi eclogae* (Leipzig, 1820), p. 336 (v. 449) et p. 650 (v. 448) ; notes à l'*Ajax* de Sophocle, ad v. 1154 (v. 4) et ad v. 1066 (v. 754, apparat de l'auteur) ; Μίκκα (v. 760) et athétèse du v. 761 (Velsen) ; *Aglaophamus* (1829) pour les vv. 491, 760-761 [lieux non contrôlés] | — | Enger 4, 448, 449, 491, 760, 761 ; Velsen 760, 761 ; auteur 754 |
+| C. A. Lobeck | [Contrôles sur les pages](lobeck.md). *Phrynichi Eclogae*, Leipzig, 1820, p. 336, n. † (449), *Parerga* IV, p. 650 (448), **696–697** (491, deux conjectures), V, p. 718 (760 Μίκκα, 761 ἐξετρήσατο proposé avec réserve, Lobeck ne se résout pas à supprimer le vers). *Ajax* 1154 (4) et 1066 (754, 1ʳᵉ éd., p. 389, sur relais). | `ED/1820_Leipzig_Lobeck_Phrynichus/`, PDF 381, 632, 673–674, 695. `ED/1866_Berlin_Lobeck_Ajax/`, PDF 387–388 | Enger 4, 448, 449, 491, 760, 761 ; Velsen 760, 761 ; auteur 754 |
 | G. H. Schaefer | notes à Gregorius Corinthius (*Gregorii Corinthii et aliorum grammaticorum libri de dialectis*, Leipzig, 1811), p. 65 (vv. 624-625, ὁσέτη : lieu cité par Enger, par Wilson et par l'auteur) ; notes aux *Ellipses Graecae* de L. Bos (Leipzig, 1808), p. 512 (v. 504, ὠκυτόκι', d'après Pollux II 7) [non contrôlés] | archive.org `gregoriicorinthi00greg` (non téléchargé) | Enger 504, 624, 625 ; Velsen 624 ; Wilson 624 ; apparat de l'auteur |
 | A. Seidler | copie de la collation de Bekker (Fritzsche 1838, p. VIII-IX) ; *De versibus dochmiacis tragicorum Graecorum*, Leipzig, 1811-1812, p. 81 (hiatus du v. 777) et colométrie du v. 1019 (Velsen) [non contrôlé] | archive.org `deversibusdochm00seidgoog` (non téléchargé) | Enger 29, 777 ; Velsen 1019 |
 | O. Schneider | *De veterum in Aristophanem scholiorum fontibus* (Stralsund, 1838), p. 4-5 (corrections de scholies citées par Enger) ; « Emendationes Aristophaneae », *Jahrb. f. class. Philol.* 121 (1880), p. 155-164 (Prato 2001, p. LXXIV) | — | Enger 2, 21, 80, 101, 162, 427… ; Velsen 400 |
@@ -536,10 +556,13 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
 - Apparat de l'auteur : 5 mentions ; van Herwerden discute ses leçons dans les *Vindiciae* (1906).
 
 ### Alphonse Willems (1839-1912)
-- « Notes sur les *Thesmophories* », *Bulletin de l'Académie royale de Belgique* 1908 = *Aristophane.
-  Traduction avec notes et commentaire critiques*, Paris–Bruxelles, 1919, t. III, p. 535-582 (Prato 2001,
-  p. LXXV) ; notes critiques jointes à la traduction des *Thesm.* au même tome. Fichiers : Drive (t. I-III,
-  numérisations HathiTrust, et une version océrisée des notes sur les *Thesm.*), non encore copiés.
+- *Notes sur les Thesmophories et le Ploutos d’Aristophane*, Bruxelles, Hayez, 1908, extrait des
+  *Bulletins de l’Académie royale de Belgique*, Classe des lettres, nº 11, novembre 1908, et
+  *Aristophane. Traduction avec notes et commentaires critiques*, Paris, Hachette, et Bruxelles,
+  Lebègue, 1919, t. **II** (titre, vue 9), p. 457–533, 535–580, 581–582 et 584. Le tiré à part et le
+  volume posthume diffèrent dès le v. 60. Voir la [lecture des deux impressions](willems_thesmophories.md)
+  pour la concordance des notes et les remarques du préambule, dont le v. 772. Exemplaires locaux
+  dans `.sources/web/etudes/willems1908/` et `.sources/drive/fichiers/Grec/Aristophane/Willems/`.
 - *Notes sur Aristophane*, Bruxelles, 1897 (`ED/1897_Bruxelles_Willems_Notes/notessuraristoph00will.pdf`) :
   recueil de mémoires à paginations propres ; renvois épars aux *Thesm.*, surtout exégétiques, sans section
   propre (recherche « Thesm » dans l'OCR : PDF 61, 72, 95, 131, 191, 195, 220, 239, 259, 265, 280 [v. 626],
@@ -563,8 +586,11 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
   (1937), p. 443-458 (*Thesm.* 126-129 ; `…/Coulon notes criti et ex chant agathon Nietsche.pdf`) ; « Notes
   critiques et exégétiques sur divers passages controversés d'Aristophane et sur Sophocle, *Antigone*
   613-614 », *REG* 66 (1953), p. 34-55 (`…/Coulon notes critiques et exégétiques.pdf`) ; « Aristophanes,
-  Thesmophoriazusen 1015-1055 », *RhM* 100 (1957), p. 186-198 ; avec Tauber, « Beiträge zur Interpretation
-  des Aristophanes », *Philologus* 95 (1942), p. 31-54. Vers traités : `recherche/drive_ressources.md` § 4.
+  Thesmophoriazusen 1015-1055 », *RhM* 100 (1957), p. 186-198. Sous la signature
+  [Victor Coulon-Tauber](https://www.degruyterbrill.com/document/doi/10.1524/phil.1943.95.14.iii/pdf#page=1),
+  « [Beiträge zur Interpretation des Aristophanes](https://doi.org/10.1524/phil.1943.95.14.31) »,
+  *Philologus* 95, p. 31–54. Il s'agit d'un seul auteur. Pour **ἀμφίων** au [v. 910](thesm_910.md),
+  p. 45–48 selon Méndez Dosuna 2016, p. 164, n. 3. Voir les vers traités dans `recherche/drive_ressources.md` § 4.
 - Dépouillement vers, conjecture, page (*REG* 1922, 1934, 1937, 1953) : `edition/donnees/conjectures_references.tsv`. Nouveautés
   par rapport aux recensions antérieures : v. 149 (ἃ χρῇς ποεῖν, *REG* 47, p. 440-442), vv. 289-291 (*REG* 35), v. 1150
   (θεμίτ' de Bothe, *REG* 66, p. 41). Les articles de 1925, 1926, 1929, 1930, 1931, 1936 et 1937 (p. 15-41) ne sont
@@ -674,7 +700,7 @@ indication de source. Détail ligne à ligne : `edition/donnees/conjectures_refe
 | Buttmann, Ph. | Enger 165 (ἠμπείχετο) | « Gr. grammat. » = *Ausführliche griechische Sprachlehre* (Berlin, 1819-1827 ; 2ᵉ éd. 1830-1839), lieu non précisé | non contrôlé |
 | Denniston, J. D. | auteur et Wilson 819 (δή που en deux mots), 887 (κακῶς γ' ἄρ') | v. 887 : *Classical Review* 44 (1930), p. 215 (Prato 2001, app. v. 887 ; apparat de l'auteur) ; v. 819 : aucune indication | contrôlé sur relais pour le v. 887 ; article non vu |
 | Dover, K. J. | Wilson 140 (κατρόπτου, cf. les inscriptions) | comm. à *Nuées* 752 et à *Grenouilles* 47 (Prato 2001, app. v. 140 : « Dover ad Nub. 752 et Ran. 47 ») | contrôlé sur relais (Prato) |
-| Droysen, J. G. | Enger 12, 62, 328-329 | traduction, *Des Aristophanes Werke* III, Berlin, 1838 (`bibliographie_editions.md` § 5.4) | BSB `bsb10232563`, non téléchargé |
+| Droysen, J. G. | Enger 12, 62, 328–329, Willems 910 | *Des Aristophanes Werke* III, Berlin, 1838, p. 236, 240, 256, 288 (vues 248, 252, 268, 300). [Changement de distribution au v. 910](thesm_910.md) dans la 2ᵉ éd., II, 1869, p. 235, nº 905 | `ED/1838_Berlin_Droysen_t3/bsb10232563.pdf`, `ED/1869_Leipzig_Droysen_t2/desaristophanes01droygoog.pdf` |
 | Dübner, Fr. | Enger, scholies aux vv. 168, 747 | *Scholia Graeca in Aristophanem*, Paris, 1842, *adnotatio* | `ED/1842_Paris_Dubner_scholia/`, *adnotatio* PDF 636-641 |
 | Farreus (édition de Venise, 1542) | auteur 689, Wilson 688 (ἔα) | *Comoediae undecim*, Venise, Farreus et fratres, 1542 (E05) | `ED/1542_Venise_Farreus/bub_gb_Wu5-_TQ_tCoC.pdf` (numérisation à rebours, *Thesm.* PDF 97→53) |
 | Gaisford, Th. | Enger 530 (colométrie) | *Hephaestionis Alexandrini Enchiridion*, Oxford, 1810, *Notae*, p. 262 : « in Thesmoph. 536. sic distribue » (numérotation ancienne) | contrôlé (image) : archive.org `hphaistinosegch00hephgoog`, n=280 |
@@ -721,7 +747,7 @@ indication de source. Détail ligne à ligne : `edition/donnees/conjectures_refe
 Helwig (v. 305) est identifié par Meineke 1865 ; le recueil de Kappeyne est celui de Nimègue, 1850 ; Barrett n'est pas identifiable
 à W. S. Barrett sur les données locales. Restent sans source : Anonymus Romanus, Barrett, Holford-Strevens, Naber, Preller, Starkie,
 Sykutris, « editor ignotus », « vir doctus ». La date de Bourdin a été contrôlée depuis (26 décembre). Restent à vérifier au sein des §§ 2–5
-Ritoók, Dawes « p. 263 », Reiske 1754, Toup, Ruhnken, « Supplementum » de Brunck, Voss p. 115, Herwerden 1903, Brambach, ainsi que le
+Ritoók, Dawes « p. 263 », Reiske 1754, Ruhnken, « Supplementum » de Brunck, Voss p. 115, Herwerden 1903, Brambach, ainsi que le
 tableau des philologues du XVIIIᵉ s.
 
 ## 7. Index alphabétique des critiques

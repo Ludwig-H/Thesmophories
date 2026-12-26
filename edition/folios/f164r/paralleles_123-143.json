@@ -5841,15 +5841,15 @@
   "v": "133",
   "lemme": "γάργαλος",
   "categorie": "lexicographes",
-  "ref": "Moer. p. 194, 7 Bekker",
+  "ref": "Moer. γ 23 Hansen (p. 92)",
   "urn": "",
-  "citation": "γάργαλος Ἀττικοί, γαργαλισμὸς Ἕλληνες",
+  "citation": "γάργαλος Ἀττικοί· γαργαλισμός Ἕλληνες",
   "traduction": "γάργαλος : attique ; γαργαλισμός : grec commun",
   "verifie": "scan",
-  "verification": "image, Bekker, Harpocration et Moeris (Berlin 1833), p. 194, l. 7 (.sources/web/lexiques/moeris_ocr/n202.jpg)",
+  "verification": "D. U. Hansen, Das attizistische Lexikon des Moeris (SGLG 9, 1998), γ 23, p. 92 (PDF p. 269, image lue ; app. Ar. Thesm. 133)",
   "signale_par": "testimonia de l’auteur (Moer. γ 23) ; LSJ s.v. γαργαλισμός",
   "pertinence": 2,
-  "remarque": "γάργαλος, mot attique (cf. Phryn. PS p. 56 de B., au fichier) ; le numéro γ 23 des testimonia de l’auteur suit la numérotation de Hansen, que je n’ai pas pu contrôler."
+  "remarque": "γάργαλος, mot attique (cf. Phryn. PS p. 56 de B., au fichier) ; numéro γ 23 Hansen contrôlé sur scan PDF."
  },
  {
   "v": "133",
@@ -13079,15 +13079,15 @@
   "v": "142",
   "lemme": "ποῦ χλαῖνα",
   "categorie": "lexicographes",
-  "ref": "Moer. p. 213, 9 Bekker",
+  "ref": "Moer. χ 19 Hansen (p. 152)",
   "urn": "",
-  "citation": "χλαῖνα Ἀττικοί, ἱμάτιον χειμερινὸν Ἕλληνες",
+  "citation": "χλαῖνα Ἀττικοί· ἱμάτιον χειμερινὸν Ἕλληνες",
   "traduction": "χλαῖνα : attique ; ἱμάτιον χειμερινόν (« manteau d’hiver ») : grec commun",
   "verifie": "scan",
-  "verification": "image, Bekker, Harpocration et Moeris (Berlin 1833), p. 213, l. 9 (.sources/web/lexiques/moeris_ocr/n221.jpg)",
+  "verification": "D. U. Hansen, Das attizistische Lexikon des Moeris (SGLG 9, 1998), χ 19, p. 152 (PDF p. 329, image lue ; app. Ar. Thesm. 142)",
   "signale_par": "testimonia de l’auteur (Moer. χ 19) ; non vérifiés antérieurs, repris le 20 nov.",
   "pertinence": 2,
-  "remarque": "le numéro χ 19 (Hansen) des testimonia de l’auteur n’a pu être contrôlé."
+  "remarque": "numéro χ 19 Hansen contrôlé sur scan PDF."
  },
  {
   "v": "142",

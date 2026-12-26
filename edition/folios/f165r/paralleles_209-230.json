@@ -4557,8 +4557,8 @@
   "urn": "Hsch. κ 2529",
   "citation": "κῆπος· … ἢ εἶδος κούρας, ἣν οἱ θρυπτόμενοι ἐκείροντο ὡς ἐπίπαν ἐν μιᾷ μαχαίρᾳ, καὶ τὸ ἐφήβαιον τῶν γυναικῶν.",
   "traduction": "« κῆπος : … ou une espèce de coupe que se faisaient les efféminés, le plus souvent d’une seule lame ; et le pubis des femmes »",
-  "verifie": "corpus",
-  "verification": "hsch.py --ref 'κ 2529' (Latte II, p. 598)",
+  "verifie": "scan",
+  "verification": "Latte–Cunningham IIb, p. 598, PDF 610, texte et apparat, image lue. Pour la coupe κῆπος, cf. μ 1310.",
   "signale_par": "recherche dans le corpus",
   "pertinence": 2,
   "remarque": "le rasage de coquetterie et le sexe féminin rapprochés par le lexicographe : tout le thème de la scène"
@@ -4711,11 +4711,11 @@
   "urn": "urn:cts:greekLit:tlg9010.tlg001.1st1K-grc1:3.Μ.1360",
   "citation": "Μοιχός: εἶδος κουρᾶς κιναιδώδους. Ἀριστοφάνης· Κρατῖνος ἀεὶ κεκαρμένος μοιχὸν μιᾷ μαχαίρᾳ. ἀπρεπὴς κουρὰ καὶ κιναιδώδης. καὶ κῆπος ἄλλο εἶδος, καὶ σκάφη ἕτερον.",
   "traduction": "« sorte de coupe d’inverti »",
-  "verifie": "corpus",
-  "verification": "Souda TEI, Adler III",
+  "verifie": "scan",
+  "verification": "Adler III, p. 421, l. 19–21 et apparat, vue 218, p. de droite, image lue",
   "signale_par": "recherche dans le corpus",
   "pertinence": 3,
-  "remarque": "μία μάχαιρα, le rasoir : cf. Ar. Ach. 849 ; Poll. 10.140"
+  "remarque": "ἀεί est ici comme dans R. κεκαρμένος dans le texte d’Adler, κεχαρμένος FVM, κεχαραγμένος A. Pour la lame, distinguer la scholie d’Ach. 849 et Poll. 10.140."
  },
  {
   "v": "218",
@@ -4865,11 +4865,11 @@
   "urn": "urn:cts:greekLit:tlg0019.tlg001.perseus-grc2:849",
   "citation": "οὐδʼ ἐντυχὼν ἐν τἀγορᾷ πρόσεισί σοι βαδίζων / Κρατῖνος ἀεὶ κεκαρμένος μοιχὸν μιᾷ μαχαίρᾳ,",
   "traduction": "« Cratinos, toujours tondu à la mode des adultères, d’une seule lame »",
-  "verifie": "corpus",
-  "verification": "passage lu (TEI) ; LSJ s.v. μάχαιρα, ξυράφιον ; Sud. μ 1360",
+  "verifie": "scan",
+  "verification": "R, f. 138v, l. 1–2 (1904, vue 330), et Souda μ 1360, Adler III, p. 421, l. 19–20. Wilson I, p. 43, apparat. Images lues.",
   "signale_par": "LSJ s.v. μοιχός",
   "pertinence": 3,
-  "remarque": "μία μάχαιρα = le rasoir (Poll. 2.32, 10.140 ; Σ Ach. 849 ξυράφιον d’après LSJ) ; ἀεί comme ἑκάστοτε ici : le rasé en permanence"
+  "remarque": "ἀεὶ κεκαρμένος des mss, Wilson imprime ἀποκεκαρμένος de Reisig. ἀεί répond à ἑκάστοτε. La scholie de R comprend ξυράφιον, Pollux et Photius donnent ψαλίς. Cf. Willems I, p. 54, Olson, p. 284 et recherche/thesm_218_220.md."
  },
  {
   "v": "218",
@@ -4992,10 +4992,10 @@
   "citation": "καὶ ψαλὶς δὲ τῶν κουρέως σκευῶν, ἣν καὶ μίαν μάχαιραν καλοῦσιν, καὶ ξυρὸν καὶ ξυροδόχη, ὡς ἐν Θεσμοφοριαζούσαις Ἀριστοφάνης· χρῆσόν τι ἡμῖν ξυρόν. — αὐτὸς λάμβανε ἐντεῦθεν ἐκ τῆς ξυροδόχης.",
   "traduction": "« et parmi les ustensiles du barbier, les ciseaux, qu’on appelle aussi “une seule lame”, et le rasoir et l’étui à rasoir, comme chez Aristophane dans les Thesmophories : prête-nous un rasoir. — Prends-le toi-même, là, dans l’étui »",
   "verifie": "scan",
-  "verification": "Poll. (Bethe) II, p. 232, l. 4–7, ia:pollucisonomasti02polluoft#n243, image lue ; recherche/testimonia.md",
+  "verification": "Bethe II, p. 232, l. 4–8 (IA n243), Dindorf II, p. 245, l. 21–25 (IA n644). C, BAV, Urb. gr. 92, f. 3v, l. 16–19, vue 10, https://digi.vatlib.it/view/MSS_Urb.gr.92/0010. Images lues.",
   "signale_par": "Fritzsche 1838, p. 74–75 ; Enger 1844, p. 46–47 ; recherche/testimonia.md",
   "pertinence": 3,
-  "remarque": "pièce nommée ; om. νῦν ; ξυροδόχης (R ξυροδίκης, texte ξυροδόκης) ; ce paragraphe de Pollux énumère l’attirail du barbier, dans le même ordre que notre scène"
+  "remarque": "La citation manque dans FS. C, feuillet détaché du Pal. gr. 375 après le f. 218, donne bien ξυροδόχη puis ξυροδόχης. Il porte χρῆσον τί ἡμῖν ξυρὸν αὐτὸς λάμβανε, sans νῦν ni sigle de personnage. Dindorf a γε νῦν et Ἀγ., déjà suspects à Fritzsche. Voir recherche/thesm_218_220.md."
  },
  {
   "v": "219",
@@ -5258,35 +5258,35 @@
   "citation": "ὧν τὰ ἐργαλεῖα κτένες καὶ ξυρόν, οὗ τὴν θήκην ξυροδόκην Ἀριστοφάνης καλεῖ",
   "traduction": "« dont les outils sont les peignes et le rasoir, dont Aristophane appelle l’étui ξυροδόκη »",
   "verifie": "scan",
-  "verification": "recherche/testimonia.md (Bethe I, p. 91, image de la page) ; Fritzsche 1838, p. 75 ; Blaydes 1880, p. 155",
+  "verification": "Bethe I, p. 90, l. 19 – 91, l. 1 et apparat. Heidelberg, Pal. gr. 375, f. 77v, l. 26–28, vue 168. Dindorf I, p. 81 et IV, p. 323. Images lues. Voir recherche/thesm_218_220.md.",
   "signale_par": "recherche/testimonia.md ; Fritzsche 1838, p. 75 ; Enger 1844, p. 47 ; Blaydes 1880, p. 155",
   "pertinence": 3,
-  "remarque": "Aristophane nommé ; ξυροδόχην A, ξυροθήκη B ; Dindorf imprime ξυροθήκη, ἢ ξυροδόχη ; Fritzsche rétablit ξυροδόκη d’après les mss de Seber, Voss et Falkenburg"
+  "remarque": "Nom d’Aristophane et καλεῖ omis par BC. Bethe donne ξηροδόκχην A, ξυροδόκη C, ξυροθήκη B. C directement relu, ἡ δὲ θήκη· ξυροδόκη· καὶ μαχαιρίδας … Dindorf imprime ξυροθήκη, ἢ ξυροδόχη. Fritzsche 1838, p. 75, défend le κ."
  },
  {
   "v": "220",
   "lemme": "ξυροδόκης",
   "categorie": "testimonium",
   "ref": "Eust. Il. 130.43",
-  "urn": "",
+  "urn": "ia:commentariiadho01eust#n115",
   "citation": "πανδοκεύτριαν γοῦν ὁ κωμικός φησι καὶ ξυροδόκην, καπνοδόκην",
   "traduction": "« c’est ainsi que le comique dit πανδοκεύτρια, et ξυροδόκη, καπνοδόκη »",
   "verifie": "scan",
-  "verification": "recherche/testimonia.md (Stallbaum, Il. I, scan n115, image contrôlée)",
+  "verification": "Stallbaum, Il. I, p. 108, vue n115. 130 au feuillet précédent, marge 40, images lues",
   "signale_par": "recherche/testimonia.md",
   "pertinence": 3,
-  "remarque": ""
+  "remarque": "La discussion porte précisément sur κ à côté de χ dans ἱστοδόκη, et sur l’usage ionien puis attique."
  },
  {
   "v": "220",
   "lemme": "ξυροδόκης",
   "categorie": "testimonium",
   "ref": "Eust. Od. 1399.38–41",
-  "urn": "",
+  "urn": "ia:commentariiadhom01eust#n41",
   "citation": "κατὰ δὲ ὁμοιότητα ταύτης τῆς λέξεως, τὴν ξυροδόκην εἶπεν ὁ κωμικός. … Ἀττικὰ γοῦν, ἡ ξυροδόκη. καὶ ἡ πανδοκεύτρια.",
   "traduction": "« à la ressemblance de ce mot [δουροδόκη], le comique a dit ξυροδόκη… Attiques donc, ξυροδόκη et πανδοκεύτρια »",
   "verifie": "scan",
-  "verification": "Eustathe, Stallbaum, Od. I, p. 32, fichier commentariiadho01eust (texte lu) ; recherche/testimonia.md (image contrôlée)",
+  "verification": "Stallbaum, Od. I, p. 32, vue n41, image lue",
   "signale_par": "recherche/testimonia.md",
   "pertinence": 3,
   "remarque": "Eustathe confirme que le mot est un calque comique de δουροδόκη, et la forme attique en -δόκη (cf. Lobeck ad Phryn. p. 307, ap. Fritzsche)"
@@ -5325,13 +5325,13 @@
   "categorie": "poetes",
   "ref": "Hom. Od. 1.127–128",
   "urn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:1.127",
-  "citation": "ἔγχος μέν ῥ᾽ ἔστησε φέρων πρὸς κίονα μακρὴν / δουροδόκης ἔντοσθεν ἐυξόου,",
+  "citation": "ἔγχος μέν ῥ᾽ ἔστησε φέρων πρὸς κίονα μακρὴν / δουροδόκης ἔντοσθεν ἐϋξόου,",
   "traduction": "« il dressa la lance, l’apportant contre une haute colonne, à l’intérieur du range-lances bien poli »",
-  "verifie": "corpus",
-  "verification": "passage lu",
+  "verifie": "scan",
+  "verification": "Od. 1.127–128, Allen III, vue n22, image lue",
   "signale_par": "Σ R ; Rutherford II, p. 459 ; Sommerstein 1994, p. 172",
   "pertinence": 3,
-  "remarque": "le modèle épique de ξυροδόκη : l’arsenal de Télémaque, devenu trousse à rasoirs"
+  "remarque": "Télémaque place une lance dans le râtelier, Euripide va retirer un rasoir de l’étui."
  },
  {
   "v": "220",
@@ -5380,14 +5380,14 @@
   "lemme": "ξυροδόκης",
   "categorie": "scholies",
   "ref": "Σ R Thesm. 220",
-  "urn": "ia:scholiagraecain00unkngoog#n344",
-  "citation": "παρὰ τὸ δουροδόκης, ὡς πολλῶν αὐτῶν ὄντων.",
-  "traduction": "« d’après δουροδόκη, parce qu’ils sont nombreux »",
+  "urn": "ravennas/transcription/f165r.xml",
+  "citation": "παρὰ τὸ δουροδόκης ὡς πολλὰ αυ…",
+  "traduction": "« sur le modèle de δουροδόκης, comme beaucoup… » (fin mutilée)",
   "verifie": "scan",
-  "verification": "Dübner 1842, p. 266, l. 21 (παρὰ τὸ δουροδόκης ὡς πολλὰ αυ . .), image lue ; Rutherford II, p. 459 (texte restitué) ; Enger 1844, p. 47",
+  "verification": "R, f. 165r, marge extérieure, n° 2, original et planche de 1904 relus. Dübner 1842, p. 266, l. 21. Rutherford II, p. 459, transcription et scholie reconstruite. Enger 1844, p. 47 et van Leeuwen 1904, p. 37. Images lues.",
   "signale_par": "Dübner 1842 ; Blaydes 1880, p. 155 ; van Leeuwen 1904, p. 37 ; Sommerstein 1994, p. 172",
   "pertinence": 3,
-  "remarque": "R ne donne que ὡς πολλὰ αυ… ; restitutions : ὡς πολλὰ αὐ[τοῦ ἔχοντος] (van Leeuwen), ὡς πολλὰ ἄλλα αὐτῷ συνέθηκεν (Enger), ὡς πολλῶν αὐτῶν ὄντων (Rutherford)"
+  "remarque": "Après πολλὰ, υ probable seulement. Van Leeuwen propose ὡς πολλὰ αὐ[τοῦ ἔχοντος], Enger ὡς πολλὰ ἄλλα αὐτὸ συνέθηκεν, Rutherford ὡς πολλῶν αὐτῶν ὄντων. Comparer surtout le dernier mot d’Od. 1.129. Voir recherche/thesm_218_220.md."
  },
  {
   "v": "220",
@@ -7445,7 +7445,7 @@
   "verification": "Poll. (Bethe) II, p. 231, l. 30–32, ia:pollucisonomasti02polluoft#n242, image lue (app. : ἐνεῖεν δ᾽ AB) ; Kock I, p. 23–24, ia:comicorumatticor01kockuoft#n53 (image lue pour la note) ; LSJ s.v. κείρω ; PCG IV, p. 141, fr. 39 (37) (PDF p. 173), image lue ; app. : ἐνταυθί Runkel ; cf. Phryn. Praep. soph. p. 80.22 (κουρίδες μάχαιραι), Hsch. μ 421",
   "signale_par": "Fritzsche 1838, p. 79 (ἐνεῖεν ἐνταυθοῖ) ; LSJ s.v. κουρίς",
   "pertinence": 3,
-  "remarque": "même ἐνταυθοῖ, et dans une boutique de barbier du vieux Cratinos, dont la pièce des Idéens fournit justement cette scène selon la scholie : Pollux cite aussitôt notre passage, 10.140. Le n° K.-A. reste à établir"
+  "remarque": "Même ἐνταυθοῖ. Dans l’inventaire de l’outillage du barbier, Pollux cite successivement Cratinos, Eupolis et les Thesmophories. À distinguer des Idéens nommés par la scholie du v. 215."
  },
  {
   "v": "225",
@@ -13291,13 +13291,13 @@
   "categorie": "poetes",
   "ref": "Hom. Od. 1.128–129",
   "urn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:1.128",
-  "citation": "δουροδόκης ἔντοσθεν ἐυξόου, ἔνθα περ ἄλλα / ἔγχε᾽ Ὀδυσσῆος ταλασίφρονος ἵστατο πολλά,",
+  "citation": "δουροδόκης ἔντοσθεν ἐϋξόου, ἔνθα περ ἄλλα / ἔγχε᾽ Ὀδυσσῆος ταλασίφρονος ἵστατο πολλά.",
   "traduction": "à l'intérieur du râtelier bien poli, où se dressaient en grand nombre les autres lances d'Ulysse à l'âme endurante",
-  "verifie": "corpus",
-  "verification": "Perseus, Od. 1.128–129, lu ; la glose d'Hésychius δ 2273 (δουροδόκη· δόρατος θήκη) renvoie à ce passage (α 128)",
+  "verifie": "scan",
+  "verification": "Od. 1.128–129, Allen III, vue n22, texte et fin de vers sur l’image",
   "signale_par": "Austin–Olson 2004, p. 127 (ad 218–20 : « Odysseus’ δουροδόκη … with its ‘many spears’ ») ; Σ R Thesm. 220 (παρὰ τὸ δουροδόκης)",
   "pertinence": 3,
-  "remarque": "Le modèle homérique du composé ξυροδόκη (« râtelier à rasoirs ») : la scholie de R dérive le mot de δουροδόκης, « comme s'il y en avait beaucoup », ce que suggèrent les « nombreuses lances » d'Ulysse."
+  "remarque": "Le dernier mot πολλά est aussi le dernier mot lisible en entier dans la scholie. Pluralité possible des rasoirs. La restitution de Rutherford l’explicite et modifie le cas."
  },
  {
   "v": "227",
@@ -13354,5 +13354,145 @@
   "signale_par": "Henderson, The Maculate Muse (1991), § 484 (« cf. Eub. 107.2 », numérotation de Kock), signalement resté non vérifié lors de la passe précédente",
   "pertinence": 2,
   "remarque": "Énigme dont la solution est le πρωκτός, « velu, tantôt lisse » : l'épilation du derrière qu'annonce τὰ κάτω δ’ ἀφεύειν (et qu'accomplissent les vv. 236–246)."
+ },
+ {
+  "v": "218",
+  "lemme": "ἑκάστοτε",
+  "categorie": "aristophane",
+  "ref": "Ar. Ran. 15 (G Np1)",
+  "urn": "",
+  "citation": "οἳ σκευοφοροῦσ᾽ ἑκάστοτ᾽ ἐν κωμῳδίᾳ",
+  "traduction": "« qui font toujours les porteurs de bagages dans la comédie »",
+  "verifie": "scan",
+  "verification": "Tammaro 2019, p. 95. Wilson II, p. 135, apparat, image lue. Au texte, σκεύη φέρουσ᾽ au lieu de οἳ σκευοφοροῦσ᾽.",
+  "signale_par": "Tammaro 2019, p. 95–96",
+  "pertinence": 3,
+  "remarque": "Même finale verbale et même adverbe. Tammaro défend le texte des Grenouilles en invoquant celui des Thesmophories."
+ },
+ {
+  "v": "218",
+  "lemme": "ἑκάστοτε",
+  "categorie": "aristophane",
+  "ref": "Ar. Ran. 833–834",
+  "urn": "",
+  "citation": "ἀποσεμνυνεῖται πρῶτον, ἅπερ ἑκάστοτε / ἐν ταῖς τραγῳδίαισιν ἐτερατεύετο",
+  "traduction": "« Il commence par faire l’important, comme chaque fois qu’il se donnait des airs prodigieux dans ses tragédies. »",
+  "verifie": "scan",
+  "verification": "Wilson II, p. 172, PDF 174, image lue",
+  "signale_par": "Tammaro 2019, p. 95 n. 6",
+  "pertinence": 2,
+  "remarque": "Même adverbe pour croquer un travers familier d’un poète tragique."
+ },
+ {
+  "v": "218",
+  "lemme": "ξυροφορεῖς",
+  "categorie": "scholies",
+  "ref": "Σ Ar. Ach. 849 (R)",
+  "urn": "",
+  "citation": "μιᾷ μαχαίρᾳ εἶπεν ὃ καλοῦμεν ἡμεῖς ξυράφιον",
+  "traduction": "« il a dit “d’une seule lame” pour ce que nous appelons, nous, un rasoir »",
+  "verifie": "scan",
+  "verification": "R, f. 138v, haut, fin de la 2e ligne et début de la 3e (1904, PDF 330). Abréviations résolues d’après Dübner, p. 23, col. 2, l. 5–6 et Martin, p. 176. Images lues.",
+  "signale_par": "LSJ, s.v. ξυράφιον",
+  "pertinence": 3,
+  "remarque": "Glose du seul μιᾷ μαχαίρᾳ dans les Acharniens. Comparer Pollux II, 32 et X, 140 et Photius μ 437."
+ },
+ {
+  "v": "218",
+  "lemme": "ξυροφορεῖς",
+  "categorie": "lexicographes",
+  "ref": "Hsch. μ 1310",
+  "urn": "",
+  "citation": "μιᾶι μαχαίραι· τὴν λεγομένην κῆπον κουρὰν μιᾶι μαχαίραι ἐκείροντο (Ar. Ach. 849)",
+  "traduction": "« avec une seule lame. C’est d’une seule lame qu’ils se faisaient faire la coupe dite jardin »",
+  "verifie": "scan",
+  "verification": "Latte–Cunningham IIb, p. 833, vue 845, texte et apparat, image lue",
+  "signale_par": "Nicolson 1891, p. 56",
+  "pertinence": 2,
+  "remarque": "Cf. Hsch. κ 2529. H soude les groupes, κεῖπον H, κῆπον Musurus."
+ },
+ {
+  "v": "218",
+  "lemme": "ξυροφορεῖς",
+  "categorie": "lexicographes",
+  "ref": "Phot. μ 437",
+  "urn": "",
+  "citation": "μίαν μάχαιραν· τὴν ψαλίδα. Ἀριστοφάνης (Ach. 849).",
+  "traduction": "« une seule lame. La paire de ciseaux. Aristophane »",
+  "verifie": "scan",
+  "verification": "Theodoridis II, p. 570, PDF 687, image lue",
+  "signale_par": "Nicolson 1891, p. 54 et Olson, Ach., p. 284",
+  "pertinence": 2,
+  "remarque": "Comme Pollux, à l’accusatif. L’identification précise de la ψαλίς est discutée."
+ },
+ {
+  "v": "218",
+  "lemme": "ξυροφορεῖς",
+  "categorie": "lexicographes",
+  "ref": "Poll. 2.32",
+  "urn": "ia:pollucisonomasti01polluoft#n114",
+  "citation": "ἔλεγον δέ τι οἱ κωμῳδοὶ καὶ κείρεσθαι μιᾷ μαχαίρᾳ, ἐπὶ τῶν καλλωπιζομένων· τὴν δὲ μάχαιραν ταύτην καὶ ψαλίδα κεκλήκασιν",
+  "traduction": "« les comiques disaient aussi se faire tondre avec une seule lame, de ceux qui font toilette. Cette lame, ils l’ont appelée aussi ψαλίς »",
+  "verifie": "scan",
+  "verification": "Bethe I, p. 91, l. 3–5, et apparat. C, f. 77v, l. 29–32. Dindorf IV, p. 324. Images lues.",
+  "signale_par": "Nicolson 1891, p. 54",
+  "pertinence": 2,
+  "remarque": "μιᾷ, confirmé sur C. διπλῇ B, qu’imprimait Dindorf. Cf. Poll. 10.140."
+ },
+ {
+  "v": "220",
+  "lemme": "ξυροδόκης",
+  "categorie": "lexicographes",
+  "ref": "Poll. 10.143",
+  "urn": "ia:pollucisonomasti02polluoft#n243",
+  "citation": "θήκη δὲ δουροδόκη",
+  "traduction": "« et l’étui, un porte-lance »",
+  "verifie": "scan",
+  "verification": "Bethe II, p. 232, l. 31. C, Pal. gr. 375, f. 219r, l. 11, vue 451. Images lues.",
+  "signale_par": "relecture de C",
+  "pertinence": 3,
+  "remarque": "Quelques lignes après le v. 220 cité par Pollux avec χ. θήκη et δουροδόκη avec κ dans le même témoin."
+ },
+ {
+  "v": "221",
+  "lemme": "φύσα τὴν γνάθον τὴν δεξιάν",
+  "categorie": "prose",
+  "ref": "Alciphr. 3.30.2 (III 66)",
+  "urn": "ia:alciphronisrheto00alciuoft#n127",
+  "citation": "ἐφ᾽ ὑψηλοῦ θρόνου καθίσας σινδόνα καινὴν περιθεὶς πράως εὖ μάλα κατέφερέ μοι τῶν γνάθων τὸν ξυρὸν ἀποψιλῶν τὸ πύκνωμα τῶν τριχῶν",
+  "traduction": "« il me fait asseoir sur un siège élevé, me passe un linge tout neuf et me promène de haut en bas sur les joues, tout doucement, son rasoir, dégageant le poil là où il était dru »",
+  "verifie": "scan",
+  "verification": "Schepers 1905, p. 96, l. 5–8 et apparat, image lue. θρόνου] δίφρου x",
+  "signale_par": "Le Quéré 2025, complément, p. 2 n. 12",
+  "pertinence": 3,
+  "remarque": "καθίσας, γνάθων, ξυρόν et ἀποψιλῶν. Le résultat est décrit au § 3."
+ },
+ {
+  "v": "226",
+  "lemme": "οὔκουν καταγέλαστος δῆτ᾽ ἔσει",
+  "categorie": "prose",
+  "ref": "Alciphr. 3.30.4 (III 66)",
+  "urn": "ia:alciphronisrheto00alciuoft#n127",
+  "citation": "οἱ συμπόται δὲ ὡς εἶδον, ἐξέθανον τῷ γέλωτι",
+  "traduction": "« les convives, quand ils m’aperçurent, moururent de rire »",
+  "verifie": "scan",
+  "verification": "Schepers 1905, p. 96, l. 13–14, image lue",
+  "signale_par": "suite de la lettre signalée par Le Quéré 2025",
+  "pertinence": 3,
+  "remarque": "Ce qui arriverait si Mnésiloque sortait à moitié rasé."
+ },
+ {
+  "v": "227",
+  "lemme": "τὴν ἡμίκραιραν τὴν ἑτέραν ψιλὴν ἔχων",
+  "categorie": "prose",
+  "ref": "Alciphr. 3.30.3 (III 66)",
+  "urn": "ia:alciphronisrheto00alciuoft#n127",
+  "citation": "ἔλαθε γὰρ τοῦτο παρὰ μέρος ποιῶν καὶ οὐ κατὰ πάσης τῆς γνάθου, ὥστε ὑπολειφθῆναί μοι ἀλλαχοῦ μὲν δασεῖαν ἀλλαχοῦ δὲ λείαν τὴν σιαγόνα",
+  "traduction": "« il avait fait cela en cachette, par endroits seulement, sans parcourir toute la joue, si bien qu’il me la laissait velue ici, lisse là »",
+  "verifie": "scan",
+  "verification": "Schepers 1905, p. 96, l. 9–11 et apparat, image lue. ἀλλαχοῦ … ἀλλαχοῦ Nauck.",
+  "signale_par": "suite de la lettre signalée par Le Quéré 2025",
+  "pertinence": 3,
+  "remarque": "L’inégalité suffit pour le rire. Ici, par plaques, chez Aristophane, une moitié entière. σιαγόνα rappelle η 496 d’Hésychius."
  }
 ]
