@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ravennas 429 · Thesmophories</title>
+<style>
+:root {color-scheme:light;--papier:#f8f6ef;--vert:#154639;--terre:#913715;--filet:#d6d3c7;--fonce:#192e28}
+* {box-sizing:border-box}
+body {margin:0;color:var(--fonce);background:var(--papier);font:16px/1.48 system-ui,sans-serif}
+header, main, footer {max-width:1800px;margin:auto;padding:16px clamp(12px,3vw,60px)}
+header, nav, .barre, form, label {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header {justify-content:space-between;border-bottom:1px solid var(--filet)}
+h1, h2, h3 {font-family:Georgia,serif;margin:0;font-weight:normal;line-height:1.25}
+h1 {font-size:clamp(24px,2.1vw,38px)} h2 {font-size:clamp(22px,1.9vw,32px)}
+h3 {font-size:21px;margin:12px 0}
+header small, .source {color:var(--terre);letter-spacing:.11em;font-size:12px;font-weight:650;text-transform:uppercase}
+a,summary {color:var(--vert)} a {text-underline-offset:3px}
+button,input,select {font:inherit;color:var(--vert);border:1px solid #aeb8ac;border-radius:4px;padding:6px 10px;background:#fffefa}
+button,select,summary,input[type=checkbox],input[type=range] {cursor:pointer}
+input[type=checkbox] {width:17px;height:17px;accent-color:var(--vert)}
+button:hover,select:hover {background:#edeee5} :focus-visible {outline:3px solid #ce8b40;outline-offset:3px}
+button:disabled, input:disabled {opacity:.46;cursor:default}
+button[aria-pressed=true], button.fort {background:var(--vert);color:white;border-color:var(--vert)}
+#vers {width:6em} form,label {gap:6px} nav {font-size:15px}
+main {display:grid;grid-template-columns:clamp(200px,20vw,346px) minmax(0,1fr);gap:clamp(18px,2.2vw,40px)}
+aside {min-width:0} .carte {position:relative;cursor:crosshair;margin:9px 0}
+#page {display:block;width:100%;height:auto;box-shadow:0 2px 6px #372b2626}
+.repere {position:absolute;border:2px solid #963914;background:#ffb74424;box-shadow:0 0 0 1px #fffc;pointer-events:none}
+#second {border-color:#006c5f;background:#38948224}
+.barre {justify-content:space-between;gap:10px}
+.outils {justify-content:flex-start;font-size:14px;gap:10px 18px;padding:12px 0}
+#courant {color:var(--terre)} #etat {color:#465f57;font-size:14px}
+#alerte {color:var(--terre);font-weight:550;margin-top:8px} #alerte:empty {display:none}
+#images {overflow:auto;background:#ede9df;border-block:1px solid var(--filet)}
+#bandes {width:100%;padding-bottom:8px}
+.prise {display:flex;align-items:stretch}
+.rail {position:relative;flex:0 0 27px;background:var(--papier)}
+.rail span {position:absolute;white-space:nowrap;line-height:1;transform:translateY(-50%);right:2px;color:var(--terre);font-size:13px;font-weight:bold}
+canvas {display:block;min-width:0;width:calc(100% - 27px);height:auto;align-self:start}
+.source {padding:8px 0 6px 12px;color:#684c36;position:sticky;left:0;display:block;width:max-content;max-width:95vw}
+#survol {font:14px ui-monospace,monospace;color:#526660;margin-left:auto}
+#volet {border-top:1px solid var(--filet);padding-top:12px;margin-top:12px}
+pre {font:17px/1.7 "DejaVu Sans Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 18px;background:#fffefa;border-left:3px solid var(--terre);margin:.65em 0;tab-size:2}
+summary {font-weight:550} details {padding:8px 0}
+details p {overflow-wrap:anywhere;margin:8px 0 12px}
+.aide,footer {font-size:14px;color:#45554f} .aide p {margin:8px 0}
+footer {border-top:1px solid var(--filet);display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+#rangs {display:grid;grid-template-columns:repeat(auto-fit,minmax(32px,1fr));gap:4px;margin-top:15px}
+#rangs button {font-size:14px;padding:4px 1px;font-variant-numeric:tabular-nums}
+[hidden] {display:none!important}
+@media (max-width:860px) {
+ main {display:flex;flex-direction:column-reverse} article {width:100%}
+ aside {display:grid;grid-template-columns:min(36vw,240px) 1fr;gap:16px} aside .aide {grid-column:1/-1}
+ #rangs {margin:0;align-content:start} header {padding-block:10px} nav {gap:7px}
+ .barre {justify-content:flex-start} .outils {gap:10px} #survol {display:none}
+}
+@media (max-width:490px) {
+ body {font-size:15px} nav,.outils {font-size:14px}
+ button,input,select {padding:6px} #rangs {grid-template-columns:repeat(auto-fit,minmax(27px,1fr))}
+ #rangs button {font-size:13px;padding:2px 0} pre {font-size:15px;padding:9px}
+}
+</style>
+<header>
+ <div><small>Ravenne · Classense 429</small><h1>Les <i>Thesmophories</i> sur le feuillet</h1></div>
+ <nav aria-label="Aller à un passage">
+  <select id="folio" aria-label="Feuillet"></select>
+  <form id="aller"><label>Vers <input id="vers" type="number" min="1" max="1231" required></label><button>Aller</button></form>
+ </nav>
+</header>
+<main>
+ <aside>
+  <div>
+   <div class="carte" title="Choisir la ligne la plus proche">
+    <img id="page" alt="Page de la Classense">
+    <div class="repere" id="premier"></div><div class="repere" id="second" hidden></div>
+   </div>
+   <a id="ouvrir" target="_blank" rel="noopener">Cliché entier ↗</a>
+  </div>
+  <div id="rangs" role="group" aria-label="Lignes du manuscrit"></div>
+  <div class="aide">
+   <p>Le cadre rouille suit la ligne du manuscrit, le vert un ajout en marge.</p>
+   <p>Les flèches ← et → changent de ligne. La touche T affiche ou masque le XML. La touche M ouvre les marges.</p>
+   <p id="stat"></p>
+  </div>
+ </aside>
+ <article>
+  <div class="barre">
+   <div><h2 id="courant" aria-live="polite"></h2><div id="etat"></div></div>
+   <nav aria-label="Lecture suivie">
+    <button id="avant" aria-label="Ligne précédente">←</button>
+    <button id="apres" aria-label="Ligne suivante">→</button>
+    <button id="lire" aria-controls="volet" aria-pressed="false">Voir la transcription</button>
+   </nav>
+  </div>
+  <div id="alerte" role="status"></div>
+  <div class="barre outils">
+   <label>Parcours <select id="parcours"><option value="toutes">Toutes les lignes</option><option value="scholies">Avec scholies</option><option value="ajout">Ajouts en marge</option><option value="doute">Lettres incertaines</option></select></label>
+   <label>Échelle <select id="zoom"><option value="1">Ajuster</option><option value="1.5">150 %</option><option value="2">200 %</option><option value="3">300 %</option><option value="5">500 %</option></select></label>
+   <label>Voisinage <select id="contexte"><option value="0">Ligne</option><option value="1" selected>± 1</option><option value="3">± 3</option><option value="6">± 6</option><option value="50">Page</option></select></label>
+   <label><input id="marges" type="checkbox">Marges</label>
+   <label id="phototypie"><input id="deux" type="checkbox" checked>1904</label>
+   <span id="survol" aria-hidden="true"></span>
+  </div>
+  <div id="images" tabindex="0" aria-label="Clichés agrandis"><div id="bandes"></div></div>
+  <section id="volet" hidden>
+   <div id="lecture"></div>
+   <p class="aide">La transcription conserve chaque état inscrit et les incertitudes. Les numéros des scholies indiquent leur position matérielle. Une scholie peut concerner un autre vers.</p>
+  </section>
+  <details class="aide">
+   <summary>Comment lire ces repères</summary>
+   <p>Les vers affichés proviennent de l’attribut v. Une ligne peut commencer plusieurs vers ou continuer une ligne précédente. Le champ « Vers » cherche les numéros inscrits dans la transcription.</p>
+   <p>Le rang d’une ligne dans le manuscrit peut différer du numéro de la découpe géométrique. Les graduations sont en pixels du cliché couleur. Le recalage de la phototypie est approximatif, surtout aux bords. Vérifier les signes sur le cliché entier.</p>
+   <p>Le parcours filtre les déplacements par flèche. « Lettres incertaines » retient les lignes marquées unclear ou gap. « Avec scholies » s'arrête aux ancres des scholies. Pour voir la marge d'un seul clic, cocher Marges.</p>
+   <p>Pour suivre une note longue, choisir Marges et élargir le voisinage. La position de la souris indique les coordonnées sur le cliché de la Classense.</p>
+  </details>
+ </article>
+</main>
+<footer><span>Biblioteca Classense, ms. 429 · fol. 162v–177r</span><span id="credit"></span></footer>
+<script>
+"use strict";
+const pages = /*DONNEES*/[];
+const el = id => document.getElementById(id);
+const lignes = pages.flatMap(p => p.lignes.map(l => ({p,l})));
+let pos = 0, visible = false, chargement = 0;
+const photos = new Map();
+
+function source(url) {
+  if (!photos.has(url)) {
+    if (photos.size >= 4) photos.delete(photos.keys().next().value);
+    const image = new Image();
+    const pret = new Promise((ok,ko) => {
+      image.onload = () => ok(image);
+      image.onerror = () => ko(new Error("Cliché indisponible"));
+    });
+    photos.set(url,pret);
+    image.src = url;
+  }
+  return photos.get(url);
+}
+
+function encadrer(id,taille,boite) {
+  const cadre = el(id);
+  cadre.hidden = !boite;
+  if (!boite) return;
+  const [w,h] = taille, [x,y,a,b] = boite;
+  Object.assign(cadre.style, {left:x/w*100+"%",top:y/h*100+"%",
+    width:(a-x)/w*100+"%",height:(b-y)/h*100+"%"});
+}
+
+function ajouter(ou,type,texte,classe="") {
+  const objet = document.createElement(type);
+  objet.textContent = texte;
+  if (classe) objet.className = classe;
+  ou.append(objet);
+  return objet;
+}
+
+function notes(ou,titre,paragraphes) {
+  if (!paragraphes.length) return;
+  const bloc = ajouter(ou,"details","");
+  ajouter(bloc,"summary",titre+" ("+paragraphes.length+")");
+  for (const note of paragraphes) ajouter(bloc,"p",note);
+}
+
+function afficherTexte() {
+  const {p,l} = lignes[pos], ou = el("lecture");
+  el("volet").hidden = !visible;
+  el("lire").setAttribute("aria-pressed",String(visible));
+  el("lire").textContent = visible ? "Masquer la transcription" : "Voir la transcription";
+  ou.replaceChildren();
+  if (!visible) return;
+  ajouter(ou,"pre",l.xml);
+  notes(ou,"Notes sur la ligne",l.notes);
+  for (const s of l.scholies) {
+    ajouter(ou,"h3","Scholie "+s.n+" · "+s.place);
+    ajouter(ou,"pre",s.xml);
+    notes(ou,"Notes sur la scholie",s.notes);
+  }
+  notes(ou,"Notes du feuillet",p.notes);
+}
+
+function bande(img,nom,boite,repere) {
+  const [x,y,a,b] = boite, ou = el("bandes");
+  ajouter(ou,"div",nom+" · x "+x+"–"+a+" · y "+y+"–"+b,"source");
+  const prise = ajouter(ou,"div","","prise");
+  const rail = ajouter(prise,"div","","rail");
+  if (repere) ajouter(rail,"span",repere.n+"›").style.top = (repere.y-y)*100/(b-y)+"%";
+  const vue = ajouter(prise,"canvas","");
+  vue.width=a-x;
+  vue.height=b-y;
+  vue.setAttribute("role","img");
+  vue.setAttribute("aria-label",nom);
+  vue.getContext("2d").drawImage(img,x,y,a-x,b-y,0,0,a-x,b-y);
+  vue.onpointermove = evt => {
+    const rect = vue.getBoundingClientRect();
+    const u = Math.floor(x+(evt.clientX-rect.left)*vue.width/rect.width);
+    const v = Math.floor(y+(evt.clientY-rect.top)*vue.height/rect.height);
+    el("survol").textContent = "x "+u+" · y "+v;
+  };
+  vue.onpointerleave = () => { el("survol").textContent = ""; };
+}
+
+async function afficherImages() {
+  const {p,l} = lignes[pos], appel = ++chargement;
+  const n = Number(el("contexte").value), tout = n === 50;
+  const marges = tout || el("marges").checked;
+  const plage = p.lignes.slice(Math.max(0,l.n-1-n),l.n+n);
+  const boite = [marges ? 0 : Math.min(...plage.map(x=>x.boite[0])),
+    tout ? 0 : Math.min(...plage.map(x=>x.boite[1])),
+    marges ? p.taille[0] : Math.max(...plage.map(x=>x.boite[2])),
+    tout ? p.taille[1] : Math.max(...plage.map(x=>x.boite[3]))];
+  encadrer("premier",p.taille,l.boite);
+  encadrer("second",p.taille,l.ajout);
+  el("page").src = p.image;
+  el("ouvrir").href = p.image;
+  el("phototypie").hidden = !p.ancien;
+  el("credit").textContent = p.ancien ? "Phototypie de 1904 · Leyde, Sijthoff" : "Cliché couleur";
+  const urls = [p.image];
+  if (p.ancien && el("deux").checked) urls.push(p.ancien);
+  const objets = await Promise.allSettled(urls.map(source));
+  if (appel !== chargement) return;
+  el("bandes").replaceChildren();
+  for (const [i,r] of objets.entries()) {
+    if (r.status === "rejected") {
+      ajouter(el("bandes"),"p","Image inaccessible. Vérifier son emplacement dans le dossier de travail.");
+      continue;
+    }
+    const titre = i === 0 ? "Classense" : "Phototypie de 1904";
+    bande(r.value,titre,boite,l);
+    if (l.ajout && !tout) bande(r.value,titre+" · ajout marginal",l.ajout);
+  }
+}
+
+function voisine(pas) {
+  const critere = el("parcours").value;
+  for (let i=pos+pas; i>=0 && i<lignes.length; i+=pas) {
+    const {l}=lignes[i];
+    if (critere==="toutes" || (critere==="scholies" && l.scholies.length)
+        || (critere==="ajout" && l.ajout)
+        || (critere==="doute" && /<(unclear|gap)\b/.test(l.xml))) return i;
+  }
+  return -1;
+}
+
+function mettreAJourFleches() {
+  el("avant").disabled = voisine(-1)<0;
+  el("apres").disabled = voisine(1)<0;
+}
+
+function positionner(i, message="") {
+  if (i < 0 || i >= lignes.length) return;
+  const change = lignes[pos].p !== lignes[i].p;
+  pos = i;
+  const {p,l} = lignes[i], debut = i - l.n + 1;
+  el("folio").value = p.folio;
+  el("courant").textContent = "Folio "+p.folio.slice(1)+" · ligne "+l.n;
+  el("etat").textContent = [
+    l.vers ? "v. "+l.vers.replaceAll(",",", ") : "sans nouveau numéro de vers",
+    l.segment ? "segment "+l.segment : "repérage manuel",
+    l.scholies.length ? "sch. "+l.scholies.map(x=>x.n).join(", ") : "",
+  ].filter(Boolean).join("   ·   ");
+  el("stat").textContent = "Ligne "+(i+1)+" sur "+lignes.length+" dans les "+pages.length+" pages.";
+  mettreAJourFleches();
+  if (change || !el("rangs").childElementCount) {
+    el("rangs").replaceChildren();
+    for (const t of p.lignes) {
+      const bouton = ajouter(el("rangs"),"button",t.n);
+      bouton.setAttribute("aria-label","Ligne "+t.n);
+      bouton.onclick = () => positionner(debut + t.n - 1);
+    }
+  }
+  for (const b of el("rangs").children) b.setAttribute("aria-pressed",String(Number(b.textContent)===l.n));
+  el("alerte").textContent = message;
+  const adresse = "#"+p.folio+"-"+l.n;
+  if (location.hash !== adresse) history.replaceState(null,"",adresse);
+  document.title = p.folio+" · l. "+l.n+" | Thesmophories";
+  afficherImages();
+  afficherTexte();
+}
+
+function suivreAdresse() {
+  const i = lignes.findIndex(({p,l})=>"#"+p.folio+"-"+l.n===location.hash);
+  positionner(Math.max(0,i),i<0 && location.hash ? "Repère introuvable. Retour en tête de la pièce." : "");
+}
+
+function initialiser() {
+  for (const p of pages) el("folio").add(new Option("f. "+p.folio.slice(1)+"  ·  "+p.vers,p.folio));
+  el("folio").onchange = e => positionner(lignes.findIndex(x=>x.p.folio===e.target.value));
+  el("avant").onclick = () => positionner(voisine(-1));
+  el("apres").onclick = () => positionner(voisine(1));
+  el("parcours").onchange = mettreAJourFleches;
+  el("lire").onclick = () => {visible = !visible;afficherTexte()};
+  el("page").onclick = e => {
+    const {p,l} = lignes[pos], rect = e.target.getBoundingClientRect();
+    const x = (e.clientX-rect.left)*p.taille[0]/rect.width;
+    const y = (e.clientY-rect.top)*p.taille[1]/rect.height;
+    const dansAjout = p.lignes.find(t=>t.ajout && x>=t.ajout[0] && y>=t.ajout[1]
+      && x<t.ajout[2] && y<t.ajout[3]);
+    const cible = dansAjout || p.lignes.reduce((a,b)=>Math.abs(a.y-y)<Math.abs(b.y-y) ? a : b);
+    positionner(pos-l.n+cible.n);
+  };
+  el("aller").onsubmit = e => {
+    e.preventDefault();
+    const v = String(el("vers").valueAsNumber);
+    const i = lignes.findIndex(({l})=>l.vers.split(",").includes(v));
+    if (i<0) {
+      el("alerte").textContent = "Le numéro "+v+" n’a pas de ligne propre dans la transcription.";
+      return;
+    }
+    const nombre = lignes.filter(({l})=>l.vers.split(",").includes(v)).length;
+    positionner(i,nombre>1 ? "Ce numéro figure sur "+nombre+" lignes. La première est affichée." : "");
+  };
+  el("zoom").onchange = e => {
+    const cadre = el("images"), avant = (cadre.scrollLeft+cadre.clientWidth/2)/cadre.scrollWidth;
+    el("bandes").style.width = Number(e.target.value)*100+"%";
+    cadre.scrollLeft = cadre.scrollWidth*avant-cadre.clientWidth/2;
+  };
+  for (const id of ["marges","deux","contexte"]) el(id).onchange = afficherImages;
+  window.addEventListener("keydown",e=>{
+    if (e.altKey || e.ctrlKey || e.metaKey || e.target.matches("input,select,textarea")) return;
+    const actions = {ArrowRight:"apres",ArrowLeft:"avant",t:"lire",m:"marges"};
+    if (Object.hasOwn(actions,e.key)) {e.preventDefault();el(actions[e.key]).click()}
+  });
+  window.addEventListener("hashchange",suivreAdresse);
+  suivreAdresse();
+}
+
+if (pages.length) initialiser();
+else el("alerte").textContent = "Générer le fichier de lecture avec python3 outils/images/relecture.py.";
+</script>
+</html>

@@ -11,6 +11,7 @@ Sortie (non versionnée) : .travail/decoupes/fXXX/
                            de l'image source)
 Usage : python3 outils/images/decouper.py [--pages f162v ...] [-j 8]
 
+Les numéros désignent les segments. Pour les rangs du manuscrit, voir relecture.py.
 Chaque découpe de ligne couvre la zone des sigles à gauche de la colonne et, à
 droite, la glose éventuelle ; verticalement, la bande de la ligne avec ses marges
 (accents, ajouts interlinéaires). La découpe suit l'inclinaison propre de la ligne

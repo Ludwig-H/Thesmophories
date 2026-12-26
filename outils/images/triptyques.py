@@ -4,6 +4,7 @@ segmentée (ravennas/segmentation/fXXX.json), deux demi-lignes chevauchantes, ch
 montrée en trois versions empilées et agrandies ×2 — original, CLAHE, étirement de
 décorrélation Lab (cf. outils/images/ameliorer.py).
 
+Les numéros désignent les segments. Pour les rangs du manuscrit, voir relecture.py.
 Sortie : .travail/lignes/fXXX/l<NN>_<a|b>.jpg (+ l<NN>_ctx.jpg : la ligne et ses voisines,
 ×1,4, pour le contexte et les ajouts interlinéaires).
 Usage : OMP_NUM_THREADS=1 python3 outils/images/triptyques.py [--proc 6] [fXXX ...]
