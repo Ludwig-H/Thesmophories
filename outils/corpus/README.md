@@ -72,6 +72,31 @@ livre, si bien que le grec d'un volume « latin » (ou le latin d'un volume « g
 illisible ; choisir alors un autre exemplaire numérisé. Le taux de mots grecs reconnus
 (`chercher.py --oeuvres …`) donne une première mesure.
 
+### Transcrire les pages d'un PDF local
+
+Avec Python ≥ 3.11, PyMuPDF et les modèles Tesseract indiqués par `--langues`,
+on peut commencer par une vue difficile, contrôler son rendu, puis étendre la plage.
+Exemple pour l'édition de Velsen de 1883, à la racine du dépôt local équipé des scans.
+
+```sh
+python3 outils/corpus/ocr_pdf.py .sources/web/editions/1883_Leipzig*/*.pdf \
+  .sources/web/collations/Velsen_1883.pdf --pages 32 --dpi 420 --langues grc+lat --processus 1
+# Retirer « --pages 32 » pour transcrire tout le volume avec les mêmes paramètres.
+python3 outils/corpus/test_ocr_pdf.py -v
+```
+
+Les bornes de `--pages 32-35` sont incluses. Dans le fichier `.txt`, `[page PDF 32]`
+renvoie à la vue du **fichier source**, comptée à partir de 1. Comparer avec le numéro
+imprimé. Une variante repérée par recherche se contrôle sur le cliché, en distinguant
+le texte, les lemmes et les notes.
+
+Après une interruption, relancer la même commande. Le programme réutilise les vues
+achevées de `.travail/ocr_pdf/<nom>/<empreinte>/`. Il vérifie la présence d'une page
+PDF lisible et d'un texte UTF-8, y compris le cas des blancs. L'empreinte dépend du
+contenu du PDF, de la résolution et des langues. Pour refaire un essai avec un nouveau
+modèle de la même langue, changer le nom du fichier de sortie. Les anciens caches
+sans `parametres.json` restent sur disque et ne sont pas repris.
+
 ## Chercher
 
 ```sh
