@@ -55,7 +55,9 @@ de scholies **humanistes**. On ne peut les compter comme un second témoin des s
 | 480 | [35] (49) | διεκόρευσεν ἑπτέτιν οὖσαν | Διεκόρευσεν. Voir [le désaccord avec l'ordre de Biset](thesm_471_502.md). |
 | 481 | [35] (49) | πόθῳ μοῦ ῎κνυεν | Deux lemmes, Πόθῳ μοῦ et Ἔκνυεν. |
 | 488 | [35]–36 (49–50) | εἶτ᾽ ἐρειδόμην | Ἐρειδόμην, glosé ἐπηρειδόμην. La glose passe de la dernière ligne de la p. [35] à la première de la p. 36. |
+| 491 | 36 (50) | κ᾽ ὠρεοκόμων | Le lemme Ὠρεοκόμων confirme l'ο intérieur du vers, comme dans la série ouverte par Zanetti. Voir [Lobeck](lobeck.md). |
 | 598 | 42 (56) | ἐλινύειν | Ἐλινύειν ἐχρῆν en haut de page. Un seul ν dans le texte, le lemme et la forme ἐλινύεσθαι de la citation attribuée à Arrien. |
+| 910 | 58 (72) | ἐγὼ δὲ Μενέλαον ὅσα γ᾽ ἐκ τῶν ἀφύων | Ἐκ τῶν ἀφύων.] ὀφρύων. [Les sourcils de Ménélas](thesm_910.md). |
 
 ### 50 et 53. Le chef et les jantes
 
@@ -144,5 +146,19 @@ réception de la correction, pas trois collations indépendantes de l'autographe
 
 L'apparat peut donc donner Küster au titre de l'imprimé et Bentley d'après Austin,
 sans avancer que l'un dépend de l'autre. Le texte de 2023 donnait déjà Küster.
+[Toup en 1766](toup.md#une-prière-et-un-adultère) cite lui aussi le vers avec
+l'augment en défendant, au vers suivant, κυνδ᾽ contre κύβδ᾽.
 La place de Bourdin et de Ravestein est avec les autres imprimés qui ont ε.
+
+**Un présent proposé, puis adopté.** Austin–Olson, p. 201, attribuent à
+Fritzsche l'impression de ἐρείδομαι. Sur la [p. 176 de 1838](https://archive.org/details/thesmophoriazusa00aris/page/n199/mode/1up),
+le vers et le lemme portent bien εἶτ᾽ ἠρειδόμην. Il continue, après la
+variante de R et de la Juntine, *Hinc videtur scribendum esse, εἶτ᾽
+ἐρείδομαι*, et invoque le présent de καταβαίνω au v. 482. Le présent a
+passé dans le texte de Velsen (1883, p. 37, vue 42).
+Le rapprochement de deux imparfaits chez Austin–Olson reste précieux.
+Au coup d'œil jeté au mari occupé à broyer ses simples (486) répond
+un tableau, lui aussi en cours, de ce qui se passe à la porte (488).
+Entre les deux, l'aoriste ἐξῆλθον ponctue la sortie.
+
 Le choix de l'imparfait augmenté dans le texte grec et la traduction n'en dépendent pas.
