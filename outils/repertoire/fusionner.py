@@ -195,6 +195,28 @@ class Numerotation:
         return cands[0], False
 
 
+def releves(fichier):
+    """Ne laisser disparaître aucune fiche en cas d'erreur de saisie."""
+    with open(fichier, encoding='utf-8') as source:
+        for numero, ligne in enumerate(source, 1):
+            if not ligne.strip():
+                continue
+            try:
+                entree = json.loads(ligne)
+            except json.JSONDecodeError as exc:
+                raise ValueError(f'{fichier}:{numero}:{exc.colno} : {exc.msg}') from exc
+            if not isinstance(entree, dict):
+                raise ValueError(f'{fichier}:{numero} : fiche JSON attendue')
+            # Une chaîne se parcourrait lettre par lettre comme autant de sigles.
+            for champ in ('auteurs', 'temoins'):
+                valeurs = entree.get(champ, [])
+                if not isinstance(valeurs, list) or not all(isinstance(v, str) for v in valeurs):
+                    raise ValueError(f'{fichier}:{numero} : {champ} doit être une liste de chaînes')
+            if not isinstance(entree.get('adoptee_par_edition', False), bool):
+                raise ValueError(f'{fichier}:{numero} : booléen attendu pour adoptee_par_edition')
+            yield entree
+
+
 def main():
     par_vers = defaultdict(lambda: defaultdict(lambda: {
         'lecon': None, 'lemmes': set(), 'types': set(), 'temoins': set(), 'auteurs': defaultdict(set),
@@ -204,14 +226,7 @@ def main():
     bilan = defaultdict(Counter)
     for f in sorted(glob.glob(os.path.join(SRC, '*.jsonl'))):
         col = COLONNES.get(os.path.basename(f).split('_')[0], 'usuel')
-        for ligne in open(f, encoding='utf-8'):
-            ligne = ligne.strip()
-            if not ligne:
-                continue
-            try:
-                e = json.loads(ligne)
-            except json.JSONDecodeError:
-                continue
+        for e in releves(f):
             n += 1
             v_ed = str(e.get('v', '')).strip() or '?'
             v, deplace = num.usuel(col, v_ed, e)

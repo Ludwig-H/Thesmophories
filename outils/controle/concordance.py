@@ -37,11 +37,28 @@ ALIAS = {
 }
 
 
+# Une cellule vide n'a pas le même sens que le tiret. Conserver les
+# tabulations vides, y compris devant la colonne finale des notes.
+_NUMERO = r'[0-9]+[a-z]?(?:–[0-9]+[a-z]?)?'
+_CELLULE = re.compile(rf'—|~?(?:{_NUMERO}|\({_NUMERO}\))\*?')
+
+
 def charger():
     with open(TSV, encoding='utf-8') as f:
         r = csv.reader(f, delimiter='\t')
         tete = next(r)
-        lignes = [l for l in r if l]
+        lignes = []
+        for ligne in r:
+            if not ligne:
+                continue
+            if len(ligne) != len(tete):
+                raise ValueError(f'{TSV}:{r.line_num} (v. {ligne[0]}) : '
+                                 f'{len(ligne)} colonnes au lieu de {len(tete)}')
+            for col, cell in zip(tete[2:-1], ligne[2:-1]):
+                if cell and not _CELLULE.fullmatch(cell):
+                    raise ValueError(f'{TSV}:{r.line_num} (v. {ligne[0]}, {col}) : '
+                                     f'numéro non reconnu {cell!r}')
+            lignes.append(ligne)
     return tete, lignes
 
 
@@ -63,7 +80,10 @@ def analyser(cell):
         if sb:
             out.append(f'{b}{sb}')
         return out, approx, dedans
-    return ([c] + ([re.match(r'\d+', c).group()] if re.search(r'[a-z]$', c) else [])), approx, dedans
+    m = re.fullmatch(r'(\d+)([a-z]?)', c)
+    if not m:
+        raise ValueError(f'numéro non reconnu {cell!r}')
+    return ([c, m[1]] if m[2] else [c]), approx, dedans
 
 
 def colonne(nom, tete):
@@ -133,7 +153,8 @@ def zones(a, b):
 def verifier():
     attendu = [('texte_tex', '373', '372'), ('texte_tex', '434', '433'), ('texte_tex', '687', '688'), ('texte_tex', '1016', '1015'),
                ('dobree', '804', '797'), ('hg1907', '1016', '1015'), ('auteur', '1015', '1015'), ('invernizi1794', '380', '374'),
-               ('fritzsche1838', '370', '372'), ('dindorf1835_anc', '860', '853'), ('coulon1928', '115', '115'), ('wilson2007', '1187b', '1187')]
+               ('fritzsche1838', '370', '372'), ('dindorf1835_anc', '860', '853'), ('coulon1928', '115', '115'), ('wilson2007', '1187b', '1187'),
+               ('brunck1783', '298', '298'), ('brunck1783', '309', '309')]
     ko = 0
     for src, n, u in attendu:
         r = convertir(src, n, ['usuel'])
