@@ -968,7 +968,7 @@ Par période (commentaire et notes) :
 | 163 | διεκίνων R : διεκίνουν Suid. ε 989, ι 495 : διεκλῶντ᾽ Toup : δίκανον Bibi ap. Hesych. δ 1805 | juin 2022 → novembre 2022 (Drive) | remplacée : διέκειντ' Bibi |
 | 164 | διεκίνων R : διεκίνουν Suid. ε 989, ι 495 : διεκλῶντ᾽ Toup : δίκανα Bibi ap. Hesych. | mai 2021 (TH/Versions) → décembre 2021 | remplacée : διέκειντ' Bibi |
 | 288 | λαθεῖν R : λαβεῖν Bibi, cf. v. 1017 | 21-25 mars 2020 → mai 2021 (TH/Versions) | abandonnée |
-| 291 | καὶ πρὸς θάληκον R : πρὸς θυλάκιον καὶ Bibi | 27 mars 2020 → mai 2021 (TH/Versions) | remplacée (texte de 2023 : leçon imprimée) : πρὸς θυλάκιον Bibi |
+| 291 | καὶ πρὸς θάληκον R : πρὸς θυλάκιον καὶ Bibi | dans le vers dès le 21 mars 2020, l. 1329, dans l'apparat du 27 mars, l. 1393 → mai 2021 (TH/Versions) | remplacée en 2023 par πρὸς θυλάκιον Bibi, après θάλικα. Voir [l'effet de la place du καί sur le mètre et le sens](thesm_291.md). |
 | 291 | πρὸς θάληκον R : Ποσθαλίσκον Dindorf : πρὸς θάλικα Bibi | mai 2021 → novembre 2022 (Drive) | remplacée : πρὸς θυλάκιον Bibi |
 | 337 | ευριπιδιωι̣[. .]υ̣τ P50 : Εὐριπίδῃ Μήδοις R : Εὐριπίδῃ Μήδοις τ᾽ Biset : Εὐριπίδῃ ᾧ ταῦτʹ Bibi | mai 2021 → décembre 2021 | abandonnée |
 | 446 | ἐν Κύπρῳ R : ἐγκύμων Bibi | août 2021 → novembre 2022 (Drive) | remplacée : ἔγκυος Bibi |

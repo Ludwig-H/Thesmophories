@@ -2108,10 +2108,10 @@
   "citation": "τὸ δὲ τῆς παρθένου παρθενίαν ἀφελέσθαι διακορεῦσαι λέγουσιν, ὡς Ἀριστοφάνης· οὗτός με διεκόρευσεν οὖσαν ἑπτέτιν.",
   "traduction": "« ôter à une jeune fille sa virginité se dit διακορεῦσαι, comme Aristophane : celui-là m'a déflorée quand j'avais sept ans »",
   "verifie": "scan",
-  "verification": "Bethe I, p. 168, l. 9-12 (PDF p. 192), image lue",
+  "verification": "Bethe I, p. 168, l. 10–12 et apparat (vue 192), sigles p. XVIII et XX. Dindorf I, p. 146, l. 18–20. Contrôle de C sur la photographie du Pal. gr. 375, f. 100r, Heidelberg, vue 213.",
   "signale_par": "auteur (testimonia, T0212) ; recherche/testimonia.md",
   "pertinence": 3,
-  "remarque": "οὗτος pour ὅσπερ (tiré du début du v. 481) ; διεκόρευσεν Bethe avec Π et les manuscrits d'Aristophane, διεκόρησεν A (Dindorf, Fritzsche) ; ordre οὖσαν ἑπτέτιν contre ἑπτέτιν οὖσαν de R. Pollux poursuit avec διαπαρθενεύεσθαι (Hdt. 4.168 ; Dioclès, Alexis ; Ar. Glaukos ?)."
+  "remarque": "οὗτος pour ὅσπερ (peut-être tiré du début du v. 481) ; διεκόρευσεν Bethe avec Π (= FS) et les manuscrits d'Aristophane, διεκόρησεν A (Dindorf, Fritzsche) ; ordre οὖσαν ἑπτέτιν contre ἑπτέτιν οὖσαν de R. BC omettent l'attribution et la citation entière. La variante διακορῆσαι ABC porte uniquement sur la définition. Pollux poursuit avec διαπαρθενεύεσθαι (Hdt. 4.168 ; Dioclès, Alexis ; Ar. Glaukos ?)."
  },
  {
   "v": "480",
@@ -2121,11 +2121,25 @@
   "urn": "drive:hsch:I#pdf641",
   "citation": "διεκόρησε· διέφθειρε κόρην, διεπαρθένευσε",
   "traduction": "« a déflorée : a corrompu une jeune fille, a ôté la virginité »",
-  "verifie": "corpus",
-  "verification": "hsch.py --ref 'δ 1558' ; Latte I, p. 603",
+  "verifie": "scan",
+  "verification": "I, p. 603, vue 641, texte lu le 26/12.",
   "signale_par": "auteur (testimonia, T0212)",
   "pertinence": 3,
-  "remarque": "l'édition renvoie, avec doute, à Thesm. 480 ; testimonia de l'édition : Σ δ 252 ; Poll. 3.42. Confirme la forme διεκόρησεν (de Pollux A) contre διεκόρευσεν de R."
+  "remarque": "Le renvoi à Thesm. 480 est assorti d'un point d'interrogation. Le lemme illustre la forme de Pollux A. Comparer δ 1065 pour celle de R."
+ },
+ {
+  "v": "480",
+  "lemme": "διεκόρευσεν (forme de R)",
+  "categorie": "lexicographes",
+  "ref": "Hsch. δ 1065",
+  "urn": "drive:hsch:I#pdf619",
+  "citation": "διακορεύει· τὴν κόρην διαφθείρει",
+  "traduction": "« Il déflore. Il déshonore la jeune fille. »",
+  "verifie": "scan",
+  "verification": "I, p. 581, vue 619, texte lu le 26/12.",
+  "signale_par": "Comparaison des deux formes avec Hsch. δ 1558",
+  "pertinence": 3,
+  "remarque": "L'entrée atteste διακορεύειν. Aucun renvoi à la pièce."
  },
  {
   "v": "480",
@@ -2135,8 +2149,8 @@
   "urn": "",
   "citation": "Διακορεῦσαι: διαπαρθενεῦσαι· οἱονεὶ διατεμεῖν.",
   "traduction": "« déflorer : ôter la virginité ; comme qui dirait « trancher » »",
-  "verifie": "corpus",
-  "verification": "chercher.py 'Διακορ*' -a 'Sud. (Adler) II' : Adler II, p. 59 (OCR ; contrôle sur l'image, recherche/testimonia.md)",
+  "verifie": "scan",
+  "verification": "Adler II, p. 59, l. 28, vue 73. Voir aussi les vues 74 et 97 pour δ 594 et δ 904.",
   "signale_par": "recherche/testimonia.md",
   "pertinence": 2,
   "remarque": "cf. Sud. δ 594 Διακορῶ: κόρην διαφθείρω ; δ 904 Διεκόρησας τὴν παῖδα: διεπαρθένευσας (glose de Luc. DMar. 13.1)."
@@ -2167,7 +2181,21 @@
   "verification": "chercher.py 'NEAR(νηπίαν ἄωρον, 2)'",
   "signale_par": "Fritzsche 1838, p. 174",
   "pertinence": 2,
-  "remarque": "Thésée enlevant Hélène enfant ; Tzetzès (ad Lyc. 103, d'après Douris) lui donne sept ans (cité par Fritzsche, non contrôlé sur le texte de Tzetzès)."
+  "remarque": "Thésée enlevant Hélène enfant. Voir Σ Lyc. 102–103 pour l'âge au moment de l'enlèvement."
+ },
+ {
+  "v": "480",
+  "lemme": "οὖσαν ἑπτέτιν (l'enlèvement d'Hélène)",
+  "categorie": "scholies",
+  "ref": "Σ Lyc. 102–103 (Scheer II 55, 1–3)",
+  "urn": "https://archive.org/details/lycophronisalexa02lycouoft/page/n124/mode/1up",
+  "citation": "ἑπταετῆ γὰρ ταύτην πρῶτον ἁρπάσας Θησεὺς μετὰ τὸ τεκεῖν ἐξ αὐτῆς Ἰφιγένειαν ἀφῃρέθη αὐτήν",
+  "traduction": "« Thésée l'avait enlevée le premier, à l'âge de sept ans. Après qu'il eut d'elle Iphigénie, elle lui fut enlevée. »",
+  "verifie": "scan",
+  "verification": "Scheer II, p. 54, l. 28–32 et 55, l. 1–3, vues 124–125, lues le 26/12.",
+  "signale_par": "Fritzsche 1838, p. 174, Enger 1844, p. 90, Blaydes 1880, van Leeuwen 1904, Sommerstein 1994, Austin–Olson 2004",
+  "pertinence": 3,
+  "remarque": "La scholie commence au nº 102. Douris est expressément nommé p. 54 pour la naissance d'Iphigénie. L'âge de sept ans est donné p. 55 pour l'enlèvement."
  },
  {
   "v": "480",
@@ -2283,6 +2311,20 @@
  },
  {
   "v": "480",
+  "lemme": "διεκόρησεν (ἐκκορεῖν)",
+  "categorie": "aristophane",
+  "ref": "Ar. Pax 59",
+  "urn": "",
+  "citation": "κατάθου τὸ κόρημα· μὴ ᾽κκόρει τὴν Ἑλλάδα",
+  "traduction": "« Pose ton balai. Ne balaie pas la Grèce. »",
+  "verifie": "scan",
+  "verification": "Wilson I, p. 285, vue 293. Dans l'apparat, ᾽κκόρει RV, κόρει les autres.",
+  "signale_par": "Auteur, apparat de 2023, A0147 au v. 480",
+  "pertinence": 2,
+  "remarque": "Recoupement pour la forme du composé en ἐκ- avec Thesm. 760. Ne donne pas le verbe en δια-."
+ },
+ {
+  "v": "480",
   "lemme": "διεκόρησεν (διαπαρθενεύειν)",
   "categorie": "prose",
   "ref": "Hdt. 4.168.2",
@@ -2303,8 +2345,8 @@
   "urn": "urn:cts:greekLit:tlg9010.tlg001.1st1K-grc1:2.E.520",
   "citation": "Ἔκνυεν: ἔξυεν ἠρέμα. παρὰ τὸ κνᾶν. Ἀριστοφάνης· οὗτος πόθῳ μου ᾽κνυεν ἐλθὼν τὴν θύραν.",
   "traduction": "« ἔκνυεν : grattait doucement ; de κνᾶν »",
-  "verifie": "corpus",
-  "verification": "chercher.py 'NEAR(πόθῳ κνυεν, 3)' (First1KGreek) ; Adler II, p. 224, l. 18-19 (recherche/testimonia.md)",
+  "verifie": "scan",
+  "verification": "Adler II, p. 224, l. 18–19, texte et apparat lus sur l'image le 26/12 (vue 238).",
   "signale_par": "auteur (testimonia, T0213) ; recherche/testimonia.md",
   "pertinence": 3,
   "remarque": "glose identique à la scholie ; apparat d'Adler : πόθῳ] πτόθο F, πτόθῳ V."
@@ -2317,11 +2359,11 @@
   "urn": "",
   "citation": "Ἔκνυεν. ἔξυεν ἠρέμα. παρὰ τὸ κνᾶν. Ἀριστοφάνης· οὗτος πόθῳ μ᾽ ἔκνυεν ἐλθὼν τὴν θύραν.",
   "traduction": "",
-  "verifie": "corpus",
-  "verification": "chercher.py 'NEAR(πόθῳ ἔκνυεν, 3)' : Tittmann I, col. 669-670 (OCR) ; image contrôlée (recherche/testimonia.md)",
+  "verifie": "scan",
+  "verification": "Tittmann I, col. 669, texte et n. 30, vue 450 lue le 26/12.",
   "signale_par": "auteur (testimonia, T0213) ; Fritzsche 1838, p. 175",
   "pertinence": 2,
-  "remarque": "μ᾽ ἔκνυεν pour μου ᾽κνυεν ; le cod. Augustanus de Zonaras a κινῶν pour ἐλθών (Enger)."
+  "remarque": "Le texte porte μ᾽ ἔκνυεν. La n. 30 propose πόθῳ μοῦ ᾽κνυεν et indique κινῶν A pour ἐλθών. La glose manque à K."
  },
  {
   "v": "481",
@@ -2476,7 +2518,7 @@
   "verification": "Stallbaum, Od. II, p. 54 (pagination de Rome 1746 en marge), image lue (archive.org commentariiadhom02eust, feuillet 62)",
   "signale_par": "auteur (testimonia, T0213) ; Fritzsche 1838, p. 174 ; recherche/testimonia.md",
   "pertinence": 2,
-  "remarque": "μοὔκνυεν ἕλκων contre μου ᾽κνυεν ἐλθών de R ; Fritzsche rejette ἕλκων (« fallitur fallitque »). Même page : κναίω ἀντὶ τοῦ διαφθείρω, οὗ χρῆσις καὶ παρὰ τῷ κωμικῷ (cf. Eccl. 957 διακναίσας).",
+  "remarque": "μοὔκνυεν ἕλκων contre μ᾽ οὔκνυεν ἐλθών de R (l. 16) ; Fritzsche rejette ἕλκων (« fallitur fallitque »). Même page : κναίω ἀντὶ τοῦ διαφθείρω, οὗ χρῆσις καὶ παρὰ τῷ κωμικῷ (cf. Eccl. 957 διακναίσας).",
   "controle": "23/12/2026 : Texte exact ; la citation commence plus haut (ἐπικρίνει δέ), vers la l. 3 de la page de Rome. [Stallbaum, Od. II, p. 54 (PDF du Drive p. 60), image lue ; Austin–Olson, testimonia au v. 481 (« Eust. p. 1746. 6 »)]"
  },
  {
@@ -2491,7 +2533,7 @@
   "verification": "p.py Ar. Eccl. 397 399",
   "signale_par": "Austin–Olson 2004 (à propos de κᾆτ᾽, corrigé par eux en κἀγώ)",
   "pertinence": 2,
-  "remarque": "même enchaînement narratif κᾆτ᾽ εὐθέως … κἄπειτα dans un récit vivant ; au v. 482, κᾆτ᾽ … εἶτα est la leçon de R."
+  "remarque": "même enchaînement narratif κᾆτ᾽ εὐθέως … κἄπειτα dans un récit vivant ; au v. 482, le texte établi a κᾆτ᾽ … εἶτα. R porte κᾶτ᾽, l. 17."
  },
  {
   "v": "482",

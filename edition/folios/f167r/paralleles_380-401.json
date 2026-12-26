@@ -2416,7 +2416,7 @@
   "verification": "Adler IV, p. 623, l. 11–15 (image lue : PDF p. 639)",
   "signale_par": "testimonia de l’auteur (Suidas οι 128)",
   "pertinence": 3,
-  "remarque": "οἷς θέα καὶ τραγῳδία pour εἰσὶν θεαταὶ καὶ τραγῳδοί ; μοιχοτρόπους (R μυχο-), οἰνοπίπας (R οἰνοπότιδας) ; suit la note de Symmaque (voir v. 393)"
+  "remarque": "οἷς θέα καὶ τραγῳδία pour εἰσὶν θεαταὶ καὶ τραγῳδοί ; μοιχοτρόπους (R μυχο-), οἰνοπίπας (R οἰνοπότιδας) ; l’explication de Symmaque est discutée dans la suite de la notice. Au v. 392, ἀνδρεραστρίας GM, ἀνδρεαστρίας AV. F omet la citation (Adler, apparat des lignes 12–14)"
  },
  {
   "v": "390–391",
@@ -2712,21 +2712,21 @@
   "verification": "Bethe I, p. 177, l. 1–2 (image lue : PDF p. 201 de l’éd. du Drive)",
   "signale_par": "testimonia de l’auteur (Pollux III 71)",
   "pertinence": 3,
-  "remarque": "Bethe renvoie à Eup. fr. 414 et Ar. fr. 930 Kock, non au v. 392 ; forme en -ρ- comme R (ἀνδρεαστρίας sans esprit ni accent)"
+  "remarque": "Le renvoi à Aristophane est au singulier. Bethe donne ἀνδρεράστριαν, avec ἀνδρεραστίαν A en apparat. R a ἀνδρεαστρίας (f. 167r, l. 13). Le fr. 930 Kock auquel renvoie Bethe est rapporté avec réserve au v. 392 par Kock lui-même (I, p. 596). Poll. III 70 chez Dindorf (I, p. 154, l. 1–2, vue 264), 71 chez Bethe."
  },
  {
   "v": "392",
   "lemme": "ἀνδρεραστρίας",
-  "categorie": "testimonium",
+  "categorie": "lexicographes",
   "ref": "Phryn. PS p. 34, 18 de Borries",
   "urn": "",
-  "citation": "ἀνδρεράστρια γυνή (Aristoph. Thesm. 392): ἡ ἐπιμαινομένη ἀνδράσιν ἢ ἐρῶσα ἄλλου καὶ ἄλλου.",
+  "citation": "ἀνδρεράστρια γυνή· ἡ ἐπιμαινομένη ἀνδράσιν ἢ ἐρῶσα ἄλλου καὶ ἄλλου (ἀνδρεράστρια Bast, ἀνδρεράστια cod. ante corr., ἀνδρεραστεια post corr.)",
   "traduction": "« femme folle d’hommes : celle qui est enragée d’hommes, ou qui aime l’un après l’autre »",
   "verifie": "scan",
-  "verification": "de Borries 1911, p. 34, l. 18–19 (image archive.org phrynichoutouara00phry, n83)",
+  "verification": "de Borries 1911, p. 34, l. 18–19 (image archive.org phrynichoutouara00phry, n83). Bast, ad Gregor. Cor. (1811), p. 260 (gregoriicorinthi00greg, vue 320). Kock III, p. 635 (vue 670).",
   "signale_par": "testimonia de l’auteur (Phrynichus Praep. soph. 34.18)",
   "pertinence": 3,
-  "remarque": "apparat de de Borries : ἀνδρεράστια cod. a pr. m., ἀνδρεραστεια a sec. ; Kock (com. adesp. 1345) y voyait déjà le v. 392"
+  "remarque": "Le renvoi entre parenthèses est de l’éditeur. Bast corrige le mot en alléguant expressément les Thesmophories. Kock (com. adesp. 1345) explique l’adjonction de γυνή."
  },
  {
   "v": "392",
@@ -3234,6 +3234,20 @@
   "signale_par": "recherche dans le corpus (Hésychius)",
   "pertinence": 2,
   "remarque": "l’éd. renvoie à Σ Ar. Eq. 407 (Cratin. fr. 484 K.-A.)"
+ },
+ {
+  "v": "393",
+  "lemme": "τὰς οἰνοπίπας",
+  "categorie": "scholies",
+  "ref": "Σ Ar. Av. 307",
+  "urn": "",
+  "citation": "πιππίζουσι καὶ τρέχουσι· κατὰ μίμησιν τῶν ὀρνέων πεποίηται ἡ λέξις. λέγεται δὲ οὕτως καὶ τὸ ποτίζειν πιπίζειν.",
+  "traduction": "Le mot a été formé à l’imitation des oiseaux. On appelle aussi πιπίζειν le fait de donner à boire.",
+  "verifie": "scan",
+  "verification": "Holwerda, p. 57 (vue 89), texte et apparat. Dübner, p. 218a, 23–25 (vue 256 de la copie du Drive), même verbe en fin de glose.",
+  "signale_par": "testimonia de l’auteur (« scholium Aves 307 »)",
+  "pertinence": 3,
+  "remarque": "Dans la glose, πιπίζειν VM₉M, ποππίζειν Γ, πιππίζειν dans Suid. π 1634. Les deux sens éclairent le débat du scholiaste avec Symmaque dans Σ Thesm. 393. Le composé οἰνοπίπας est absent ici."
  },
  {
   "v": "393",

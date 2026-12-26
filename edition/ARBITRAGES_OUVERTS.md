@@ -13,7 +13,7 @@
 | 282 | περικαλλεῖ | La seule citation ancienne du vers a περικαλλῆ, comme R : Élien Denys α 113 (Photius α 1386), qui l'allègue pour enseigner le duel attique en -ῆ | garder et justifier, ou revenir à R |
 | 288 | εἰ δὲ μή, ἀλλὰ νῦν | une syllabe de trop, sauf synizèse | μἀλλά (Hall–Geldart), ou signaler la synizèse |
 | 289 | Χοιρίλ᾽ ἀνδρός μοι | Χοιρίλην ne s'élide pas | Χοιρίλην ἀνδρὸς τυχεῖν, sans μοι, scande |
-| 291 | καὶ πρὸς θυλάκιον νοῦν | θῡλάκιον : dactyle au 2ᵉ pied, exclu du trimètre. Hésychius a d'autre part πόσθων, dit d'un petit garçon (π 3097), ce que la critique nie | autre conjecture, ou retour à R entre croix |
+| 291 | καὶ πρὸς θυλάκιον νοῦν | θῡλάκιον donne ici un dactyle au 2ᵉ pied, exclu du trimètre. Hésychius π 3097 atteste πόσθων pour un garçon, sans donner Ποσθαλίσκον | [dossier du 26 décembre](../recherche/thesm_291.md) sur la bourse chez Küster et Bothe (1830), πρὸς θυλάκιον καὶ de mars 2020 qui scande mais change la coordination, la restitution de Willems et les croix |
 | 562 | κατώρυξέν ποτε— ἐξόλοιο | hiatus au changement d'interlocuteur | ποτ᾽— (Hall–Geldart) |
 | 772 | γένοιτ᾽ ἄν μοι πλάται | singulier de R avec un sujet pluriel, sans un mot de justification | γένοιντ᾽ (Grynaeus), ou une note |
 | 781 | τουτὶ τορῶ μοχθηρόν | le mètre s'y oppose : το- est bref, et la brève isolée est impossible en anapestes, alors que τὸ ῥῶ donne un parémiaque identique au v. 779 (`donnees/metrique/s11_776-784.md`, § 6.2). En sa faveur : le copiste paraît accentuer τ᾽ὁρῶ, probable (deux lecteurs) | défendre un colon non anapestique, ou revenir à τὸ ῥῶ |

@@ -34,7 +34,7 @@
 - **Nature** : T = texte grec ; A = apparat ou notes critiques ; C = commentaire ; Sch = scholies ;
   Tr = traduction ; I = introduction développée.
 - **Base manuscrite** : R = Ravenne, Classense 429 (seul témoin médiéval des *Thesm.*) ; G = Munich, BSB,
-  Cod. graec. 492 (*Augustanus*, XVᵉ s., copie de R) ; Iunt. = l'*editio princeps* de 1516, imprimée sur R
+  Cod. graec. 492 (*Augustanus*, [copie de R attribuée à Paolo Canal, vers 1505](monacensis_492.md), M dans l'édition) ; Iunt. = l'*editio princeps* de 1516, imprimée sur R
   (Velsen 1871, p. 3–4) ; vulg. = la vulgate imprimée issue de la Juntine. « R (autopsie) » = l'éditeur a
   lui-même collationné R ; « R (d'après X) » = il dépend de la collation publiée par X.
 - **DP** = domaine public (impression antérieure à 1900, ou auteurs et collaborateurs morts depuis plus de
@@ -62,12 +62,12 @@ Les références complètes, URL et justifications sont dans les notices du § 3
 | E04 | 1540 | (Chr. Wechel, impr.) | *Comoediae undecim*, Paris, Chr. Wechel (11 parties, in-4°) | T | vulg. | oui | `ED/1540_Paris_Wechel/bsb10150263_extraits_Thesm.pdf` (extrait) | PDF 5–53 = p. [469]–517 |
 | E05 | 1542 | (Farreus) | *Comoediae undecim*, Venise, Farreus et fratres | T | vulg. (Zanetti) | oui | `ED/1542_Venise_Farreus/bub_gb_Wu5-_TQ_tCoC.pdf` | PDF 97→53 |
 | E06 | 1544 | anonyme (« Grynaeus » des apparats) | *Comoediae undecim*, Francfort, P. Brubach | T | vulg. corrigée | oui | `ED/1544_Francfort_Brubach_Grynaeus/bsb10169310.pdf` | PDF 494–539 = f. 240v–263r |
-| E07 | 1545 | G. Bourdin | *Τὰ τοῦ Αἰγιδίου Βουρδίνου σχόλια εἰς … Θεσμοφοριαζουσῶν κωμῳδίαν*, Paris, J. L. Tiletanus | T [à vérifier], Sch. humanistes | vulg. | oui | Drive (non encore copié) ; scholies réimprimées : `ED/1607_…`, `ED/1823_…` | — |
+| E07 | 1545 | G. Bourdin | *Τὰ τοῦ Αἰγιδίου Βουρδίνου σχόλια εἰς … Θεσμοφοριαζουσῶν κωμῳδίαν*, Paris, J. L. Tiletanus | T, Sch. humanistes | vulg. | oui | [Exemplaire de Gallica](bourdin_1545.md) sur le Drive, `Thesmophories/Bourdin 1540 …bpt6k857402r.pdf` | PDF 15–85 = p. 1–71, vers à partir de la p. 5 |
 | E08 | 1547 | S. Gelenius (attr.) | *Comoediae novem … et duae sine commentariis*, Bâle, Froben | T | vulg. | oui | `ED/1547_Bale_Froben_Gelenius/bub_gb_NVBJxJmhIW8C.pdf` | PDF 546–574 = p. 512–540 |
 | E09 | 1548 | A. Caninius (attr.) | *Comoediae undecim, multis metris corruptis … purgatae*, « Ioan. Gryphius excudebat » [Venise] | T | vulg. | oui | `ED/1548_Lyon_Gryphius/bub_gb_LBXPhhHGIUYC.pdf` | PDF 99→55 = f. 233v–255v |
 | E10 | 1600 | Chr. Raphelengius | *Comoediae undecim*, Leyde, officina Plantiniana | T | vulg. | oui | `ED/1600_Leyde_Raphelengius/bub_gb_WuyoS4JxpT4C.pdf` | PDF 573–618 = p. 524–569 |
-| E11 | 1607 | Aem. Portus, O. Biset | *Comoediae undecim cum scholiis antiquis … novi commentarii*, Genève, Caldoriana societas | T, Tr. lat., Sch. (Biset, Bourdin) | vulg. + corr. de Biset | oui | `ED/1607_Geneve_Portus_Biset/bub_gb_46Rraf1UeBIC.pdf` | PDF 830–910 = p. 760–813 |
-| E12 | 1624 | (notes de J. Scaliger) | *Comoediae undecim, Graece et Latine … cum emendationibus … Iosephi Scaligeri*, Leyde, J. Maire | T, Tr. lat., A | vulg. | oui | Drive (« …Scaliger propre.pdf », non contrôlé) | — |
+| E11 | 1607 | Aem. Portus, O. Biset | *Comoediae undecim cum scholiis antiquis … novi commentarii*, Genève, Caldoriana societas | T, Tr. lat., Sch. (Biset, Bourdin) | vulg. + corr. de Biset | oui | `ED/1607_Geneve_Portus_Biset/bub_gb_46Rraf1UeBIC.pdf` | p. 760–833, deux pages manquent dans les vues 830–910. Copie genevoise complète ci-dessous |
+| E12 | 1624 | (notes de J. Scaliger) | *Comoediae undecim, Graece et Latine … cum emendationibus … Iosephi Scaligeri*, Leyde, J. Maire | T, Tr. lat., A | vulg. | oui | Drive, `Thesmophories/Aristophanis_Comoediae_undecim scaliger.pdf` | PDF 789–864 = p. 750–823, notes PDF 967, 970–971 |
 | E13 | 1670 | (J. Ravestein, impr.) | *Comoediae undecim, Graece et Latine … editio novissima*, Amsterdam | T, Tr. lat. (Divus), A | vulg. | oui | `ED/1670_Amsterdam_Ravestein_t2/bsb11088393.pdf` | PDF 70–143 = p. 750–823 ; notes PDF 248–251 = p. 928–931 |
 | E14 | 1710 | L. Küster | *Comoediae undecim, Graece et Latine, ex codd. mss. emendatae*, Amsterdam, Th. Fritsch | T, Tr. lat., Sch., C | vulg. | oui | `ED/1710_Amsterdam_Kuster/kuster1710_extraits_Thesm.pdf` (extraits) | PDF 44–94 = p. 474–524 ; notes PDF 102–109 = p. 217–224 (2ᵉ pagin.) |
 | E15 | 1760 | St. Bergler, P. Burman II | *Comoediae undecim, Graece et Latine*, Leyde, S. et J. Luchtmans, 2 vol. | T, Tr. lat., C | vulg. | oui | `ED/1760_Leyde_Bergler_Burman_t2/bub_gb_kRH7s1SMeIUC.pdf` | PDF 434–522 = p. [999]–1087 |
@@ -211,15 +211,14 @@ fichier local ; pages des *Thesm.* ; remarques.
 - Réf. : Τὰ τοῦ Αἰγιδίου Βουρδίνου σχόλια εἰς τὴν τῶν τοῦ Ἀριστοφάνους Θεσμοφοριαζουσῶν κωμῳδίαν,
   Parisiis, apud Ioannem Lodoicum Tiletanum, ex adverso Collegii Remensis, 1545, [8]-71-[1] p.
   (sig. α⁴, A–I⁴), in-4° (BnF cb300272063 : Bourdin « auteur du commentaire » et « éditeur scientifique »).
-- Nature : scholies grecques de Bourdin, avec le texte de la pièce si l'on en croit la notice BnF et Prato
-  (« autore egli stesso di un'edizioncina della nostra commedia (1545) », p. XXXIV) [à vérifier sur
-  l'exemplaire] ; lettre-dédicace grecque à François Iᵉʳ, reprise dans l'édition de 1607 (p. 762).
-- DP : oui. URL : Gallica `bpt6k857402r` (https://gallica.bnf.fr/ark:/12148/bpt6k857402r ; inaccessible
-  depuis cette machine : blocage Cloudflare).
-- Fichier : Drive, `Thesmophories/Bourdin 1540 Ta_tou_Aigidiou_Bourdinou_scholia_[…]bpt6k857402r.pdf`
-  (copie de Gallica ; l'année « 1540 » du nom de fichier est fausse : la notice BnF et W. Dindorf,
-  Invernizi t. VIII, 1821, préface p. VI, PDF 12, donnent 1545) ; pas encore copié dans `.sources/drive/fichiers/`. Relais locaux des scholies : édition de
-  1607 (E11) et Invernizi–Dindorf t. XI, 1823, p. 271–333 (§ 4).
+- L'édition comprend le texte grec et les scholies de Bourdin. Voir le [relevé sur l'exemplaire](bourdin_1545.md),
+  la [notice BP16](https://bp16.bnf.fr/ark:/12148/cb439851388/) et [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k857402r).
+  Domaine public. Le titre (PDF 7) et la souscription (PDF 85) donnent 1545.
+- Copie locale du Drive, `Thesmophories/Bourdin 1540 Ta_tou_Aigidiou_Bourdinou_scholia_[...]Aristophane_(0445_-0386__bpt6k857402r.pdf`
+  (90 vues, nom de fichier fautif). Dédicace grecque à François Iᵉʳ, PDF 9–11 (reprise en 1607, p. 762).
+  Errata, PDF 12. Argument et personnages, PDF 15–18. Texte et commentaire, PDF 19–85 = p. 5–71.
+  Pour les réimpressions, voir E11, E14 et Invernizi–Dindorf XI, 1823, p. 271–333 (§ 4).
+  Le lemme transmis sous le nom de Bourdin peut avoir changé en cours de route (v. 488).
 
 **E08. 1547 — « Frobeniana » (Bâle, Froben), attribuée à Sigismundus Gelenius.**
 - Réf. : Ἀριστοφάνους κωμῳδίαι ἐννέα μετὰ σχολίων … καὶ δύο ἄνευ σχολίων. *Aristophanis comoediae novem
@@ -266,9 +265,24 @@ fichier local ; pages des *Thesm.* ; remarques.
 - Nature : T, Tr. lat. (« Sacra Cereris celebrantes »), scholies anciennes, scholies nouvelles de Biset
   (ΒΙΣΕΤΟΣ) et de Bourdin (ΒΟΥΡΔΙΝΟΣ). Base : vulgate, corrigée par Biset.
 - DP : oui. URL : https://books.google.com/books?id=46Rraf1UeBIC ; https://archive.org/details/bub_gb_46Rraf1UeBIC.
-- Fichier : `ED/1607_Geneve_Portus_Biset/bub_gb_46Rraf1UeBIC.pdf` (1023 vues). *Thesm.* : PDF 830–910 =
-  p. 760–813 (p. 760 titre, note « Bisetus », hypothesis, personnages ; p. 762 lettre de Bourdin à
-  François Iᵉʳ ; *Lys.* p. 814 = PDF 911).
+- Les *Thesmophories* vont de la **p. 760 à la p. 833**. P. 760, titre, note « Bisetus »,
+  argument, personnages. P. 762, lettre de Bourdin à François Iᵉʳ. La p. 813 **commence**
+  la parodie de l’*Hélène* dans sa moitié inférieure. La page chiffrée 833, signée
+  Aaaa iij, porte le ΤΕΛΟΣ de la pièce. L'argument de *Lysistrata* commence p. 834.
+- Exemplaire à privilégier, [Bibliothèque de Genève, BGE Cxa 8457 BGE Hc 269](https://doi.org/10.3931/e-rara-60226).
+  Dans `ED/1607_Geneve_Portus_Biset/Genève_1607_BGE_e-rara-60226_Thesm.pdf`, le titre
+  général est en tête, puis les p. 760–833 en continu (vues 2–75, **retrancher 758**).
+  Les vues [855](https://www.e-rara.ch/gep_r/content/zoom/16284081),
+  [875](https://www.e-rara.ch/gep_r/content/zoom/16284101) et
+  [876](https://www.e-rara.ch/gep_r/content/zoom/16284102) en ligne permettent
+  de contrôler la fin. Pour reproduire l'extrait, donner à `outils/iiif_vers_pdf.py`
+  le [manifeste](https://www.e-rara.ch/i3f/v20/16283226/manifest), le chemin de
+  sortie et `--pages 7,802-875`. Voir les [lemmes des deux commentateurs](thesm_471_502.md).
+- L'autre copie, `ED/1607_Geneve_Portus_Biset/bub_gb_46Rraf1UeBIC.pdf` (1023 vues),
+  a une suite défectueuse. PDF 830–883 donne les p. 760–813. Les vues 884–892
+  répètent les p. 804–811 et 813. Puis PDF 893–898 donne les p. 814–819,
+  PDF 899–909 les p. 821–831, PDF 910–911 les p. 833–834. Les p. **820 et 832**
+  manquent. Les consulter à Genève (PDF 62 et 74).
 
 **E12. 1624 — Leyde, Jean Maire (notes de Joseph Scaliger).**
 - Réf. : Κωμῳδίαι ιαʹ. *Aristophanis Comoediae undecim, Graece et Latine, cum indice paroemiarum
@@ -280,9 +294,11 @@ fichier local ; pages des *Thesm.* ; remarques.
   édition (BnF, Rés. Yb. 740 ; Austin 1987, p. 65–66), aux p. 756–816 pour les *Thesm.* d'après Prato
   (p. LXXI) [à vérifier].
 - DP : oui. URL : aucune numérisation trouvée (IA, BSB) ; copie numérique sur le Drive.
-- Fichier : Drive, `Thesmophories/Aristophanis_Comoediae_Undecim Scaliger propre.pdf` (42,9 Mo ; édition
-  de 1624 ou de 1670 [à vérifier]) ; non encore copié localement. Les notes de Scaliger sont réimprimées en
-  1670 (E13).
+- Copie locale du Drive, `Thesmophories/Aristophanis_Comoediae_undecim scaliger.pdf` (983 vues).
+  Titre, PDF 8, Leyde, Maire, 1624. *Thesm.*, p. 750–823 = PDF 789–864. Le décalage change
+  en cours de route (p. 752 = PDF 791, p. 778 = PDF 819). Le grec finit PDF 863.
+  Les notes de la pièce occupent les p. 928–931, PDF 967 à gauche, 970 et 971. On les retrouve
+  en 1670 (E13). L'attribution de chaque note se vérifie séparément, voir [v. 393](bourdin_1545.md).
 
 **E13. 1670 — Amsterdam, Johannes Ravestein (« editio novissima »).**
 - Réf. : *Aristophanis comoediae undecim, Graece et Latine, ut et fragmenta earum quae amissae sunt …
@@ -297,6 +313,9 @@ fichier local ; pages des *Thesm.* ; remarques.
   p. 824 = PDF 144) ; « Notae in Aristophanem … potissimum duobus exemplaribus manu Josephi Scaligeri
   emendatis » p. 917 (PDF 237), section « In Cerealia celebrantes » p. 928–931 (PDF 248–251 ; sigles
   *Scal.*, *Bis.*, *F. C.*, *Ven.*, *Vet.*) ; notes de Faber sur l'*Assemblée* p. 982 sqq.
+- Autre exemplaire dans la copie locale du Drive, `Thesmophories/Aristophanis_Comoediae_Undecim Scaliger propre.pdf`
+  (1 183 vues). Frontispice, PDF 6. Adresse de Ravestein au titre, PDF 8. L'imprimeur mentionne
+  l'édition de 1624 dans son avis, PDF 10. *Thesm.*, p. 750–823 = PDF 781–854, p. 929 = PDF 960.
 
 ### 3.2. Le XVIIIᵉ siècle (1710–1794)
 
@@ -1184,17 +1203,17 @@ Particularités :
   Fritzsche 1838 et Blaydes 1880 en exemplaires BSB (`bsb10232639`, `bsb11413137`), Velsen 1883 (`bsb11536315`),
   doublons possibles de meilleure qualité. Complétés le 28 oct. 2026 : Brunck 1810 t. I (E18), Brunck 1823 t. I
   (E18b), Tauchnitz 1814 t. III (E19, extrait), *Poetae scenici* 1830 (E25), Weise 1842 t. II (E29b).
-- Introuvables en ligne : Leyde 1624 (copie sur le Drive, à contrôler : 1624 ou 1670 ?) ; Bourdin 1545
-  (Gallica `bpt6k857402r`, bloqué par Cloudflare depuis cette machine ; copie sur le Drive) ; Velsen 1878 ;
+- Introuvables en ligne au dernier relevé : Velsen 1878 ;
   Bergk 1852 (fascicule des *Thesm.* ; seul le t. I de 1852 est numérisé : IA `B-001-001-664`) et 1891 ; Holden
   1848 ; Dindorf, Leipzig, Weidmann, 1830, t. II (le texte est celui des *Poetae scenici* de 1830, E25, local).
 - Sous droits (à consulter en bibliothèque ou via le Drive) : Coulon 1928, Cantarella 1956, Paduano 1983,
   Gannon 1988, Sommerstein 1994, Henderson 2000, Prato 2001, Marzullo 2003, Austin–Olson 2004,
   Mastromarco–Totaro 2006, Wilson 2007, Saetta Cottone 2016, Di Virgilio 2025.
-- Copies du Drive attendues du chantier « Drive » (non encore dans `.sources/drive/fichiers/`) :
-  Austin–Olson, Sommerstein, Prato, CUF IV (Coulon), Mastromarco–Totaro, Willems t. I–III, Küster (PDF
-  complet), Fritzsche (« propre »), Leyde 1624 (« Scaliger propre »), Bourdin, Le Paulmier, Brunck (deux
-  fichiers), Rogers (trois fichiers), Hall–Geldart t. II.
+- Complément du 26 décembre. Le dossier local `.sources/drive/fichiers/Grec/Aristophane/Thesmophories/`
+  contient aujourd'hui les PDF d'Austin–Olson, Sommerstein, Prato, CUF IV (Coulon), Küster, Fritzsche,
+  Leyde 1624, Amsterdam 1670, Bourdin, Le Paulmier, Brunck et Rogers. Voir E07, E12 et E13 pour les
+  exemplaires identifiés sur leurs titres. Les trois tomes de Willems se trouvent dans le dossier
+  voisin `Willems/`. La seule présence d'un fichier ne garantit ni son intégrité ni son identification.
 
 **Erreurs relevées et corrigées** (par rapport aux versions de travail antérieures et aux métadonnées) :
 Enger 1844 n'a **pas** collationné R (il dépend de Bekker ; préface de *Lys.*, p. X–XI) ; le « Grynaeus »
@@ -1209,8 +1228,7 @@ le t. IV la version latine.
 
 **Points à vérifier.** Mode de collation de R par Coulon (préface du t. I de la CUF, 1923), Cantarella,
 Gannon, Sommerstein, Austin–Olson (Introduction, § VII « The Manuscript Tradition », p. lxxxix–xcviii, absente de
-l'extrait local) ; contenu exact de l'édition de Bourdin (texte complet ou seulement lemmes) ; pages des *Thesm.*
-dans l'édition de 1624 (et identité de la « Batava minor » d'Enger : `conjectures_sources.md` § 6) ; date de la
+l'extrait local) ; identité de la « Batava minor » d'Enger (`conjectures_sources.md` § 6) ; date de la
 première édition stéréotype de Weise (avant 1840) ; contenu des traductions de Fleury (1862) et de Zévort (1889) ;
 notice de la traduction de Voss (1821) ; tome des *Thesm.* chez Hickie (1853 ; numérisations DLI d'archive.org
 sans OCR) et Way (1927–1934) ; traducteurs des *Thesm.* dans la Bantam de M. Hadas (1962), chez Losada (2012) et

@@ -270,7 +270,10 @@ sont déjà téléchargés par d'autres chantiers.
 - **Gordziejew 1937** — W. Gordziejew, « De prologo *Thesmophoriazusarum* », *Eos* 38 (1937), p. 296-324.
   *Vers* : 1-294. *Accès* : — [AO] [P]
 - **Moreau 1938** — J. Moreau, « Note sur le vers 1174 des *Thesmophories* d'Aristophane », *AC* 7 (1938),
-  p. 227-231. *Vers* : 1174. *Accès* : libre (Persée), DOI 10.3406/antiq.1938.3169. [méta]
+  p. 227-231. Rapproche Pollux de Σ 1175, attribue la scholie à Didyme,
+  conjecture κᾆτα δ᾽ ὄκλασον p. 230 et discute δίελθε p. 230–231, n. 5.
+  [Vers 1174–1175](thesm_1174_1175.md). [Persée](https://www.persee.fr/doc/antiq_0770-2817_1938_num_7_2_3169),
+  DOI 10.3406/antiq.1938.3169. [lu]
 - **Grégoire 1938** — H. Grégoire, « De l'utilité du grec moderne », *Byzantion* 13 (1938), p. 396-399 :
   ἐκ τῶν ἀμφίων au v. 910 (d'après Storey 2006, qui regrette qu'AO ne l'aient pas discutée). *Vers* : 910.
   *Accès* : — [P] [CR] [à vérifier : Crossref ne connaît, de Grégoire en 1938, que « Utilité et charme du grec

@@ -494,14 +494,14 @@
     "lemme": "κἀνακάλπασον",
     "categorie": "testimonium",
     "ref": "Phot. α 1514",
-    "urn": "drive:Grec/Lexiques/Photius/I A-D avec couv ROC gimagereader.pdf#pdf239",
+    "urn": "drive:Grec/Lexiques/Photius/I A-D avec couv.pdf#pdf239",
     "citation": "ἀνακαλπάζει· τινὲς μὲν ὡς οὐ δόκιμον ἐφυλάξαντο τὴν φωνήν, Αἰσχύλος δὲ ἐχρήσατο Μυσοῖς ὡς δόκιμον· λέγει γάρ «εἶδον καλπάζοντας ἐν αἰχμαῖς». ὁμοίως Σοφοκλῆς καὶ Ἀριστοφάνης καὶ Πλάτων καὶ ἕτεροι.",
     "traduction": "Ἀνακαλπάζει : certains ont évité ce mot comme non reçu, mais Eschyle l’a employé dans ses Mysiens comme reçu ; il dit en effet : « je les vis trotter parmi les lances ». De même Sophocle, Aristophane, Platon et d’autres.",
     "verifie": "scan",
     "verification": "Photius (Theodoridis I), α 1514 (PDF p. 239)",
     "signale_par": "critique de l’auteur ; Austin–Olson 2004 ; Prato 2001",
     "pertinence": 3,
-    "remarque": ""
+    "remarque": "Lemme composé. La citation des Mysiens contient le simple. Aristophane est nommé sans citation, le renvoi aux Thesm. est de Theodoridis."
   },
   {
     "v": "1174",
@@ -595,8 +595,8 @@
     "urn": "drive:hsch:II#pdf524",
     "citation": "καλπάζει· ὀξυποδεῖ. σακκάζει",
     "traduction": "Καλπάζει : il presse le pas ; il trotte.",
-    "verifie": "corpus",
-    "verification": "Hésychius (Latte II), κ 519",
+    "verifie": "scan",
+    "verification": "Latte II, p. 512, vue 524, texte et apparat (καλπάγει ὀξυπόδης H), renvoi à Jérémie 8, 6 v.l. Lu le 26/12.",
     "signale_par": "index_hesychius ; critique de l’auteur",
     "pertinence": 3,
     "remarque": ""
@@ -609,8 +609,8 @@
     "urn": "drive:hsch:II#pdf524",
     "citation": "κάλπης· ἵππος βαδιστής. καὶ εἶδος δρόμου",
     "traduction": "Κάλπης : cheval trotteur ; et une sorte de course.",
-    "verifie": "corpus",
-    "verification": "Hésychius (Latte II), κ 521",
+    "verifie": "scan",
+    "verification": "Latte II, p. 512, vue 524, texte et apparat (κάλπις H). Lu le 26/12.",
     "signale_par": "index_hesychius",
     "pertinence": 2,
     "remarque": ""
@@ -637,8 +637,8 @@
     "urn": "drive:hsch:III#pdf334",
     "citation": "σκαλ[α]πάζειν· ῥεμβωδῶς βαδίζειν",
     "traduction": "Σκαλπάζειν : marcher en tournoyant.",
-    "verifie": "corpus",
-    "verification": "Hésychius (Hansen III), σ 822",
+    "verifie": "scan",
+    "verification": "Hansen III, p. 300, vue 334, texte et apparat (σκαλαβάζειν H). Lu le 26/12.",
     "signale_par": "index_hesychius ; critique de l’auteur",
     "pertinence": 2,
     "remarque": ""
@@ -651,8 +651,8 @@
     "urn": "urn:cts:greekLit:tlg9010.tlg001.1st1K-grc1:3.Κ.263",
     "citation": "Καλπάζειν· τὸ ἁβρῶς βαδίζειν.",
     "traduction": "Καλπάζειν : marcher mollement.",
-    "verifie": "corpus",
-    "verification": "tlg9010.tlg001:3.Κ.263",
+    "verifie": "scan",
+    "verification": "Adler III, p. 23, l. 1, vue 19. Pas d'attribution à Aristophane. Lu le 26/12.",
     "signale_par": "critique de l’auteur ; Austin–Olson 2004",
     "pertinence": 3,
     "remarque": "Même glose que Σ Ar. Thesm. 1174 ; cf. la variante ἄκρως dans Zonar. col. 1171."
@@ -678,12 +678,12 @@
     "ref": "Zonar. col. 1171",
     "urn": "drive:Grec/Lexiques/Zonarae lexicon ed. Tittmann/2.pdf#pdf57",
     "citation": "Καλπάζειν· τὸ ἄκρως βαδίζειν.",
-    "traduction": "Καλπάζειν : marcher sur la pointe des pieds.",
+    "traduction": "Marcher sur la pointe des pieds (interprétation de l’auteur).",
     "verifie": "scan",
     "verification": "Zonaras (Tittmann II), col. 1171 (PDF p. 57)",
     "signale_par": "critique de l’auteur",
     "pertinence": 3,
-    "remarque": "Offre ἄκρως au lieu d’ἁβρῶς (Σ Ar. Thesm. 1174 et Suid. κ 263)."
+    "remarque": "La n. 39 de Tittmann compare le ἁβρῶς de la Souda. Cf. Phavorinus, Venise 1712 p. 400 et 1801 p. 359, col. 2, τὸ ἄκρως καὶ ἁβρῶς βαδίζειν."
   },
   {
     "v": "1174",
@@ -802,14 +802,14 @@
     "lemme": "Περσικόν",
     "categorie": "testimonium",
     "ref": "Poll. 4.100",
-    "urn": "drive:Grec/Lexiques/Pollux/Libres I - V  Bethe Pollucis Onomasticon ROC hellinike gimagereader.pdf#pdf254",
+    "urn": "drive:Grec/Lexiques/Pollux/Libres I - V  Bethe Pollucis Onomasticon.pdf#pdf254",
     "citation": "καὶ ὄκλασμα· οὕτω γὰρ ἐν Θεσμοφοριαζούσαις ὀνομάζεται τὸ ὄρχημα τὸ Περσικὸν καὶ σύντονον. τὴν δ᾽ αὐτὴν καὶ ὑγρὰν ὠνόμαζον.",
     "traduction": "Et l’oklasma : c’est ainsi en effet que dans les Thesmophories est nommée la danse persique et vive ; on l’appelait aussi danse souple.",
     "verifie": "scan",
-    "verification": "Pollux (Bethe I), p. 230 (PDF p. 254)",
+    "verification": "Bethe I, p. 230, l. 7–9, vue 254 et Pal. gr. 375, f. 115r, l. 3–5 (Heidelberg, vue 243).",
     "signale_par": "commentaire de l’auteur ; Austin–Olson 2004 ; Prato 2001",
     "pertinence": 3,
-    "remarque": "Pollux confond le texte d’Aristophane avec sa scholie (Σ Ar. Thesm. 1175b)."
+    "remarque": "Le nom de la danse se trouve dans la scholie (κλασμα R). À la l. 12 de Bethe, ἁβρά τις ὄρχησις se rapporte au βαυκισμός."
   },
   {
     "v": "1175",

@@ -153,17 +153,20 @@
   furent pas imprimées. Enger : « editio Caninii » (v. 3) ; apparat de l'auteur : « Canini » (vv. 620, 1101).
 
 ### Gilles Bourdin (Aegidius Burdinus) — scholies grecques (Paris, 1545)
-- *Τὰ τοῦ Αἰγιδίου Βουρδίνου σχόλια εἰς … Θεσμοφοριαζουσῶν κωμῳδίαν*, Paris, J. L. Tiletanus, 1545 (date
-  donnée par Dindorf, Invernizi t. VIII, 1821, préface p. VI ; la copie du Drive, tirée de Gallica
-  bpt6k857402r, est étiquetée « 1540 » : [à vérifier]).
+- *Τὰ τοῦ Αἰγιδίου Βουρδίνου σχόλια εἰς … Θεσμοφοριαζουσῶν κωμῳδίαν*, Paris, J. L. Tiletanus, 1545.
+  Le [titre et la souscription](bourdin_1545.md) confirment la date. La copie de Gallica
+  `bpt6k857402r` conservée dans le dossier local du Drive est étiquetée « 1540 ».
 - Relais locaux : scholies signées ΒΟΥΡΔΙΝΟΣ dans l'édition de Genève 1607 (`ED/1607_Geneve_Portus_Biset/bub_gb_46Rraf1UeBIC.pdf`,
-  PDF 830-910 = p. 760-813) ; réimpression par Dindorf, Invernizi t. XI, 1823, p. 271-333
+  PDF 830–910, p. 760–833 sans les p. 820 et 832, suppléées dans l'[exemplaire de Genève](bibliographie_editions.md)) ; réimpression par Dindorf, Invernizi t. XI, 1823, p. 271-333
   (`ED/1823_Leipzig_Invernizi_t11_scholies_Biset/comoediae11aris.pdf`, PDF 283-345).
-  Apparat de l'auteur : vv. 312-313 (λιτόμεθα).
+- Dans l'apparat de l'auteur, vv. 312–313 (λιτόμεθα). À la p. 25, Bourdin a
+  **λιτόμεθα en lemme**, δεχόμεσθα et λιτόμεσθα dans les vers. Pour les leçons concurrentes
+  à l'intérieur d'une même page aux vv. 53, 295, 392–393 et pour l'augment introduit dans une
+  réimpression de la glose du v. 488, voir le [relevé de 1545](bourdin_1545.md).
 
 ### Odet Biset (Odoardus Bisetus, XVIᵉ s.)
 - (a) *Nova scholia* grecs sur *Lys.* et *Thesm.*, publiés à titre posthume dans l'édition de Genève
-  (Aurelia Allobrogum), 1607 : même fichier, p. 760-813 (scholies signées ΒΙΣΕΤΟΣ) ; réimprimés par Dindorf,
+  (Aurelia Allobrogum), 1607 : même fichier, p. 760–833 (notes sous le nom de Biset, voir les [v. 480–482](thesm_471_502.md)) ; réimprimés par Dindorf,
   Invernizi t. XI, 1823, p. 198-270 (PDF 210-282).
 - (b) Corrections **inédites** dans son exemplaire interfolié de la Frobeniana (Bâle 1547), Cambridge
   University Library, Adv. a. 2. 1, vers 1570 : « numerous unpublished emendations (especially on *Thesm.*
@@ -183,8 +186,10 @@
 ### Joseph Juste Scaliger (1540-1609)
 - Notes tirées de deux exemplaires annotés par Scaliger, imprimées d'abord dans l'édition de Leyde,
   J. Maire, 1624 (*Comoediae undecim, Graece et Latine … cum emendationibus virorum doctorum praecipue
-  Iosephi Scaligeri* ; notice B3Kat BV014163411, « [12] Bl., 935, 56 S. » ; copie sur le Drive :
-  « Aristophanis_Comoediae_Undecim Scaliger propre.pdf », non encore contrôlée).
+  Iosephi Scaligeri* ; notice B3Kat BV014163411, « [12] Bl., 935, 56 S. » ; copie locale
+  `Aristophanis_Comoediae_undecim scaliger.pdf`, titre PDF 8, notes des *Thesm.* PDF 967, 970–971).
+  Le fichier voisin `Aristophanis_Comoediae_Undecim Scaliger propre.pdf` est de 1670.
+  [Localisation et exemplaires](bibliographie_editions.md), E12–E13.
 - Relais local : réimpression dans l'édition d'Amsterdam, Ravestein, 1670, t. II : « Notae in Aristophanem
   … potissimum duobus exemplaribus manu Josephi Scaligeri emendatis », p. 917 (PDF 237) ; section
   « In Cerealia celebrantes » p. 928-931 (PDF 248-251), sigles *Scal.*, *Bis.*, *F. C.*, *Ven.*, *Vet.*
@@ -365,6 +370,9 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
   colonnes par page, PDF n = col. 2n−13 et 2n−12) ; Prato 2001, p. LXXI : col. 672-693.
 - Compte rendu d'Enger 1844 : *ZfAW* 1845, col. 905-920 = *Opuscula* VIII, Leipzig, 1877, p. 288-308
   (`ED/1877_Hermann_Opuscula_VIII/opuscula07hermuoft.pdf`, PDF 740-760 ; copie sur le Drive).
+  [V. 1174](thesm_1174_1175.md), p. 307 (vue 759, autre scan vue 20).
+  Hermann rapporte la glose au second impératif. Il connaît les deux adverbes
+  et leur réunion chez Phavorinus. Voir aussi la mise en scène qu'il propose.
 - Compte rendu de G. M. Thomas, *Commentatio de Aristophanis Avibus* (Munich, 1844), dont l'appendice
   propose des corrections aux *Thesm.* : *Opuscula* VIII, p. 248 sqq. (*Thesm.* p. 252 sqq. ; PDF 700-704) ;
   autre remarque sur le v. 285, p. 270 (PDF 722).
@@ -628,7 +636,7 @@ Les listes « Enger : vv. … » et « Velsen : vv. … » viennent du premier d
 | M. Manfredi | *Boll. Class.* n. s. 4 (1983), p. 137 | — |
 | B. Marzullo | « Aristophanea (II) », *Miscellanea critica* I, Leipzig, 1964, p. 129-138 ; *MCr* 10-12 (1975-1977), p. 141-142 (vv. 499-501) ; 13-14 (1978-1979), p. 219 sqq. ; 15-17 (1980-1982), p. 219-221 (v. 242) ; 19-20 (1984-1985), p. 93-97 (vv. 277-294) ; 29 (1994), p. 181-183 (vv. 241 sq.) ; et l'édition de 2003 (E51) | — |
 | S. Medaglia | *Boll. Class.* n. s. 3 (1982), p. 154-164 ; 4 (1983), p. 137 (v. 242) ; s. 3, 17 (1996), p. 96-100 | — |
-| J. Moreau | « Note sur le vers 1174 des *Thesmophories* », *AC* 7 (1938), p. 227-231 | — |
+| J. Moreau | [« Note sur le vers 1174 des *Thesmophories* »](https://www.persee.fr/doc/antiq_0770-2817_1938_num_7_2_3169), *AC* 7 (1938), p. 227-231 | [κᾆτα δ᾽ ὄκλασον, p. 230](thesm_1174_1175.md), lu sur les pages |
 | D. Sansone | « Aristophanes, *Thesmophoriazusae* 148 », *CQ* n. s. 37 (1987), p. 224-227 | Drive (`thesmophories 148.pdf`) |
 | J. Taillardat | « πόσθαλίσκος et ποσθαλίσκος (Ar. *Thesm.* 291) », *RPh* 35 (1961), p. 249-250 ; *REG* 101 (1988), p. XVI-XIX (vv. 247, 289, 721-725) ; avec A. Blanc, « Aristophane, *Thesmophories*, v. 366 », *RPh* 60 (1986), p. 183-186 | Drive (actes de l'Association, *REG* 85, 1972 : vv. 123-127) |
 | O. Thomsen | « Some Notes on the *Thesmophoriazusae* 947-1000 », *C&M* 9 (1973), p. 27-46 ; « Drei Emendationen zu den Thesmophoriazusen des Aristophanes : 369, 1019, 1051 », *C&M* 39 (1988), p. 15-18 | — |
@@ -712,7 +720,7 @@ indication de source. Détail ligne à ligne : `edition/donnees/conjectures_refe
 « III » de Seager chez Enger est un numéro, non un tome ; Halbertsma (v. 314) vient de Meineke 1860, non des *Adversaria* de 1896 ;
 Helwig (v. 305) est identifié par Meineke 1865 ; le recueil de Kappeyne est celui de Nimègue, 1850 ; Barrett n'est pas identifiable
 à W. S. Barrett sur les données locales. Restent sans source : Anonymus Romanus, Barrett, Holford-Strevens, Naber, Preller, Starkie,
-Sykutris, « editor ignotus », « vir doctus ». Les [à vérifier] des §§ 2-5 n'ont pas été repris (sauf Coulon) : date de Bourdin,
+Sykutris, « editor ignotus », « vir doctus ». La date de Bourdin a été contrôlée depuis (26 décembre). Restent à vérifier au sein des §§ 2–5
 Ritoók, Dawes « p. 263 », Reiske 1754, Toup, Ruhnken, « Supplementum » de Brunck, Voss p. 115, Herwerden 1903, Brambach, ainsi que le
 tableau des philologues du XVIIIᵉ s.
 

@@ -56,6 +56,20 @@
   "remarque": "Citation directe des vv. 1066–1068 avec la glose de Σ Ar. Thesm. 1066."
  },
  {
+  "v": "1066–1068",
+  "lemme": "ὡς μακρὸν ἵππευμα διώκεις / ἀστεροειδέα νῶτα διφρεύουσ᾽ / αἰθέρος",
+  "categorie": "testimonium",
+  "ref": "Zonar. col. 1117",
+  "urn": "drive:Grec/Lexiques/Zonarae lexicon ed. Tittmann/2.pdf#pdf30",
+  "citation": "Ἵππευμα. πορείαν. Ἀριστοφάνης· ὡς μακρὸν ἵππευμα διώκεις ἀστεροειδέα νῶτα διφρεύουσ᾽ αἰθέρος.",
+  "traduction": "Ἵππευμα : trajet. Aristophane : « quelle longue course tu poursuis en guidant ton char sur les dos étoilés de l’éther ».",
+  "verifie": "scan",
+  "verification": "Tittmann II, col. 1117, n. 66, vue 30 lue le 26/12.",
+  "signale_par": "auteur (testimonia, T0058)",
+  "pertinence": 3,
+  "remarque": "Même interprétation et même étendue que dans la Souda, ι 531. Tittmann renvoie au v. 1075 dans son édition."
+ },
+ {
   "v": "1067–1068",
   "lemme": "ἀστεροειδέα νῶτα διφρεύουσ᾽ / αἰθέρος ἱερᾶς",
   "categorie": "testimonium",
@@ -63,11 +77,39 @@
   "urn": "urn:cts:greekLit:tlg9010.tlg001.1st1K-grc1:2.Aι.122",
   "citation": "Αἰθὴρ θηλυκῶς Ὅμηρος· αἰθέρος ἐκ δίης. … καὶ αὖθις· ἀστεροειδέα νῶτα διφρεύουσ᾽ αἰθέρος ἱερᾶς.",
   "traduction": "Αἰθήρ au féminin chez Homère … et ailleurs : « guidant ton char sur les dos étoilés de l’éther sacré ».",
-  "verifie": "corpus",
-  "verification": "tlg9010.tlg001:2.Aι.122",
+  "verifie": "scan",
+  "verification": "Adler II, p. 165, l. 15–16, vue 179 lue le 26/12. Dans les sources, Eur. fr. 114, 3–4 ex sch. Ar. Th. 1065.",
   "signale_par": "testimonia",
   "pertinence": 3,
   "remarque": "Témoin direct du féminin αἰθέρος ἱερᾶς (coquille γῶτα dans la transcription 1st1K pour νῶτα)."
+ },
+ {
+  "v": "1067–1068",
+  "lemme": "ἀστεροειδέα νῶτα διφρεύουσ᾽ / αἰθέρος ἱερᾶς",
+  "categorie": "testimonium",
+  "ref": "Zonar. col. 67",
+  "urn": "drive:Grec/Lexiques/Zonarae lexicon ed. Tittmann/1.pdf#pdf149",
+  "citation": "ἀστροειδέα νῶτα διφρεύουσ᾽ αἰθέρος ἱερᾶς.",
+  "traduction": "guidant ton char sur les dos étoilés de l’éther sacré",
+  "verifie": "scan",
+  "verification": "Tittmann I, col. 67, Αἰθήρ, n. 14, vue 149 lue le 26/12.",
+  "signale_par": "auteur (testimonia, T0060)",
+  "pertinence": 3,
+  "remarque": "Les deux entrées diffèrent. On ne trouve ἀστρο- que dans celle de la col. 67."
+ },
+ {
+  "v": "1067–1068",
+  "lemme": "ἀστεροειδέα νῶτα διφρεύουσ᾽ / αἰθέρος ἱερᾶς",
+  "categorie": "testimonium",
+  "ref": "Zonar. col. 78",
+  "urn": "drive:Grec/Lexiques/Zonarae lexicon ed. Tittmann/1.pdf#pdf154",
+  "citation": "ἀστεροειδέα νῶτα διφρεύουσ᾽ αἰθέρος ἱερᾶς.",
+  "traduction": "guidant ton char sur les dos étoilés de l’éther sacré",
+  "verifie": "scan",
+  "verification": "Tittmann I, col. 78, Αἰθήρ, n. 77, vue 154 lue le 26/12.",
+  "signale_par": "auteur (testimonia, T0060)",
+  "pertinence": 3,
+  "remarque": "Les deux entrées diffèrent. On ne trouve ἀστρο- que dans celle de la col. 67."
  },
  {
   "v": "1065–1067",

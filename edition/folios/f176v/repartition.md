@@ -56,6 +56,20 @@ commentaire de la pièce : `commentaire.tex` (`\comm`). Rien n'est supprimé. Co
 
 ## Passages signalés
 
+### Contrôles du 26 décembre
+
+Le [dossier 1174–1175](../../../recherche/thesm_1174_1175.md) répond aux points
+soulevés ci-dessous. Sur la planche, R f. 176v, l. 6 a -κολπ-. La scholie
+est tachée au début, mais la lecture αβρῶσ est assurée. Le texte en haut
+de Rutherford est **p. 507**. Sa transcription en bas court des p. 506 à 507.
+L'adresse de la Souda a bien été rectifiée en κ 263 dans les fichiers de
+l'édition. La recension d'Hermann, *Opuscula* VIII, p. 307, précise
+l'interprétation scénique. Moreau propose κᾆτα δ᾽ ὄκλασον p. 230. Photius
+α 1514, Zonaras col. 1171, Hsch. κ 519 et 521, σ 822 sont contrôlés sur
+les pages. Sur 1175 Bethe imprime τὴν δ᾽, et ἁβρά τις ὄρχησις se rapporte
+au βαυκισμός. Pour le renvoi au chant XX ci-dessous, le texte du commentaire
+a déjà XXII, 80.
+
 ### Par article
 
 - 1174 (`critique.tex`) : le lemme reproduit la leçon de R (κἀνακ**ό**λπασον) ; le texte établi imprime κἀνακ**ά**λπασον (Hermann). Laissé tel quel ; à harmoniser. Leçon de R et texte de la scholie (σ[η][ * * * ] τοῦτο. ση[μαίνει] δὲ τὸ ἁβρῶς βαδίζειν) **à vérifier sur l'image** : Rutherford, *Scholia Aristophanica* II, p. 506 (OCR du corpus local), lit sans lacune « σημειωτέον τοῦτο· σημαίνει δὲ τὸ ἁβρῶς βαδίζειν » et donne pour lemme ἀνακάλπασον.

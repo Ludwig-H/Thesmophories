@@ -43,13 +43,27 @@
 
 ### 2.4 Scholies à d'autres auteurs qui citent la pièce
 
-Relevé fait pour `recherche/testimonia.md` (texte lu, référence vérifiée sauf mention contraire) : Σ *Ach.* 79 (vv. 53-57, citation abrégée avec ἁψῖδας ; scholie absente de R, Dübner p. 5) ; Σ *Ach.* 1201 (vv. 131-132, glose μανδαλωτόν) ; Σ *Vesp.* 1158 (v. 142, pièce nommée) ; Σ *Vesp.* 175 (v. 928, proverbe) ; Σ *Eq.* 435 dans l'Aldine (v. 566, interpolée de la Souda selon Dübner) ; Σ *Plut.* 453 (vv. 696-697, pièce nommée) ; Σ *Il.* 1, 135-137 (vv. 536-537, Dindorf et Maass) ; Σ Eur. *Hec.* 225 (v. 870, ἡμέρας pour ἐλπίδος, d'après Grégoire de Corinthe) ; Σ Lucien, *Alex.* 4 (v. 861, Φρυνώνδας, pièce nommée ; non relevée par l'auteur). Non vérifiées : Σ Platon (*Gorg.* 457b, *Hipp. min.* 365d, *Théag.* 127c, *Hipparque* 229d ; vv. 390-391 et 447-449 ; éd. Greene 1938, archive.org `scholia-platonica-1838_1838`), Σ Hésiode, *Op.* 227-229 (v. 300), Σ *Av.* 307 et 1295 (vv. 393 et 168).
+Relevé fait pour `recherche/testimonia.md` (texte lu, référence vérifiée sauf mention contraire) : Σ *Ach.* 79 (vv. 53-57, citation abrégée avec ἁψῖδας ; scholie absente de R, Dübner p. 5) ; Σ *Ach.* 1201 (vv. 131-132, glose μανδαλωτόν) ; Σ *Vesp.* 1158 (v. 142, pièce nommée) ; Σ *Vesp.* 175 (v. 928, proverbe) ; Σ *Eq.* 435 dans l'Aldine (v. 566, interpolée de la Souda selon Dübner) ; Σ *Plut.* 453 (vv. 696-697, pièce nommée) ; Σ *Il.* 1, 135-137 (vv. 536-537, Dindorf et Maass) ; Σ Eur. *Hec.* 225 (v. 870, ἡμέρας pour ἐλπίδος, d'après Grégoire de Corinthe) ; Σ Lucien, *Alex.* 4 (v. 861, Φρυνώνδας, pièce nommée ; non relevée par l'auteur). Non vérifiées : Σ Platon (*Gorg.* 457b, *Hipp. min.* 365d, *Théag.* 127c, *Hipparque* 229d ; vv. 390-391 et 447-449 ; éd. Greene 1938, archive.org `scholia-platonica-1838_1838`), Σ Hésiode, *Op.* 227-229 (v. 300).
+
+Deux renvois des *Oiseaux* contrôlés le 26 décembre dans Holwerda et Dübner.
+
+- Au v. 168, Σ *Av.* 1295a.α, Holwerda p. 190, donne le titre de la pièce et
+  signale la laideur de Philoclès. Le καί porte sur αἰσχρός dans le texte de
+  Holwerda, sur ἐν Θεσμοφοριαζούσαις dans RV et chez Dübner, p. 238, col. droite,
+  l. 24–26. La rédaction β n'a plus le titre. L'apparat de Holwerda renvoie à 168.
+- Au v. 393, Σ *Av.* 307, Holwerda p. 57, explique à la fois l'imitation du
+  cri des oiseaux et l'emploi de πιπίζειν au sens de ποτίζειν. La scholie
+  n'a pas le composé οἰνοπίπας. La comparer à la discussion de Symmaque
+  en marge de R et à la Souda π 1634. Dans Dübner, p. 218, col. gauche,
+  l. 23–25, prendre la vue 256 de `Scholia_GraecaAristopnanem_Duebner.pdf`
+  du Drive. L'exemplaire `scholiagraecain00unkngoog` passe directement
+  de la p. 217 à la p. 220 et répète les p. 220–221 (vues 284–288).
 
 ## 3. Éditions
 
 | Année | Éditeur | Ouvrage | Nature | Copie locale |
 |---|---|---|---|---|
-| 1545 | G. Bourdin (*Aegidius Burdinus*) | Τὰ τοῦ Αἰγιδίου Βουρδίνου σχόλια εἰς τὴν … Θεσμοφοριαζουσῶν κωμῳδίαν, Paris (J. L. Tiletanus) | scholies grecques **humanistes** (commentaire de Bourdin, non antique) | Drive de l'auteur (« Bourdin 1540 », Gallica bpt6k857402r, non encore téléchargé) ; réimpression dans Portus 1607 et Invernizi t. XI (PDF 283-345) |
+| 1545 | G. Bourdin (*Aegidius Burdinus*) | Τὰ τοῦ Αἰγιδίου Βουρδίνου σχόλια εἰς τὴν … Θεσμοφοριαζουσῶν κωμῳδίαν, Paris (J. L. Tiletanus) | scholies grecques **humanistes** (commentaire de Bourdin, non antique) | [Copie locale de Gallica](bourdin_1545.md), PDF 19–85 pour le texte et les scholies, réimprimées dans Portus 1607, Küster 1710 et Invernizi XI (PDF 283–345) |
 | 1607 | Aem. Portus, avec les scholies d'O. Biset | *Comoediae undecim*, Genève | « scholia » de Biset (sur toutes les pièces, tirés surtout de la Souda et d'Eustathe) et de Bourdin | `1607_Geneve_Portus_Biset/` |
 | 1710 | L. Kuster | *Comoediae undecim … cum scholiis antiquis*, Amsterdam | scholies de la *Lysistrata* « ex cod. Vossiano nunc primum » ; pour les *Thesm.*, Biset et Bourdin (jugement de Kuster sur Bourdin : « nil nisi tritum et vulgare ») | `1710_Amsterdam_Kuster/` (extraits) |
 | 1822-1826 | W. Dindorf | *Scholia Graeca in Aristophanis comoedias* = Invernizi–Beck–Dindorf t. X-XII, Leipzig | Aldine corrigée ; *Lys.* d'après Kuster ; Biset et Bourdin d'après l'édition de 1607 (Rutherford I, p. XIV, n.) | `1823_Leipzig_Invernizi_t11_scholies_Biset/` |
@@ -81,7 +95,7 @@ Remarques :
 | Martin 1882 | archive.org `lesscoliesdumanu00martuoft` | index (« Martin 1882 ») ; PDF et OCR dans `.sources/drive/ravennas/` |
 | Holzinger 1882 ; 1883 | archive.org `wienerstudien04unkngoog` ; `berdieparepigra00holzgoog` | PDF + texte dans `.sources/web/etudes/holzinger/` |
 | Bekker 1829, Thiersch 1832, Fritzsche 1838, Dindorf 1838, Enger 1844, Invernizi t. XI, Portus 1607, Kuster 1710 | archive.org, Google Books, BSB (voir `recherche/bibliographie_editions.md`) | `.sources/web/editions/` |
-| Bourdin 1545 | Gallica, bpt6k857402r (accès automatisé bloqué par Cloudflare) | Drive de l'auteur (téléchargement en cours) |
+| Bourdin 1545 | [Gallica, bpt6k857402r](https://gallica.bnf.fr/ark:/12148/bpt6k857402r) | Copie locale, `.sources/drive/fichiers/Grec/Aristophane/Thesmophories/Bourdin 1540 …bpt6k857402r.pdf` |
 | Regtuit 2007 | aucun | — |
 | R (images) | serveur IIIF de la Classense | `dossier_ravennas_thesmophories/` |
 
@@ -109,7 +123,7 @@ Les scholies ne gardent donc pas un seul cas de variante, comme le disait la ver
 | 141 | γρ. | σύ τ' αὐτός | τίς δ' αὐτός | tous |
 | 162 | ἐν ἐνίοις… τὰ παλαιότερα ἀντίγραφα | Ἀχαιός ; Ἀλκαῖος dû à Aristophane de Byzance | κ' ἀλκαῖος | tous |
 | 346 | γρ. ἔν τισιν ; ἐὰν μὲν ἄνευ τοῦ ι… | ἑταίρα, à côté de ἑταίρᾳ | ἑταῖρα | Enger, auteur |
-| 393 | τὰ πλεῖστα… ἔχει | οἰνοπίπους (et οἰνοπίπας) | οἰνοπότιδας | Wilson, Enger, auteur |
+| 393 | τὰ πλεῖστα… ἔχει | οἰνοπίπους (cf. οἰνοπίπης dans la scholie précédente, οἰνοπίπας dans la Souda) | οἰνοπότιδας | [photo, deux scholies et Souda](thesm_392_393.md) |
 | 567 | sans formule | ποκάδας, puis πλοκάδας implicite | ποκάδας | Wilson, auteur |
 | 838 | ἐὰν δέ… | ὑστάτην | ὑστέραν (corr. ex ὕστερον) | Wilson, Enger, auteur |
 | 917 | τὸ χ παράκειται… Καλλίστρατος | τῇ λαμπάδι / τῇ δᾳδί (texte lacunaire) | τῇ λαμπάδι | Enger |
@@ -167,7 +181,7 @@ Trois lieux : ὀλολύζει (après le v. 129, R ὀλολύζεις γέρ�
 Faits le 01/11/2026 : Holzinger 1882 et 1883 lus ; confrontation des lemmes, variantes et paraphrases avec Dübner, Rutherford II, Martin, R et les quatre apparats (`edition/donnees/scholies_temoins.tsv`).
 
 1. Obtenir Regtuit 2007 (ISBN, numérotation des scholies, prolégomènes ; intitulé établi d'après *BMCR* et Zenon) : c'est l'édition à citer. Le relevé devra être repris sur son texte et recevoir sa numérotation.
-2. Bourdin : contrôler la date (1545, d'après Kuster et Dindorf ; le fichier du Drive porte « 1540 ») sur la page de titre de l'exemplaire Gallica.
+2. **Fait le 26 décembre.** L'[exemplaire de Bourdin](bourdin_1545.md) porte 1545 au titre et à la souscription. La comparaison des lemmes et du texte montre les limites des réimpressions.
 3. Dupuy (Puteanus) : identifier l'exemplaire annoté de l'édition de Froben (BnF) et relever ses scholies aux *Thesm.*
 4. Mu2 (Monacensis gr. 492) : présence et nature des scholies.
 5. Enger 1844 : nature des scholies ajoutées (Souda ?).

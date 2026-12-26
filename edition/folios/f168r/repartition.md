@@ -184,7 +184,10 @@ pas repris, et je ne l'ai pas réintroduit.
   alors que `texte.tex` porte ἀπὸ τείχους ; l'article ne discute pas le texte ; lemme laissé tel
   quel. Pour l'apparat : Enger (1844 : « Bentleius et Reiskius »), Velsen (1883) et Coulon (1928)
   donnent ἀπὸ τείχους à Bentley (Coulon : « 494 et 495 σκόροδα διαμασώμεθα et ὀσφρόμενος et
-  τείχους Bentley : … τοῦ τείχους R »), l'apparat de l'auteur à Biset [à vérifier]. Citation de
+  τείχους Bentley : … τοῦ τείχους R »), l'apparat de l'auteur à Biset. Contrôle du
+  26/12 dans [le dossier du feuillet](../../../recherche/thesm_471_502.md). L'article
+  figure dans le vers de Genève, p. 792. Il manque en tête de la note de Biset, p. 793.
+  Austin 1987, p. 79, reconnaît à Biset la priorité sur Bentley. Citation de
   Thucydide (VIII 69, 1) conforme au texte de Perseus (Jones–Powell), crochets compris (« ἦσαν
   [δ᾽] Ἀθηναῖοι ») ; le rapprochement remonte à Voss (Enger 1844 : « Apte citat Vossius
   Thucydidem VIII. 69 »). La traduction française n'est pas attribuée (ce n'est pas celle de
