@@ -757,8 +757,10 @@ f175v	4	1085	nota	nota	Rrec			σκ	σὶ κακόν· σὶ κακόν·
 f175v	4	1085	nota	nota	Rrec			ηχ	σὶ κακόν· σὶ κακόν·
 f175v	5	1086	nota	nota	Rrec			σκ	πωτετο πωνη· πωτετο πωνή
 f175v	5	1086	del	del_grattage	R?			grattage	πωτετο πωνη· πωτετο πωνή
+f175v	5	1086	subst	accent_suppression	R?			ῶ→ω (grattage/ligne)	πωτετο πωνη· πωτετο πωνή
 f175v	5	1086	nota	nota	Rrec			ηχ	πωτετο πωνη· πωτετο πωνή
 f175v	5	1086	del	del_grattage	R?			grattage	πωτετο πωνη· πωτετο πωνή
+f175v	5	1086	subst	accent_suppression	R?			ῶ→ω (grattage/ligne)	πωτετο πωνη· πωτετο πωνή
 f175v	6	1087	nota	nota	Rrec			σκ	σὺ λαλεῖ σ· σὺ λαλεῖσ·
 f175v	6	1087	nota	nota	Rrec			ηχ	σὺ λαλεῖ σ· σὺ λαλεῖσ·
 f175v	7	1088	nota	nota	Rrec			σκ	κλαύσαι μι· κλαύσαιμι·
@@ -773,11 +775,12 @@ f175v	11	1092	nota	nota	Rrec			σκ	πο ῦ σθ᾽ ἡ μιαρά· καὶ δ
 f175v	11	1092	del	del_biffure	Rrec			biffure	πο ῦ σθ᾽ ἡ μιαρά· καὶ δὴ φεύγει·
 f175v	12	1093,1094	del	del_biffure	Rrec			biffure	ποῖ ποῖ φεύγεισ οὐ κ᾽αἰρήσεισ·
 f175v	13	1095	del	del_biffure	Rrec			biffure	ἔτι γὰρ γρύζεισ
-f175v	14		nota	nota	Rrec			ηχ	ἔτι γὰρ γρύζεισ;
+f175v	14		nota	nota	Rrec			ηχ	ἔτι γὰρ γρύζεισ·
 f175v	15	1096	nota	nota	Rrec			σκ	λάβετῆι μι αρά· λάβετῆ μιαρά·
 f175v	15	1096	nota	nota	Rrec			ηχ	λάβετῆι μι αρά· λάβετῆ μιαρά·
 f175v	16	1097	subst	accent_aigu_vers_grave	Rrec			ί→ὶ (surcharge/ligne)	λαλο καὶ καταρατο γύναικο·
-f175v	17	1098	nota	nota	R2	Rrec		εὐριπ ὡσπερσεύσ	ὦ θεοὶ τίν᾽ εἰσγῆν βαρ βάρων ἀφίγμεθα
+f175v	17	1098	nota	nota	R2	Rrec		εὐριπ ὡσπερσεύσ	ὦ θεοὶ τίν᾽ ἐσγῆν βαρ βάρων ἀφίγμεθα
+f175v	17	1098	subst	accent_suppression	R?			ά→α (grattage/ligne)	ὦ θεοὶ τίν᾽ ἐσγῆν βαρ βάρων ἀφίγμεθα
 f175v	20	1101,1102,1103	signe	signe_renvoi	R?			—+:—	περσεὺσπρὸσ ἄργοσ ναυτολῶντὸ γοργόνοσ·  κάρα κομίζων·  τί λέγι τη γοργόνοσ πέριτὸ γραμματέο σὺ τη κεφαλη· τὴν γοργόνοσ·
 f175v	20	1101,1102,1103	add	add_mg-inf	R2			+: κάρα κομίζ· σκυθ τί λέγι τη γοργόνοσ πέριτὸ γραμματέο σὺ τη κεφαλη· τὴν γοργόνοσ·	περσεὺσπρὸσ ἄργοσ ναυτολῶντὸ γοργόνοσ·  κάρα κομίζων·  τί λέγι τη γοργόνοσ πέριτὸ γραμματέο σὺ τη κεφαλη· τὴν γοργόνοσ·
 f175v	20	1101,1102,1103	signe	signe_renvoi	R?			+:	περσεὺσπρὸσ ἄργοσ ναυτολῶντὸ γοργόνοσ·  κάρα κομίζων·  τί λέγι τη γοργόνοσ πέριτὸ γραμματέο σὺ τη κεφαλη· τὴν γοργόνοσ·
@@ -790,16 +793,19 @@ f175v	24	1107	nota	nota	R2	Rrec		κηδ ὡσανδρομεδ	ὦ ξένεκατ
 f175v	24	1107	signe	signe_autre	Rrec			√	ὦ ξένεκατοί κτει ρόν με· τὴνπαναθλίαν·
 f175v	25	1108	nota	nota	R2	Rrec		σκυθ	λῦ σον μεδεσμῶν: οὐ κι μὶ λαλῆ σσὺ·
 f175v	25	1108	signe	signe_autre	Rrec			ʌ	λῦ σον μεδεσμῶν: οὐ κι μὶ λαλῆ σσὺ·
+f175v	26	1109	signe	signe_autre	R?			¯	καταρατο τολμᾶισ· ἀπο τανουμένη λαλᾶσ·
 f175v	27	1110	nota	nota	R2			ευριπ	ὦ παρ θέν᾽· οἰ κτεί ρω σεκρεμαμένην ὁ ρῶν
 f175v	28	1111	nota	nota	Rrec			σκ	ο ὐπαρ τέν ἐστὶν ἀλλὰἁμαρ τωλὴ γέρων
 f175v	29	1112	nota	nota	Rrec			εὐ	καὶ κλεπτο καὶ πανοῦργο: ληρεῖ σ ὦ σκύθα
 f175v	31	1114	del	del_grattage	R?			grattage	σκέψαι τὸ σκυτο μῆ τι· μι κτὸν παίνεται·
-f175v	32	1115	del	del_grattage	R?			grattage	φ ερε· δεῦρο· δεῦρό μοι τὴνχεῖρ᾽· ἵνἅψωμαι κόρησ·
-f175v	33	1116	del	del_grattage	R?			grattage	φέρ ε· σκύθἀνθρώποισι γὰρ νο σήματα·
-f175v	33	1116	subst	accent_suppression	R?			ἄ→ἀ (biffure/ligne)	φέρ ε· σκύθἀνθρώποισι γὰρ νο σήματα·
-f175v	33	1116	add	add_dessus	R?			σι	φέρ ε· σκύθἀνθρώποισι γὰρ νο σήματα·
-f175v	35	1118	nota	nota	Rrec			σκ	ταύτησ ἔρ ωσ εἴ λη φεν οὐζηλῶσί σε·
-f175v	38	1121	nota	nota	Rrec			εὐ	τί δ᾽οὐ κἐᾶσ λύσαντά μ᾽ αὐτὴν ὦ σκύθα·
+f175v	32	1115	del	del_grattage	R?			grattage	φ ερε· δεῦρο· δεῦρό μοι τὴνχεῖρ᾽· ἵν᾽αψωμαι κόρησ·
+f175v	33	1116	del	del_grattage	R?			grattage	φέρ ε· σκύθ᾽ανθρώποισι γὰρ νο σήματα·
+f175v	33	1116	subst	accent_suppression	R?			ά→α (biffure/ligne)	φέρ ε· σκύθ᾽ανθρώποισι γὰρ νο σήματα·
+f175v	33	1116	add	add_dessus	R?			σι	φέρ ε· σκύθ᾽ανθρώποισι γὰρ νο σήματα·
+f175v	35	1118	nota	nota	Rrec			σκϋ	ταύτησ ἔρ ωσ εἴ λη φεν οὐζηλῶσί σε·
+f175v	38	1121	nota	nota	Rrec			εὐ	τί δ᾽οὐ κ᾽εᾶσ λύσαντά μ᾽ αὐτὴν ὦ σκύθα·
+f175v	39	1122	subst	lettre_ou_mot	R?			θ→τ (grattage/ligne)	πεσεῖν· ἔστ᾽ευνὴν καὶ γαμήλιον λέχοσ·
+f175v	40	1123	subst	lettre_ou_mot	R?			θ→τ (grattage/ligne)	εἰ σπό δρ ἐπιτυμεῖσ τῆ γεροντο πυγισο
 f175v	42	1125	nota	nota	Rrec			σκ	μὰδί᾽· ἀλλὰλύσω δέμασ: μαστιγῶ σ᾽ ἀρα
 f175v	42	1125	nota	nota	Rrec			εὐρ	μὰδί᾽· ἀλλὰλύσω δέμασ: μαστιγῶ σ᾽ ἀρα
 f175v	42	1125	signe	signe_insertion	Rrec			^	μὰδί᾽· ἀλλὰλύσω δέμασ: μαστιγῶ σ᾽ ἀρα
@@ -807,7 +813,8 @@ f175v	42	1125	signe	signe_insertion	Rrec			ʌ	μὰδί᾽· ἀλλὰλύσω 
 f175v	42	1125	nota	nota	Rrec			σκ	μὰδί᾽· ἀλλὰλύσω δέμασ: μαστιγῶ σ᾽ ἀρα
 f175v	43	1126	nota	nota	Rrec			εὐ	καὶ μὴνπο ήσω τοῦτο τὸ κεπαλῆσ ἄρα
 f175v	43	1126	add	add_ligne	R?			τὸ	καὶ μὴνπο ήσω τοῦτο τὸ κεπαλῆσ ἄρα
-f175v	43	1126	del	del_grattage	R?			grattage	καὶ μὴνπο ήσω τοῦτο τὸ κεπαλῆσ ἄρα
+f175v	43	1126	subst	lettre_ou_mot	R?			α→ε (surcharge/ligne)	καὶ μὴνπο ήσω τοῦτο τὸ κεπαλῆσ ἄρα
+f175v	43	1126	del	del_grattage	R?			ὶ	καὶ μὴνπο ήσω τοῦτο τὸ κεπαλῆσ ἄρα
 f176r	1	1127	nota	nota	Rrec			σκ	τὸ ξι πομακαιραν· αποκεκόψοιτουτοΐ·
 f176r	1	1127	subst	accent_suppression	R?			έ→ε (grattage/ligne)	τὸ ξι πομακαιραν· αποκεκόψοιτουτοΐ·
 f176r	1	1127	subst	diacritique_autre	R?			ο→ό (surcharge/ligne)	τὸ ξι πομακαιραν· αποκεκόψοιτουτοΐ·
@@ -837,61 +844,64 @@ f176r	40	1165	nota	nota	Rrec			εὐ	ὁδ᾽εστὶν οὖντῆι σανί
 f176r	41	1166	signe	signe_repere	Rrec		mine	— 3	ἢν οὖν κο μίσωμαι·τοῦτον οὐδὲν μήποτε
 f176r	43	1168	subst	accent_circonflexe	R?			ᾶ→ά (surcharge/ligne)	ἃνῦν ὑποικουρεῖτε· τοῖ σιν ἀνδράσιν
 f176v	2	1170	nota	nota	Rrec			χρ	τὰ μὲν παρ ἡμῶν ἴσθί σο ι πεπεισμένα·
-f176v	4	1172	nota	nota	Rrec			εὐ	ἐμὸν ἔρ γόν εστιν· καὶ σὸ ν ὦ λάφιον ἅσοι
-f176v	4	1172	del	del_biffure	R?			γ	ἐμὸν ἔρ γόν εστιν· καὶ σὸ ν ὦ λάφιον ἅσοι
-f176v	4	1172	subst	accent_suppression	R?			ὶ→ι (grattage/ligne)	ἐμὸν ἔρ γόν εστιν· καὶ σὸ ν ὦ λάφιον ἅσοι
+f176v	4	1172	nota	nota	Rrec			εὐ	ἐμὸν ἔρ γόν ἐστιν· καὶ σὸ ν ὦ λάφιον ἅσοι
+f176v	4	1172	del	del_biffure	R?			γ	ἐμὸν ἔρ γόν ἐστιν· καὶ σὸ ν ὦ λάφιον ἅσοι
+f176v	4	1172	subst	accent_suppression	R?			ὶ→ι (grattage/ligne)	ἐμὸν ἔρ γόν ἐστιν· καὶ σὸ ν ὦ λάφιον ἅσοι
 f176v	5	1173	add	add_dessus	R2			ζ	καθ᾽ὁ δὸν ἔφραζον· ταῦταμεμνῆσθαι ποεῖν·
-f176v	8	1176	nota	nota	R2			σκυθ	τί τὸ βόμβο τοῦτο· κωμο τισ ἀνεγείρι μοι·
-f176v	8	1176	signe	signe_signal	R?			√	τί τὸ βόμβο τοῦτο· κωμο τισ ἀνεγείρι μοι·
+f176v	8	1176	nota	nota	R2			σκυθ	τί τὸ βόμβο τοῦτο· κωμο τίσ ἀνεγείρι μοι·
+f176v	8	1176	signe	signe_signal	R?			√	τί τὸ βόμβο τοῦτο· κωμο τίσ ἀνεγείρι μοι·
 f176v	9	1177	nota	nota	R2			ευριπωσ γραυσ	ἡ παῖσ ἔμελλεπρο μελετᾶν ὦ τοξότα·
-f176v	11	1179	nota	nota	Rrec			σκ·	ὀρκῆσι· καὶ μελετῆσι οὐ κωλύσἐγώ·
-f176v	11	1179	subst	lettre_ou_mot	R?			χ→κ (grattage/ligne)	ὀρκῆσι· καὶ μελετῆσι οὐ κωλύσἐγώ·
-f176v	11	1179	signe	signe_insertion	Rrec			/	ὀρκῆσι· καὶ μελετῆσι οὐ κωλύσἐγώ·
+f176v	11	1179	nota	nota	Rrec			σκ·	ὀρκῆσι· καὶ μελετῆσι οὐ κωλύσ᾽ἐγώ·
+f176v	11	1179	subst	lettre_ou_mot	R?			χ→κ (grattage/ligne)	ὀρκῆσι· καὶ μελετῆσι οὐ κωλύσ᾽ἐγώ·
+f176v	11	1179	signe	signe_insertion	Rrec			^	ὀρκῆσι· καὶ μελετῆσι οὐ κωλύσ᾽ἐγώ·
 f176v	12	1180	del	del_grattage	R?			μ	ὡσ ἐλαπρὸσ ὥ σπερ ψυλλο κατὰτὸ κώδιο·
 f176v	12	1180	subst	diacritique_autre	R?			α→ὰ (surcharge/ligne)	ὡσ ἐλαπρὸσ ὥ σπερ ψυλλο κατὰτὸ κώδιο·
 f176v	12	1180	subst	diacritique_autre	R?			ο→ὸ (surcharge/ligne)	ὡσ ἐλαπρὸσ ὥ σπερ ψυλλο κατὰτὸ κώδιο·
 f176v	13	1181	nota	nota	R2			ευριπ ὡσγραῦσ	φέρ εθο ι μάτιον ἄνω θεν ὦ τέκνοντὸ δί
-f176v	15	1183	add	add_mg-g	R1c			τὼ	τὼπό δεπροτεινον ἵν᾽ ὑπολύσω·ναί κι ναί
-f176v	15	1183	nota	nota	Rrec			σκϋ	τὼπό δεπροτεινον ἵν᾽ ὑπολύσω·ναί κι ναί
-f176v	15	1183	del	del_grattage	R?			grattage	τὼπό δεπροτεινον ἵν᾽ ὑπολύσω·ναί κι ναί
+f176v	14	1182	subst	diacritique_autre	R?			ι→ὶ (surcharge/ligne)	καθιζομένη δ᾽ἐπὶ τοῖ σ γόνασι τοῦ σκύθου
+f176v	15	1183	add	add_mg-g	R1c			τὼ	τὼπό δεπρότεινον ἵν᾽ ὑπολύσω·ναί κι ναί
+f176v	15	1183	nota	nota	Rrec			σκϋ	τὼπό δεπρότεινον ἵν᾽ ὑπολύσω·ναί κι ναί
+f176v	15	1183	del	del_grattage	R?			grattage	τὼπό δεπρότεινον ἵν᾽ ὑπολύσω·ναί κι ναί
 f176v	16	1184	del	del_biffure	Rrec			biffure	κάτησο· κάτησο· ναί κι· ναὶ τυγάτριον·
 f176v	17	1185	subst	lettre_ou_mot	R?			π→τ (grattage/ligne)	ὀί μ᾽ὡ στεριπὸ τὸ τιτ᾽τὶ᾽ ὥσπερ γογγύληι·
 f176v	18	1186	nota	nota	Rrec			εὐ	αὔλει σὺθᾶττον: ἔτι δέδοικασ τὸν σκύθην·
-f176v	19	1187	nota	nota	Rrec			σκ	καλό γετο πυγή κλαυσῖ γ᾽ἂν μή ᾽νδον μένηισ·
-f176v	19	1187	signe	signe_insertion	Rrec			^	καλό γετο πυγή κλαυσῖ γ᾽ἂν μή ᾽νδον μένηισ·
-f176v	19	1187	nota	nota	Rrec			γϋ	καλό γετο πυγή κλαυσῖ γ᾽ἂν μή ᾽νδον μένηισ·
-f176v	19	1187	del	del_exponctuation	R?			ε	καλό γετο πυγή κλαυσῖ γ᾽ἂν μή ᾽νδον μένηισ·
+f176v	19	1187	nota	nota	Rrec			σκ	καλό γετο πυγή· κλαυσῖ γ᾽ἄν μή ᾽νδον μένηισ·
+f176v	19	1187	subst	accent_grave_vers_aigu	R?			ὸ→ό (grattage/ligne)	καλό γετο πυγή· κλαυσῖ γ᾽ἄν μή ᾽νδον μένηισ·
+f176v	19	1187	signe	signe_insertion	Rrec			^	καλό γετο πυγή· κλαυσῖ γ᾽ἄν μή ᾽νδον μένηισ·
+f176v	19	1187	nota	nota	Rrec			γϋ	καλό γετο πυγή· κλαυσῖ γ᾽ἄν μή ᾽νδον μένηισ·
+f176v	19	1187	del	del_exponctuation	R?			ε	καλό γετο πυγή· κλαυσῖ γ᾽ἄν μή ᾽νδον μένηισ·
 f176v	21	1188	nota	nota	Rrec			σκ	εἰ εν καλή το σκῆ μαπερὶ τὸ ποστίον·
 f176v	21	1188	del	del_grattage	R?			σ	εἰ εν καλή το σκῆ μαπερὶ τὸ ποστίον·
-f176v	22	1189	nota	nota	Rrec			γϋ	καλῶσ ἔχει· λαβὲθοι μάτιον ὥραστιν νῶιν
-f176v	23	1190	nota	nota	Rrec			σκ	ἤ δη βαδίζειν: τί οὐκἐπι λήσει πρῶτάμε;
-f176v	24	1191	nota	nota	Rrec			εὐ	πάνυγεφίλησον αὐτόν:  ὂ· παπαπα· παῖ·
-f176v	24	1191	del	del_surcharge	Rrec			ο ο	πάνυγεφίλησον αὐτόν:  ὂ· παπαπα· παῖ·
-f176v	24	1191	nota	nota	Rrec			σκ	πάνυγεφίλησον αὐτόν:  ὂ· παπαπα· παῖ·
-f176v	24	1191	signe	signe_repere	Rrec		mine	— 4	πάνυγεφίλησον αὐτόν:  ὂ· παπαπα· παῖ·
-f176v	26	1193	del	del_grattage	R?			grattage	τί ου κατεύδει παρ᾽ ἐμέ,: χαῖ ρετοξότα·
-f176v	26	1193	add	add_ligne	Rrec			,	τί ου κατεύδει παρ᾽ ἐμέ,: χαῖ ρετοξότα·
-f176v	26	1193	nota	nota	Rrec			γϋ	τί ου κατεύδει παρ᾽ ἐμέ,: χαῖ ρετοξότα·
+f176v	22	1189	nota	nota	Rrec			γϋ	καλῶσ ἔχει· λαβὲθοι μάτιον ὥρα᾽στιν νῶιν
+f176v	23	1190	nota	nota	Rrec			σκ	ἤ δη βαδίζειν: τί οὐκἐπι λήσει πρῶτάμε·,
+f176v	23	1190	add	add_ligne	Rrec			,	ἤ δη βαδίζειν: τί οὐκἐπι λήσει πρῶτάμε·,
+f176v	24	1191	nota	nota	Rrec			εὐ	πάνυγεφίλησον αὐτόν: · παπαπα· παῖ·
+f176v	24	1191	del	del_surcharge	Rrec			ο ο ο	πάνυγεφίλησον αὐτόν: · παπαπα· παῖ·
+f176v	24	1191	nota	nota	Rrec			σκϋ	πάνυγεφίλησον αὐτόν: · παπαπα· παῖ·
+f176v	24	1191	signe	signe_repere	Rrec		mine	— 4	πάνυγεφίλησον αὐτόν: · παπαπα· παῖ·
+f176v	26	1193	del	del_grattage	R?			grattage	τί οὐ κατεύδει παρ᾽ ἐμέ: χαῖ ρετοξότα·
+f176v	26	1193	nota	nota	Rrec			γϋ	τί οὐ κατεύδει παρ᾽ ἐμέ: χαῖ ρετοξότα·
 f176v	27	1194	del	del_biffure	Rrec			biffure	ο ὐγὰρ γένοιτ᾽ἂντοῦτο:ν αὶ γράδιον
 f176v	27	1194	nota	nota	Rrec			σκ	ο ὐγὰρ γένοιτ᾽ἂντοῦτο:ν αὶ γράδιον
 f176v	28	1195	del	del_biffure	Rrec			biffure	ἐμοὶ  κάρι σοσ οὐτοῦτο: δώ σεισ οὖν δραχμήν·
 f176v	28	1195	del	del_grattage	R?			grattage	ἐμοὶ  κάρι σοσ οὐτοῦτο: δώ σεισ οὖν δραχμήν·
-f176v	29	1196	nota	nota	Rrec			σκ·	ναὶ ναὶ κι δῶσι· τἀργύρι οντοίνυν φέρε·
-f176v	29	1196	nota	nota	Rrec			γϋ	ναὶ ναὶ κι δῶσι· τἀργύρι οντοίνυν φέρε·
+f176v	29	1196	nota	nota	Rrec			σκ·	ναὶ ναὶ κι δῶσι: τἀργύρι οντοίνυν φέρε·
+f176v	29	1196	nota	nota	Rrec			γϋ	ναὶ ναὶ κι δῶσι: τἀργύρι οντοίνυν φέρε·
 f176v	30	1197	nota	nota	Rrec			σκ	ἀλλ᾽οὐ κέκ᾽ὠδὲν ἀλλὰτὸ συμβήνην λάβε·
 f176v	31	1198	nota	nota	Rrec			γϋ	ἔπειτακομίζεισ αυτοῖσ: ἀκουλούτι τέκνον·
-f176v	31	1198	subst	lettre_ou_mot	R?			ω→ο (grattage/ligne)	ἔπειτακομίζεισ αυτοῖσ: ἀκουλούτι τέκνον·
+f176v	31	1198	subst	lettre_ou_mot	R?			α→ο (grattage/ligne)	ἔπειτακομίζεισ αυτοῖσ: ἀκουλούτι τέκνον·
 f176v	31	1198	nota	nota	Rrec			σκ	ἔπειτακομίζεισ αυτοῖσ: ἀκουλούτι τέκνον·
 f176v	33	1200	del	del_grattage	R?			grattage	ὄ νο μαδεσοι τί εστιν: ἀρτεμισία·
 f176v	33	1200	nota	nota	Rrec			γϋ	ὄ νο μαδεσοι τί εστιν: ἀρτεμισία·
 f176v	34	1201	nota	nota	Rrec			σκ	μεμνῆσι τοίνυντοὔνομ᾽ἀρτομουξία·
-f176v	35	1202	nota	nota	Rrec			εὐ	ἑρ μῆ δόλιε· ταυτὶ μὲν ἔτι καλωσποεῖσ·
-f176v	35	1202	subst	lettre_ou_mot	Rrec			→ό (surcharge/ligne)	ἑρ μῆ δόλιε· ταυτὶ μὲν ἔτι καλωσποεῖσ·
-f176v	37	1204	del	del_biffure	Rrec			biffure	ἐγὼ δὲλύσω τόνδε· σὺ δὅπωσ ἀνδρι κῶσ·
+f176v	35	1202	nota	nota	Rrec			εὐ	ἑρ μῆ δόλιε· ταυτὶ μὲν ἔτι καλῶσποεῖσ·
+f176v	35	1202	subst	lettre_ou_mot	Rrec			ω→ό (surcharge/ligne)	ἑρ μῆ δόλιε· ταυτὶ μὲν ἔτι καλῶσποεῖσ·
+f176v	37	1204	del	del_biffure	Rrec			biffure	ἐγὼ δὲλύσω τόνδε· σὺ δ᾽ὅπωσ ἀνδρι κῶσ·
+f176v	39	1206	subst	diacritique_autre	R?			η→ὴ (surcharge/ligne)	ὡ στὴν γυναῖ κακαὶ τὰπαιδι᾽ οἴ καδε·
 f176v	40	1207	nota	nota	R2	Rrec		κηδ	ἐμοὶ μελήσει ταῦτάγ᾽ἦν ἅπαξ λυθῶ·
-f176v	41	1208	nota	nota	R2			ευριπ	λέλυσο σὸν ἔρ γον: φεῦγε πρὶντὸντοξότην
-f176v	41	1208	del	del_surcharge	R?			ν	λέλυσο σὸν ἔρ γον: φεῦγε πρὶντὸντοξότην
-f176v	42	1209	nota	nota	Rrec			κηδ	ἥ κοντακαταλαβει ν: ἐγὼ δὴ τοῦτο δρῶ
+f176v	41	1208	nota	nota	R2			ευριπ	λέλυσο σὸν ἔρ γον· φεῦγε πρὶντὸντοξότην
+f176v	41	1208	del	del_surcharge	R?			ν	λέλυσο σὸν ἔρ γον· φεῦγε πρὶντὸντοξότην
+f176v	42	1209	nota	nota	Rrec			κηδ	ἥ κοντακαταλαβεῖ ν: ἐγὼ δὴ τοῦτο δρῶ
 f176v	43	1210	nota	nota	R2			σκυθ	ὦ γράιδι᾽ ὡσκαρί εντό σοι τὸ τυγάτριον·
 f176v	43	1210	subst	lettre_ou_mot	R?			θ→τ (grattage/ligne)	ὦ γράιδι᾽ ὡσκαρί εντό σοι τὸ τυγάτριον·
 f177r	2	1212	subst	lettre_ou_mot	R?			θ→τ (grattage/ligne)	οἴ μ᾽ὡσ ἀπόλωλο᾽· ποῦτὸ γέροντ᾽ἐντευτενί·

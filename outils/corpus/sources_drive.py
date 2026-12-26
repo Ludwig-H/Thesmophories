@@ -61,6 +61,20 @@ REGLES = [
     (r"OCR local/Aristophane_Thesmophories_v\.366", None, ""),  # doublon de Blanc-Taillardat 1986
     (r"OCR local/Boissonade 1826", "editions", "Boissonade 1826 (OCR)"),
     (r"OCR local/Tragicorum Graecorum Fragmenta, Volume 5", "fragments", "TrGF 5 (Kannicht, OCR)"),
+    (r"OCR local/Prato 2001, Le donne alle Tesmoforie", "editions", "Prato 2001 (OCR)"),
+    (r"OCR local/Bentley, Emendationes ineditae Thesmophoriazusas", "editions", "Bentley, Emend. Thesm. (OCR)"),
+    (r"OCR local/Hermann, Recension Enger Thesmophoriazusae", "etudes", "Hermann, Rec. Enger Thesm. (OCR)"),
+    (r"OCR local/Goossens 1941, PSI 1194 Thesmophories", "papyrus", "Goossens 1941, PSI 1194 (OCR)"),
+    (r"OCR local/Giacomoni 1999, Thesm\. 466 sq", "etudes", "Giacomoni 1999, Thesm. 466 (OCR)"),
+    (r"OCR local/Sansone, Thesm\. 148", "etudes", "Sansone 1987, Thesm. 148 (OCR)"),
+    (r"OCR local/Viketos 1989, Thesm\. 148-152", "etudes", "Viketos 1989, Thesm. 148-152 (OCR)"),
+    (r"OCR local/Box 1964, Thesm\. 450-451", "etudes", "Box 1964, Thesm. 450-451 (OCR)"),
+    (r"OCR local/Campbell, Thesm\. 855-857", "etudes", "Campbell 1949, Thesm. 855-857 (OCR)"),
+    (r"OCR local/Hartwig 2009, Thesm\. 942", "etudes", "Hartwig 2009, Thesm. 942 (OCR)"),
+    (r"OCR local/Wycherley 1959, Thesm\. 986", "etudes", "Wycherley 1959, Thesm. 986 (OCR)"),
+    (r"OCR local/Miller, Parabase Thesmophories", "etudes", "Miller, Parabase Thesm. (OCR)"),
+    (r"OCR local/Blomberg 1992, Chelidon", "etudes", "Blomberg 1992, Chelidon (OCR)"),
+    (r"OCR local/Bobrick 1997, Thesmophoriazusae", "etudes", "Bobrick 1997, Thesm. (OCR)"),
     (r"Lexiques/Hesychius/Hesychius Latte-Cuningham complet", None, ""),  # couche texte brouillée
     (r"Lexiques/Hesychius/Latte_I_alpha-delta", "lexiques", "Hsch. (Latte) I", "hesychius:I"),
     (r"Lexiques/Hesychius/01 Latte Alpha - Delta", "lexiques", "Hsch. (Latte) I", "hesychius:I"),
@@ -116,7 +130,7 @@ REGLES = [
     (r"Eustathe de Thessalonique/Iliade 5-9Commentarii", "auteurs", "Eust. Il. (van der Valk) 5-9"),
     # PDF image sans couche texte ou OCR brouillé, remplacés par leur version océrisée (OCR local/)
     (r"Aristophane/Commedie by Aristofane, Giuseppe Mastromarco", None, ""),
-    (r"Aristophane/Aristophane_Thesmophories_v\.366\.pdf$", None, ""),
+    (r"(?:Aristophane_)?Thesmophories_v\.366\.pdf$", None, ""),
     (r"Aristophane/Les images dAristophane  études de langue et de style", None, ""),
     (r"Aristophane/v 249 Taillardat Collectanea_Philologica", None, ""),
     (r"Aristophane/Thesmophories/notessuraristoph00 Willems\.pdf$", None, ""),
@@ -125,6 +139,22 @@ REGLES = [
     (r"Aristophane/Willems/Note vers 1341 Guêpes\.pdf$", None, ""),
     (r"Grec/Taillardat/Les images dAristophane  ROC\.pdf$", None, ""),
     (r"Grec/Taillardat/Suétone.*ROC gImagereader\.pdf$", None, ""),
+    (r"Aristophane/Thesmophories/Prato LeDonAllTes\.pdf$", None, ""),
+    (r"Aristophane/emendations thesmophories valpy barker", None, ""),
+    (r"Aristophane/Thesmophories/Godofredi Hermanni Opuscula", None, ""),
+    (r"Aristophane/Thesmophories/Notes sur quelques papyrus littéraires PSI1194", None, ""),
+    (r"Aristophane/Thesmophories/thesm 466 sq giacomoni1999\.pdf$", None, ""),
+    (r"Aristophane/thesmophories 148", None, ""),
+    (r"Aristophane/Aristophanes_Thesmophoriazusae_148\.pdf$", None, ""),
+    (r"Aristophane/Thesmophories 148-152 4476703\.pdf$", None, ""),
+    (r"Aristophane/thesmophories 450\.pdf$", None, ""),
+    (r"Aristophane/thesmophories 855 ", None, ""),
+    (r"Aristophane/thesmophories 942 ", None, ""),
+    (r"Aristophane/thesmophories 986 ", None, ""),
+    (r"Aristophane/parabase (?:des )?thesmophories", None, ""),
+    (r"Aristophane/Thesmophories/The meaning of χελιδών", None, ""),
+    (r"Aristophane/Thesmophories/The City as Comedy", None, ""),
+    (r"Aristophane/(?:Thesmophories/)?Aristophanes(?:-Thesmophoriazusae-\.pdf$| Thesmophoriazusae by Colin Austin)", None, ""),  # doublon grc=0 ; Austin-Olson propre est dans ThesmoBiblio/
 ]
 
 

@@ -229,7 +229,7 @@ Signe d'union sous une coupe (virgule sous καθῆ σθαι, f. 172v l. 6) : `
   - **Soudure sans élision** (σ, ν + voyelle) : esprit ; aucune apostrophe relevée.
   - **οὐκ, οὐχ** : selon la forme. Apostrophe parasite sûre : f. 162v l. 33, f. 167r l. 10, f. 168r l. 36, f. 169r l. 6 et 11, f. 169v l. 6, f. 175v l. 38, f. 176v l. 23, f. 177r l. 3 ; et là où l'esprit se voit à part (κ᾽ οὐκ᾽ ἐκύησα, f. 170r l. 6). Signe indécis : l'écrire comme esprit, avec une note.
   - **Conséquence** : à δ᾽ανήρ, ἐσθ᾽ανήρ (vv. 479, 483, 504, 619), R n'atteste ni ἀνήρ ni ἁνήρ.
-  - *Fondement* : relevé des 315 jointures (23 déc. 2026), étalonné sur 345 apostrophes et 327 esprits des lieux à deux marques ; erreur de la mesure, 5 à 6 % ; deux lectures à l'aveugle. Sur 203 élisions : 134 apostrophes sûres, 8 esprits, 20 fois les deux marques, 40 signes indécis (dont 28 donnés pour apostrophes par la mesure, aucun pour esprit). Le fac-similé de 1904 trompe : il ouvre de faux creux dans les gouttes ; juger sur le cliché.
+  - *Fondement* : relevé des 315 jointures (23 déc. 2026), étalonné sur 345 apostrophes et 327 esprits des lieux à deux marques ; erreur de la mesure, 5 à 6 % ; deux lectures à l'aveugle. Sur les 203 élisions, on compte 134 apostrophes sûres, 8 esprits, 20 fois les deux marques (17 sûres et 3 probables, f. 169v l. 13 et 34, f. 176v l. 25), 40 signes indécis (dont 28 donnés pour apostrophes par la mesure, aucun pour esprit) et un cas non mesurable (f. 173v l. 39, le frottis sur γἐσ). Le fac-similé de 1904 trompe : il ouvre de faux creux dans les gouttes ; juger sur le cliché.
 - **Crase** : ce que montre R : `κ᾽ ἀλκαῖος` (élision graphique), `κᾆτ᾽` (crochet de crase, à ne pas lire comme une brève). Le crochet seul est la coronis : on l'écrit comme l'esprit doux (`κἀντονομάζει`).
 
 ### 2.9 Paragraphoi, dicola, blancs, sigles
@@ -678,20 +678,21 @@ Une lecture indécidable sur la photographie reste `<unclear>`, avec les hypoth�
 
 ## 6. Exemples : cinq lignes difficiles
 
-Lignes relues le 1er novembre 2026 sur les images à ×2, ×4 et ×8 (planche `guide_pl4.jpg`, spécimens [ex1a]–[ex5c]), puis confrontées au texte de référence et à Velsen 1883. Chaque exemple donne le XML, puis ce qui a été décidé et pourquoi. Blancs mesurés dans la bande du corps des lettres.
+Lignes relues le 1er novembre 2026 sur les images à ×2, ×4 et ×8 (planche `guide_pl4.jpg`, spécimens [ex1a]–[ex5c]), puis confrontées au texte de référence et à Velsen 1883. Le 26 décembre, les cinq passages ont été revus sur le cliché de la Classense et la phototypie de 1904. Le texte des lignes et de la glose reproduit le XML courant. Les notes sont abrégées. Pour vérifier l'accord des transcriptions, lancer `python3 outils/transcription/test_exemples_guide.py`. Blancs mesurés dans la bande du corps des lettres.
 
-### Exemple 1 : f. 170r, l. 11 (v. 646) — [ex1a], [ex1b], [P_pv646]
+### Exemple 1 : f. 170r, l. 11 (vv. 646–647) — [ex1a], [ex1b], [P_pv646]
 
 Récriture sur grattage de R3, dicolon pris pour un point-virgule (l'aigu de la ligne suivante touche le point bas), λλ pris pour μ.
 
 ```xml
-<l n="11" v="646"><parag/>οὐ κένγεταυθι: ἀλλὰ δεῦρ᾽ <ras main="R3">ἥκει πάλιν</ras>·<del type="grattage" main="R?"><gap n="3" unite="lettres" raison="grattage"/></del><signe type="renvoi" main="R?">÷</signe></l>
-<note ligne="11">Dicolon de T après -θι (Velsen 1883 : « : ») : deux points à 12 px d'écart, comme à la l. 10 ; le trait oblique qui touche le second est l'aigu de έλκεισ (l. 12). έν- : aigu isolé, déporté au-dessus de ν|γ, sans esprit (Velsen : ένγεταυθι). Blanc de 17 px entre ου et κ, κ lié à ε. ἥκει πάλιν de R3 (ΔB/R −0,44 à −0,66) ; grattage plus long que la récriture, jusqu'à x ≈ 1100. ÷ : renvoi du v. 647, dans le blanc au-dessus de la fin de ligne.</note>
+<l n="11" v="646,647"><parag/>οὐ κένγεταυθι: ἀλλὰ δεῦρ᾽ <ras main="R3">ἥκει πάλιν</ras>·<del type="grattage" main="R?"><gap n="3" unite="lettres" raison="grattage"/></del><unclear cert="moyenne">·</unclear><signe type="renvoi" main="R?">÷</signe><add place="mg-d" main="R2"><signe type="renvoi" main="R?">÷</signe>ϊσ<hi rend="sus">θ</hi>μον τίν᾽ <abbr signe="ςς" dev="εις">έχ</abbr> ώνθρ<hi rend="sus">ω</hi>πε ἄν<hi rend="sus">ω</hi> τ<hi rend="sus">ε</hi> <abbr signe="ϗ" dev="καί"/> κάτ<hi rend="sus">ω</hi> <signe type="renvoi" main="R?">·/·</signe></add></l>
+<note ligne="11">Dicolon de T après -θι (Velsen 1883 : « : ») : deux points à 12 px d'écart, comme à la l. 10 ; le trait oblique qui touche le second est l'aigu de έλκεισ (l. 12). έν- : aigu isolé, déporté au-dessus de ν|γ, sans esprit (Velsen : ένγεταυθι). Blanc de 17 px entre ου et κ, κ lié à ε. ἥκει πάλιν de R3 (ΔB/R −0,44 à −0,66) ; grattage plus long que la récriture, jusqu'à x ≈ 1100. Après la récriture, point à x ≈ 1043 et point possible du premier état à x ≈ 1158–1165. Le ÷ au-dessus de la fin de la ligne reparaît au début du v. 647, ajouté plus haut dans la marge. Le retour dans la colonne se fait par ·/·.</note>
 ```
 
 - **Lettres.** κ en haste + panse (« lc ») ; ε à boucle haute ; ν à jambage plongeant ; γ en long V ; ἀλλὰ se lit d'abord « ἀμαδ- » : les deux λ sont deux obliques parallèles, sans arceau.
 - **Diacritiques.** Dans δεῦρ᾽, deux points : circonflexe réduit et apostrophe en point, non un tréma. Esprit de οὐ en point, entre ο et υ.
 - **R3.** Κ en deux traits, Α triangulaire, Π à barre, ε lunaire, mais η en « h » et ν minuscule : écriture mixte.
+- **Renvois.** Le v. 647 se lit à hauteur des l. 9–10. Il s'insère à la fin de la l. 11, qui porte donc deux numéros. Dans la marge, remarquer les deux petits signes en « ς » qui abrègent la fin de ἔχεις.
 - **Référence** : ἐνγεταυθί. | μἀλλὰ. La conjecture de Bentley n'a rien à faire ici : R a ἀλλὰ.
 
 ### Exemple 2 : f. 169v, l. 11 (v. 603) — [ex2a], [ex2b]
@@ -699,11 +700,11 @@ Récriture sur grattage de R3, dicolon pris pour un point-virgule (l'aigu de la 
 Ligature ει lue ἡ, sigles de S2 à deux étages, accent en V, σ lié au mot suivant.
 
 ```xml
-<l n="11" v="603"><parag/><nota main="R2">κλεισ<hi rend="sus">θ</hi></nota>φέρ᾽ ἴ δω τί σ εῖ πρώτη σ<subst main="R?"><del type="surcharge">ὺ</del><add place="ligne">ύ</add></subst>:<nota main="R2">κη<hi rend="sus">δ</hi></nota> ποῖ τ<unclear cert="moyenne">ί</unclear>στρέψεται·</l>
-<note ligne="11">εῖ : ligature ει en « q », surmontée d'un seul signe (circonflexe triangulaire) ; R n'a pas l'article ἡ de la vulgate (Velsen 1883 : εῖ R). σύ : accent en ✓ soudé, trait court et délié montant (corr. ex σὺ, Velsen) ; main indécise. κη^δ de S2 dans l'interligne, au-dessus du dicolon de T ; le κλεισ^θ de la bande a le θ barré. τίσ τρέψεται : le σ final est lié au τ par la ligature στ en « α », à 8 px seulement de l'ι ; M a τι στρέψεται (Velsen), mélecture de ce groupe ; on lit aussi « τι ἀρε- ». Accent de τί peu distinct de la haste de l'ι.</note>
+<l n="11" v="603"><parag/><nota main="R2">κλεισ<hi rend="sus">θ</hi></nota>φέρ᾽ ἴ δω τί σ εῖ πρώτη σ<subst main="R?"><del type="surcharge">ὺ</del><add place="ligne">ύ</add></subst>:<nota main="R2">κη<hi rend="sus">δ</hi></nota> ποῖ τίσ<abbr signe="~" dev="αι">τρέψετ</abbr>·</l>
+<note ligne="11">εῖ : ligature ει en « q », surmontée d'un seul signe (circonflexe triangulaire) ; R n'a pas l'article ἡ de la vulgate (Velsen 1883 : εῖ R). σύ : accent en ✓ soudé, trait court et délié montant (corr. ex σὺ, Velsen) ; main indécise. κη^δ de S2 dans l'interligne, au-dessus du dicolon de T ; le κλεισ^θ de la bande a le θ barré. τίστρέψετ(αι) : le σ final est lié au τ par la ligature στ en « α », à 8 px seulement de l'ι ; M a τι στρέψεται (Velsen). L'aigu de τί se détache du sommet de l'ι. Un trait ondulé descend au bout de la barre du τ, sans boucle d'α ni ι.</note>
 ```
 
-- **Lettres.** Sans le § 3.2, on lit τι + α + ρ, ou ἡ pour εῖ. ψ en croix : la haste traverse une longue barre qui court sur -εται.
+- **Lettres.** Sans le § 3.2, on lit τι + α + ρ, ou ἡ pour εῖ. Le ψ en croix a sa barre propre. Celle du τ suivant part de l'ε et se termine par le signe de -αι. Voir en regard εἰσαγγέλλεται à la l. 5, avec l'α et l'ι.
 - **Coupes.** Blancs de 21 px (ἴ | δω) et de 18 et 16 px (τί | σ | εῖ) : gardés. 8 px entre ι et σ : zone intermédiaire ; σ et τ liés : soudés.
 - **Ordre.** `<parag/>`, puis le sigle : κλεισ^θ est à gauche du trait, sans le recouvrir. Le dicolon reste dans la ligne, le sigle suit.
 - **Référence** : τίς ἡ πρώτη σύ; | ποῖ τις τρέψεται; Ponctuation entièrement moderne : on écrit `·` en fin de ligne.
@@ -713,13 +714,13 @@ Ligature ει lue ἡ, sigles de S2 à deux étages, accent en V, σ lié au mot
 Lacune de T comblée par un autre module, β fermé, tréma inattendu.
 
 ```xml
-<l n="41" v="506">ἵνα μή <add place="ligne" main="R2">βοώιη·</add> κηρίωι βεβϋσμένον</l>
+<l n="41" v="506">ἵ ναμή <add place="ligne" main="R2">βοώιη·</add> κηρί ωι βεβϋ σμένον</l>
 <note ligne="41">Lacune laissée par T, comblée en petit module (Velsen 1883 : omisit lacuna relicta R, supplevit R²). β fermé, Η oncial : la Juntine a lu βοῶν. L'encre de βοώιη ne se distingue pas de celle de T (chap. 2) : l'attribution repose sur la forme et sur la littérature. βεβϋσμένον : deux points égaux au-dessus de l'υ, non relevés jusqu'ici ; comparer ἴβϋκος, f. 164r l. 40 : υ après β en « u ». La virgule sous βο- appartient à la l. 42.</note>
 ```
 
 - **Lettres.** βεβϋσμένον a deux β en « u », lus ιι ; σμ et ν finaux à jambage plongeant. ω de βοώιη en « ∞ » serré, à ne pas lire φ.
 - **ι adscrits** : βοώιη, κηρίωι. Ils ne se déduisent pas : ils se voient.
-- **Coupes.** Blancs irréguliers dans ἵνα μή, ligne espacée : hésitation, donc coupe ordinaire (§ 2.7).
+- **Coupes.** 15–17 px entre ι et ν dans ἵ ναμή. Le trait de sortie de l'α file dans le μ. Dans κηρί ωι et βεβϋ σμένον, les intervalles sont de 16 et 15 px (§ 2.7).
 - **Référence** : le TSV a « βό η » (sic), κηρίῳ βεβυσμένον ; Velsen imprime βοῴη. R a μή, le Η, deux ι adscrits et le tréma.
 
 ### Exemple 4 : f. 172r, l. 5 (v. 803) — [ex4a], [ex4b]
@@ -727,8 +728,8 @@ Lacune de T comblée par un autre module, β fermé, tréma inattendu.
 Accent annulé par 1516, β lu ια, στ à cheval sur deux mots.
 
 ```xml
-<l n="5" v="803">παρ<subst main="Rrec"><del type="biffure">ὰ</del><add place="ligne">α</add></subst>βάλλουσαι τῆστεγυναικὸσ· καὶ τ᾽ἀνδρὸσ</l>
-<note ligne="5">Petit × au-dessus de ρ|α (x 278–298, y 540–559) : grave de T barré d'un trait orangé ; il fait lire παραβάλλουσαι (Velsen : παρὰ βάλλουσαι R). Pas de blanc entre α et β : la coupe de R n'est pas celle de son accent. τῆσ τε : blanc de 6 px devant σ, στ en « α », ε lié au γ. Point bas après γυναικὸσ, sous la fin du trait du σ. Trait de remplissage après τ᾽ἀνδρὸσ, non transcrit. Fin du vers à la l. 6.</note>
+<l n="5" v="803" retrait="1">παρ<subst main="Rrec"><del type="biffure">ὰ</del><add place="ligne">α</add></subst>βάλλουσαι τῆστεγυναικὸσ· καὶ τ᾽ἀνδρὸσ</l>
+<note ligne="5">Petit × au-dessus de ρ|α (x 278–298, y 540–559) : grave de T barré d'un trait orangé ; il fait lire παραβάλλουσαι (Velsen : παρὰ βάλλουσαι R). Pas de blanc entre α et β : la coupe de R n'est pas celle de son accent. τῆσ τε : blanc de 6 px devant σ, στ en « α », ε lié au γ. Point bas après γυναικὸσ, sous la fin du trait du σ. Au-dessus de τ᾽ἀν- un point sur τ|α et un signe en coin sur le ν. Trait de remplissage après τ᾽ἀνδρὸσ, non transcrit. Fin du vers à la l. 6.</note>
 ```
 
 - **Lettres.** β en « u », deux jambages sans haste : on lit « αιιαλλο ». Aigu de βάλλ- déporté au-dessus des λ. υ de -ουσαι étroit comme un ι.
@@ -740,15 +741,15 @@ Accent annulé par 1516, β lu ια, στ à cheval sur deux mots.
 Paragraphos barrée, ει en « 4 », coupe à interpréter ; scholie avec abréviations et surcharge.
 
 ```xml
-<l n="12" v="1093,1094"><del type="biffure" main="Rrec"><parag/></del>ποῖ ποῖ φεύγεισ οὐ κ᾽αἰρήσεισ·</l>
-<sch n="9" ancre="12" place="mg-d" main="R2"><abbr dev="ὶ">ἀν<hi rend="sus">τ</hi></abbr> <abbr signe="˘" dev="οῦ">τ</abbr> οὐ <subst main="R2"><del type="surcharge"><gap n="2" unite="lettres" raison="surcharge"/></del><add place="ligne" main="R2">χα</add></subst>ιρήσεισ ÷</sch>
-<note ligne="12">« + » : paragraphos de T barrée d'une haste orangée (Rrec). Blanc de 17 px entre οὐ et κ ; κ lié à α. Au-dessus de κα-, deux marques : à x ≈ 1232, tache ronde (apostrophe de οὐκ᾽ ?) ; à x ≈ 1254, tiret oblique (esprit de αἰ- ?). D'où οὐκ᾽ αἰρήσεις de Velsen ; S2 a compris οὐ καιρήσεις, c'est-à-dire οὐ χαιρήσεις. L'écho des vv. 1093b et 1094b manque. Point bas après -εισ ; le long trait au-dessus est la queue d'une lettre de la l. 11.</note>
-<note sch="9">χα nettement plus sombre et plus épais que le reste : surcharge probable (κα ?). Esprit de οὐ en équerre, de S2.</note>
+<l n="12" v="1093,1094"><del type="biffure" main="Rrec"><parag/></del>ποῖ ποῖ φε<unclear cert="moyenne">ύ</unclear>γεισ οὐ κ᾽αἰρήσεισ·</l>
+<sch n="6" ancre="12" place="col" main="R2"><abbr dev="ὶ">αν<hi rend="sus">τ</hi></abbr> <abbr signe="˘" dev="οῦ">τ</abbr> οὐ <subst main="R2"><del type="surcharge"><gap n="2" unite="lettres" raison="surcharge"/></del><add place="ligne" main="R2">χα</add></subst>ιρήσεισ ÷</sch>
+<note ligne="12">« + » : paragraphos de T barrée d'une haste orangée (Rrec). L'aigu de ύ se confond avec la queue du ρ de la ligne précédente. Blanc de 15 px entre οὐ et κ ; κ lié à α. Au-dessus de κα-, deux marques : à x ≈ 1232, tache ronde (apostrophe de οὐκ᾽ ?) ; à x ≈ 1254, tiret oblique (esprit de αἰ- ?). D'où οὐκ᾽ αἰρήσεις de Velsen ; S2 a compris οὐ καιρήσεις, c'est-à-dire οὐ χαιρήσεις. L'écho des vv. 1093b et 1094b manque. Point bas après -εισ ; le long trait au-dessus est la queue d'une lettre de la l. 11.</note>
+<note sch="6">Aucun esprit sûr sur αν. χα nettement plus sombre et plus épais que le reste : surcharge probable (κα ?). Esprit de οὐ en équerre, de S2.</note>
 ```
 
 - **Lettres.** φ et non π : R ne prête pas ici au Scythe la graphie en π du texte de référence (πεύγεις). ει en « 4 ». σ final rond à longue tête.
-- **Numéro.** Le `n` de `<sch>` suit l'ordre de la page : 9 n'est qu'un exemple.
-- **Glose.** ΑΝ surmonté d'une barre à petite haste : τ suscrit. Τ surmonté d'une barre et d'un petit arc : τ(οῦ). Elle commence à droite du vers, dans la marge : `mg-d`.
+- **Numéro.** Sixième glose de la page, à hauteur de la douzième ligne. Le numéro de la scholie et son ancre diffèrent.
+- **Glose.** ΑΝ surmonté d'une barre à petite haste : τ suscrit. Τ surmonté d'une barre et d'un petit arc : τ(οῦ). Elle occupe le blanc que laisse la réplique à droite dans la colonne (`place="col"`).
 - **Référence** : ποῖ ποῖ πεύγεις; οὐ καιρήσεις; Velsen donne φεύγεις pour R : vu.
 
 ---

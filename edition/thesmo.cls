@@ -64,6 +64,8 @@
 \definecolor{mainR?}{HTML}{707070}   % main non déterminée
 \definecolor{rubrique}{HTML}{B5462B} % encre rouge du manuscrit
 \definecolor{fondras}{HTML}{E9E4DA}  % fond des passages écrits sur grattage
+\definecolor{avis}{HTML}{0E4D78}     % avis critique (édition de travail)
+\newcommand\thesmo@avislabel{{\itshape [Avis\nobreak\hskip\fontdimen2\font plus\fontdimen3\font minus 0pt\relax critique]}}
 \newcommand\main[2]{\textcolor{main#1}{#2}}
 
 %% ------------------------------------------------------------------ Divers
@@ -702,6 +704,26 @@
         \par \vspace{2.2pt}
       }
   }
+%% avis critique sur l'édition de travail (en couleur, juste avant le commentaire de l'auteur)
+\NewDocumentCommand \commavis { m m +m }
+  {
+    \thesmo_row_of_verse:n {#1}
+    \int_compare:nNnT { \l_thesmo_anchorrow_int } = {0}
+      { \int_set_eq:NN \l_thesmo_anchorrow_int \g_thesmo_rows_int }
+    \thesmo_add_item_at:nn { \l_thesmo_anchorrow_int }
+      {
+        { \color{avis}
+          \noindent
+          \textbf{#1}\nobreakspace
+          \tl_if_blank:nF {#2} { #2\,]\penalty 100\relax\c_space_tl }
+          \thesmo@avislabel\penalty 100\relax\c_space_tl
+          #3
+          \thesmo_flush_cnotes:
+          \par
+        }
+        \vspace{1.5pt}
+      }
+  }
 %% notes de commentaire (appel + texte reporté à la fin de l'article) ; variables globales :
 %% une note appelée dans un groupe (citation \citComm, italique…) n'est pas perdue
 \int_new:N \g_thesmo_cnote_int
@@ -1161,6 +1183,9 @@
 %% \cc : les notes \nc de l'article sont composées à sa fin, comme pour \comm
 \NewDocumentCommand \cc { m m +m }
   { \noindent \textbf{#1}\nobreakspace \tl_if_blank:nF {#2} { #2\,]\penalty 100\relax\c_space_tl } #3 \thesmo_flush_cnotes: \par \vspace{2pt} }
+%% \ccavis : avis critique en couleur (édition de travail), juste avant l'article de l'auteur
+\NewDocumentCommand \ccavis { m m +m }
+  { { \color{avis} \noindent \textbf{#1}\nobreakspace \tl_if_blank:nF {#2} { #2\,]\penalty 100\relax\c_space_tl } \thesmo@avislabel\penalty 100\relax\c_space_tl #3 \thesmo_flush_cnotes: \par } \vspace{1.5pt} }
 
 %% composition et sortie de la double page diplomatique + fac-similé
 \dim_new:N \l_thesmo_dtop_dim

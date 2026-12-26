@@ -1,8 +1,8 @@
 # Stratigraphie fine des couches de rédaction du *Ravennas* (*Thesmophories*, ff. 162v–177r)
 
-*Synthèse établie le 20 décembre 2026 et mise à jour le 25 décembre 2026 après contre-vérification visuelle sur les 30 folios (`ravennas/transcription/f162v.xml`–`f177r.xml` : 1 283 lignes matérielles, 461 scholies, 911 interventions balisées), confrontée au fac-similé phototypique de Leyde (1904), au Monacensis gr. 492 (M, v. 1505), à l'édition Juntine (1516) et aux dix autres comédies du manuscrit (Classense Tomes 1–2 et Leyde 1904). Complète et actualise `ravennas/ETUDE_GRAPHOLOGIQUE.md` (1er nov. 2026).*
+*Synthèse établie le 20 décembre 2026 et mise à jour le 25 décembre 2026 après contre-vérification visuelle sur les 30 folios (`ravennas/transcription/f162v.xml`–`f177r.xml` : 1 283 lignes matérielles, 461 scholies, 921 interventions balisées), confrontée au fac-similé phototypique de Leyde (1904), au Monacensis gr. 492 (M, v. 1505), à l'édition Juntine (1516) et aux dix autres comédies du manuscrit (Classense Tomes 1–2 et Leyde 1904). Complète et actualise `ravennas/ETUDE_GRAPHOLOGIQUE.md` (1er nov. 2026).*
 
-- **Jeu de données complet des 911 interventions** : [`graphologie/couches_30folios.tsv`](graphologie/couches_30folios.tsv) (régénéré et contrôlé par [`outils/graphologie/extraire_couches.py`](../outils/graphologie/extraire_couches.py))
+- **Jeu de données complet des 921 interventions** : [`graphologie/couches_30folios.tsv`](graphologie/couches_30folios.tsv) (régénéré et contrôlé par [`outils/graphologie/extraire_couches.py`](../outils/graphologie/extraire_couches.py))
 - **Planches comparatives haute résolution** :
   - [`planche_01_rsch_vs_T_S1_S2.jpg`](graphologie/planches/planche_01_rsch_vs_T_S1_S2.jpg) — Minuscule marginale du f. 162v (`Rsch`) confrontée à T, S1 (= A d'Allen) et S2 (= B d'Allen)
   - [`planche_02_couche_R3.jpg`](graphologie/planches/planche_02_couche_R3.jpg) — Les 6 interventions confirmées de `R3` (encre brun-noir, ΔB/R ≤ −0,30) + témoin de contrôle `f169r` l. 21
@@ -13,7 +13,7 @@
 
 ## 1. Bilan quantitatif des 30 folios vérifiés
 
-L'extraction systématique sur l'ensemble des 30 fichiers DiploXML validés (0 erreur de validation) recense **911 interventions** dans la colonne de texte et la bande des sigles (hors paragraphoi ordinaires de T) ainsi que **461 scholies et gloses marginales/interlinéaires** (après suppression de 5 décalques en miroir sur `f170v` et `f174v`).
+L'extraction systématique sur l'ensemble des 30 fichiers DiploXML validés (0 erreur de validation) recense **921 interventions** dans la colonne de texte et la bande des sigles (hors paragraphoi ordinaires de T) ainsi que **461 scholies et gloses marginales/interlinéaires** (après suppression de 5 décalques en miroir sur `f170v` et `f174v`).
 
 ### 1.1 Répartition par main / couche et par type d'élément
 
@@ -26,8 +26,8 @@ L'extraction systématique sur l'ensemble des 30 fichiers DiploXML validés (0 e
 | **`R3` (correcteur brun-noir, < 1505)** | — | — | — | — | 1 | 5 | — | **6** | — | — |
 | **`Rrec` (campagne Juntine, 1516)** | 319 | 8 | 68 *(dont 34 mine)* | 16 *(dont 1 mine)* | 6 | 2 | 1 | **420** | — | **32 repassages au total** |
 | **`Rmod` (moderne, post-1516)** | — | — | 1 *(crayon)* | — | — | — | — | **1** | — | — |
-| **`R?` (main indéterminée)** | 1 | 153 | 40 | 68 | 20 | 9 | 3 | **294** | — | 1 parag. repassée par `Rrec` |
-| **Total** | **440** | **176** | **123** | **93** | **56** | **17** | **6** | **911** | **461** | **32** |
+| **`R?` (main indéterminée)** | 1 | 162 | 41 | 68 | 20 | 9 | 3 | **304** | — | 1 parag. repassée par `Rrec` |
+| **Total** | **440** | **185** | **124** | **93** | **56** | **17** | **6** | **921** | **461** | **32** |
 
 ### 1.2 Répartition matérielle par cahier (codicologie des interventions)
 
@@ -37,12 +37,12 @@ Les *Thesmophories* couvrent la fin du **cahier 21** (ff. 162v–166v, 9 pages),
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **Cahier 21** (ff. 162v–166v) | 9 | 10 | 39 | 0 | 175 | **19,4** | 11 | 5 | **16** (1,78/p.) | 8 |
 | **Cahier 22** (ff. 167r–174v) | 16 | 25 | 84 | **5** | 128 | **8,0** | 16 | 23 | **23** (1,44/p.) | 20 |
-| **Cahier 23** (ff. 175r–177r) | 5 | 6 | 26 | **1** | 117 | **23,4** | 5 | 7 | **1** (0,20/p.) | 5 |
-| **Total** | **30** | **41** | **149** | **6** | **420** | **14,0** | **32** | **35** | **40** | **33** |
+| **Cahier 23** (ff. 175r–177r) | 5 | 6 | 26 | **1** | 117 | **23,4** | 5 | 7 | **2** (0,40/p.) | 8 |
+| **Total** | **30** | **41** | **149** | **6** | **420** | **14,0** | **32** | **35** | **41** | **36** |
 
 Deux faits structuraux sautent aux yeux :
 1. **Concentration de `Rrec` dans les dialogues rapides** : 19,4 interventions/page dans le cahier 21 (prologue, scène d'Agathon, début de l'assemblée) et 23,4/page dans le cahier 23 (Écho, Euripide, l'Archer scythe), contre seulement 8,0/page dans le cahier 22 (longs discours, parabase, chœurs).
-2. **Effondrement des corrections d'accent `\`→`/` dans le cahier 23** : de 1,78/page (cahier 21) et 1,44/page (cahier 22) à **0,20/page** (un seul cas sur les 5 dernières pages, f. 177r l. 6), exactement au moment où la langue estropiée de l'Archer scythe rend l'accentuation normative caduque.
+2. **Effondrement des corrections d'accent `\`→`/` dans le cahier 23** : de 1,78/page (cahier 21) et 1,44/page (cahier 22) à **0,40/page** (2 cas sur les 5 dernières pages : `f176v` l. 19 `καλ[ὸ→ό]` et `f177r` l. 6 `γ[ὰ→ά]ρ·`, ce dernier étant le seul en surcharge « `✓` »), exactement au moment où la langue estropiée de l'Archer scythe rend l'accentuation normative caduque.
 
 ---
 
@@ -54,7 +54,7 @@ Deux faits structuraux sautent aux yeux :
 | **II. Autocorrections du copiste** | `R1c` | Contemporaine de la copie (Xe s.) | Identique à T (ΔB/R ≈ 0) | 32 interventions sûres (10 ajouts, 13 substitutions, 9 suppressions : ex. f. 162v l. 36 `πτήξωμ[αι→εν]`, f. 170r l. 29 `λέλη^θ`, l. 34 biffure de `ἅπασιν`, f. 171v l. 6 `π<add>ό</add>ρον`). Inclut des `β` fermés d'intervention (ex. f. 168r l. 24 `κύ[ν→β]δ᾽`, antérieur à M, encre identique à T). |
 | **III. Révision & scholies de S2 (B d'Allen) et bloc minuscule du f. 162v (`Rsch`)** | `R2` / `Rsch` | Xe s., même atelier que T (contemporain ; antérieur à M) | Même famille d'encre brune que T (ΔB/R de 0 à +0,15) | **459 scholies** (+ bloc minuscule du f. 162v, § 3) et **149 interventions** dans le texte : 120 sigles de personnages en petites semi-onciales/suspensions (`ΕΥΡΙ^π`, `ΜΝΗ^σ`, `ΓΥ^Ν`, `ΚΗ^Δ`), **4 suppléments marginaux de vers omis par T** (v. 33 f. 162v, v. 169 f. 164v, v. 647 f. 170r, vv. 1102–1103 f. 175v), lettres d'ordre (`α γ δ β` vv. 27–30). |
 | **IV. Correcteur à l'encre brun-noir** | `R3` | **Médiéval tardif ou humaniste précoce, strictement antérieur à M (~1505)** | Brun-noir froid et dense : **ΔB/R = −0,30 à −0,56** (bleu vif en carte B/R) | **6 lieux prouvés** (§ 4), dont **5 réécritures sur grattage profond (`<ras>`)** et 1 ajout en ligne (`ι` de `πόιου`). Signature morphologique propre : **`Π` oncial à barre plate**, **`Κ` oncial en deux temps**. 6/6 copiés par M (~1505). |
-| **V. Strates de correction d'accents (« grammairien des accents »)** | `R?` (en partie `R1c`/`R2`/`R3`, en partie post-M) | **Au moins deux phases** : une strate antérieure à M (~1505) et une strate postérieure à M (v. 1505–1516) | Encre plus neutre / vert-olive en Lab pour les ajouts en `✓` ; encre orangée 1516 pour certains (f. 172r l. 5, f. 175v l. 16) | **131 substitutions diacritiques** (74,4 % des 176 `<subst>`), dont **40 grave→aigu (`✓` ou `\ /`)** et **33 suppressions d'accent** (§ 5). |
+| **V. Strates de correction d'accents (« grammairien des accents »)** | `R?` (en partie `R1c`/`R2`/`R3`, en partie post-M) | **Au moins deux phases** : une strate antérieure à M (~1505) et une strate postérieure à M (v. 1505–1516) | Encre plus neutre / vert-olive en Lab pour les ajouts en `✓` ; encre orangée 1516 pour certains (f. 172r l. 5, f. 175v l. 16) | **137 substitutions diacritiques** (74,1 % des 185 `<subst>`), dont **41 grave→aigu (`✓` ou `\ /`)** et **36 suppressions d'accent** (§ 5). |
 | **VI. Campagne de l'édition Juntine** | `Rrec` | **1515–1516** (Florence, atelier de Filippo Giunta ; strictement postérieur à M ~1505) | **1) Encre brun-orangé** (ΔB/R = +0,50 à +1,30, rouge vif en carte B/R) ; **2) Mine grise** (`instrument="mine"`, ΔB/R < −0,8, neutre) et encre pâle brun-rose | **420 interventions + 32 repassages** (§ 6) : 319 sigles imprimables (`μ^ν`, `εὐ`, `γϋ`, `σκ`, `κη^δ`), 28 repassages de sigles de S2, 16 suppressions (paragraphoi barrées), **16 touches textuelles/ponctuation directes** (dont `ὀλίγ[ο→ω]ν` v. 443 et `δόλιε` v. 1202), **42 repères de mise en pages** (`a 11`–`d 5`, dont `16` f. 170v et `d 2`/`d 3` f. 176r). Présente dans *Lysistrata* et *Thesmophories*, **absente des *Guêpes* et des *Ecclésiazouses***. |
 | **VII. Traces post-1516 et modernes** | `Rmod` + dégradations | XVIe–XXIe s. | Crayon moderne, réactif chimique bleu-vert (< 1904), lavages/abrasions | 1 croix au crayon (`f174v` l. 28 v. 1029), lavages de sigles S2 postérieurs à M (f. 163r vv. 48–52), réactif bleu-vert sur 13 pages, et pâlissements ponctuels entre 1904 et la Classense (§ 7). |
 
@@ -95,14 +95,14 @@ L'ensemble des **17 `<ras>`** (réécritures sur grattage) et des ajouts en lign
 
 ## 5. La couche des corrections d'accents (« grammairien des accents »)
 
-Sur les **176 `<subst>`** recensés dans les 30 folios, **131 (74,4 %)** concernent uniquement des diacritiques (contre 45 substitutions de lettres ou de mots) :
-- **40 passages du grave à l'aigu** (`\` → `/` soudés en `✓` ou juxtaposés `\ /`, ex. `f168v` l. 21 `παντ[ὶ→ί]`, `f170r` l. 14 `ἐγ[ὼ→ώ]`, l. 26 `καιρ[ὸ→ό]σ`, l. 27 `[ὣ→ὥ]`, `f171v` l. 18 `μοχθηρ[ὸ→ό]ν` ; voir [`planche_03_grammairien_accents.jpg`](graphologie/planches/planche_03_grammairien_accents.jpg)) ;
-- **33 suppressions d'accent** par grattage ou biffure fine (ex. `f170r` l. 36 `ἀθέ[ὼ→ω]ν`, `f168v` l. 1 `ητρ[ό→ο]ν`, `f169r` l. 30 `ἀγγελῶν`, `f172r` l. 5 `παραβάλλουσαι`) ;
-- **20 corrections de circonflexe**, **6 passages de l'aigu au grave** et **32 autres ajustements diacritiques**.
+Sur les **185 `<subst>`** recensés dans les 30 folios, **137 (74,1 %)** concernent uniquement des diacritiques (contre 48 substitutions de lettres ou de mots) :
+- **41 passages du grave à l'aigu** (`\` → `/` soudés en `✓` ou juxtaposés `\ /`, ex. `f168v` l. 21 `παντ[ὶ→ί]`, `f170r` l. 14 `ἐγ[ὼ→ώ]`, l. 26 `καιρ[ὸ→ό]σ`, l. 27 `[ὣ→ὥ]`, `f171v` l. 18 `μοχθηρ[ὸ→ό]ν` ; voir [`planche_03_grammairien_accents.jpg`](graphologie/planches/planche_03_grammairien_accents.jpg)) ;
+- **36 suppressions d'accent** par grattage ou biffure fine (ex. `f170r` l. 36 `ἀθέ[ὼ→ω]ν`, `f168v` l. 1 `ητρ[ό→ο]ν`, `f169r` l. 30 `ἀγγελῶν`, `f172r` l. 5 `παραβάλλουσαι`) ;
+- **20 corrections de circonflexe**, **6 passages de l'aigu au grave** et **34 autres ajustements diacritiques**.
 
 La confrontation avec la décorrélation Lab (planche 3), la chronologie de M (~1505) et la répartition par cahier révèle que ces retouches ne forment **pas une strate unique**, mais **au moins deux campagnes distinctes** :
 1. **Strate pré-1505** : suppressions et corrections déjà reflétées par M (`f169r` v. 579, `f172v` v. 838 `ὑστέραν`, `f175v` v. 1116, `f176r` v. 1127).
-2. **Strate post-M / préparatoire à 1516** : plusieurs ajouts d'aigu en `✓` ou `\ /` (tracé fin, teinte plus neutre/vert-olive en décorrélation Lab contre le grave épais et chaud de T, planche 3) ainsi que certaines biffures d'accents sont **absents de M** (`f170r` v. 650 `ἐγὼ` dans M ; `f163r` v. 54 `τάδε… τάδε` dans M) ; quelques corrections d'accents isolées portent même directement l'**encre orangée de 1516** (`f172r` l. 5 `ὰ→α`, l. 10 `ο→ὸ`, `f175v` l. 16 `ί→ὶ`). Le chute brutale des `✓` dans le cahier 23 (1 seul cas sur 5 pages, contre 38 dans les 25 premières pages) confirme l'intervention d'un lecteur attentif à la prosodie normative devant ponctuation ou enclise, qui renonce face au jargon barbare de l'Archer scythe.
+2. **Strate post-M / préparatoire à 1516** : plusieurs ajouts d'aigu en `✓` ou `\ /` (tracé fin, teinte plus neutre/vert-olive en décorrélation Lab contre le grave épais et chaud de T, planche 3) ainsi que certaines biffures d'accents sont **absents de M** (`f170r` v. 650 `ἐγὼ` dans M ; `f163r` v. 54 `τάδε… τάδε` dans M) ; quelques corrections d'accents isolées portent même directement l'**encre orangée de 1516** (`f172r` l. 5 `ὰ→α`, l. 10 `ο→ὸ`, `f175v` l. 16 `ί→ὶ`). La chute brutale des `\`→`/` dans le cahier 23 (2 cas sur 5 pages, dont 1 seul `✓` en `f177r` l. 6, contre 39 dans les 25 premières pages) confirme l'intervention d'un lecteur attentif à la prosodie normative devant ponctuation ou enclise, qui renonce face au jargon barbare de l'Archer scythe.
 
 ---
 

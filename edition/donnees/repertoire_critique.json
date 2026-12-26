@@ -67677,7 +67677,7 @@
     {
      "edition": "Wilson 2007",
      "page": "p. 86 (PDF 88)",
-     "citation": "347 χοῶς Brunck: χοὸς R, Su. λ 394",
+     "citation": "347 χοῶς Brunck: χοὸς R, Su. χ 394 [impr. λ pro χ Wilson]",
      "remarque": "κεἴ τις κάπηλος ἢ καπηλὶς τοῦ χοῶς."
     }
    ],
@@ -67746,7 +67746,7 @@
    "temoins": [
     "R",
     "Su.",
-    "Su. λ 394"
+    "Su. χ 394"
    ],
    "auteurs": {},
    "editions": [
@@ -67772,14 +67772,14 @@
     {
      "edition": "Wilson 2007",
      "page": "p. 86 (PDF 88)",
-     "citation": "347 χοῶς Brunck: χοὸς R, Su. λ 394",
+     "citation": "347 χοῶς Brunck: χοὸς R, Su. χ 394 [impr. λ pro χ Wilson]",
      "remarque": ""
     },
     {
      "edition": "Wilson 2007",
      "page": "p. 86 (PDF 88)",
-     "citation": "347 χοῶς Brunck: χοὸς R, Su. λ 394",
-     "remarque": "Souda λ 394, d'accord avec R."
+     "citation": "347 χοῶς Brunck: χοὸς R, Su. χ 394 [impr. λ pro χ Wilson]",
+     "remarque": "Souda χ 394 (coquille λ pour χ chez Wilson p. 86), d'accord avec R."
     }
    ]
   }
@@ -169863,10 +169863,7 @@
      "Prato 2001",
      "Wilson 2007"
     ],
-    "Coulon": [
-     "Prato 2001"
-    ],
-    "Tauber": [
+    "Coulon-Tauber": [
      "Prato 2001"
     ]
    },
@@ -169883,7 +169880,7 @@
      "edition": "Prato 2001",
      "page": "p. 98 (PDF 185)",
      "citation": "ἀμφίων Grégoire ante Coulon-Tauber: ἀφύων R ἰφύων Σ Su., alii alia",
-     "remarque": "Grégoire, avant Coulon et Tauber."
+     "remarque": "Grégoire, avant Victor Coulon-Tauber (un seul nom, cf. Philologus 95, p. III)."
     },
     {
      "edition": "Wilson 2007",
@@ -188511,7 +188508,7 @@
  ],
  "1009": [
   {
-   "lecon": "ἐα",
+   "lecon": "έα",
    "lemmes": [
     "ἔα·"
    ],
@@ -188530,8 +188527,8 @@
     {
      "edition": "Velsen 1883",
      "page": "p. 72 (PDF 77)",
-     "citation": "v. 1009 ἔα·] ἐα R",
-     "remarque": "Sans accent ni ponctuation."
+     "citation": "v. 1009 ἔα·] έα R",
+     "remarque": "Aigu sans esprit ni ponctuation."
     }
    ]
   },
@@ -193986,7 +193983,7 @@
    ]
   },
   {
-   "lecon": "γλαυκετη",
+   "lecon": "γλαυκετῃ",
    "lemmes": [
     "Γλαυκέτῃ"
    ],
@@ -194005,8 +194002,8 @@
     {
      "edition": "Velsen 1883",
      "page": "p. 74 (PDF 79)",
-     "citation": "v. 1034 Γλαυκέτῃ] γλαυκετη R",
-     "remarque": "Sans majuscule, accent ni iota souscrit.",
+     "citation": "v. 1034 Γλαυκέτῃ] γλαυκετῃ R",
+     "remarque": "Sans majuscule ni accent (avec iota souscrit).",
      "v_edition": "1034"
     }
    ]
@@ -201734,13 +201731,13 @@
     {
      "edition": "Velsen 1883",
      "page": "p. 76 (PDF 81)",
-     "citation": "v. 1071 prius ἐξέλαχον] corr. ex ἐξελέγγχων R",
+     "citation": "v. 1071 prius ἐξέλαχον] corr. ex ἐξελέγχων R",
      "remarque": "Premier ἐξέλαχον du vers (réplique de Mnésiloque) ; correction faite par R."
     }
    ]
   },
   {
-   "lecon": "ἐξελέγγχων",
+   "lecon": "ἐξελέγχων",
    "lemmes": [
     "ἐξέλαχον (prius)"
    ],
@@ -201759,8 +201756,8 @@
     {
      "edition": "Velsen 1883",
      "page": "p. 76 (PDF 81)",
-     "citation": "v. 1071 prius ἐξέλαχον] corr. ex ἐξελέγγχων R",
-     "remarque": "Leçon avant correction, imprimée ainsi (γγχ)."
+     "citation": "v. 1071 prius ἐξέλαχον] corr. ex ἐξελέγχων R",
+     "remarque": "Leçon avant correction (un seul γ, vérifié sur l'imprimé p. 76)."
     }
    ]
   },
